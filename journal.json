@@ -3612,7 +3612,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-10-27",
@@ -3623,9 +3623,9 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-10-27",
   "prix": 800,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 64.0,
-  "titre": "Maison 800 €/mois Agen (47000) 64 m² • 3 pièces • 2 chambres Surf. terrain : 1400 m² •…",
+  "titre": "Maison 800 €/mois Agen (47000) 64 m² • 3 pièces • 2 chambres Surf. terrain : 1400 m² • Sous-sol • 1 salle d'eau",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -3714,6 +3714,27 @@
   "statut": "disparu",
   "surface": 110.0,
   "titre": "Maison 682 €/mois ASSAIS LES JUMEAUX (79600) 110 m² • 4 pièces • 3 chambres Surf.…",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.laforet.com/agence-immobiliere/airvault/louer/availles-thouarsais/maison-3-pieces-52339659": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 2,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 550
+   }
+  ],
+  "pieces": 3,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 550,
+  "statut": "active",
+  "surface": 81.0,
+  "titre": "Maison 550 €/mois AVAILLES THOUARSAIS (79600) 81 m² • 3 pièces • 2 chambres Surf. terrain : 2000 m²",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -4611,7 +4632,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-10-27",
@@ -4622,9 +4643,30 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-10-27",
   "prix": 685,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 86.0,
   "titre": "Maison 685 €/mois BLAYE (33390) 86 m² • 3 pièces • 2 chambres Surf. terrain : 11 m²",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.laforet.com/agence-immobiliere/blaye/louer/blaye/maison-4-pieces-52371713": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 3,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 900
+   }
+  ],
+  "pieces": 4,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 900,
+  "statut": "active",
+  "surface": 100.0,
+  "titre": "Maison 900 €/mois BLAYE (33390) 100 m² • 4 pièces • 3 chambres Surf. terrain : 400 m² • 1 salle d'eau",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -4694,7 +4736,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-10-24",
@@ -4705,7 +4747,7 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-10-24",
   "prix": 826,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 83.0,
   "titre": "Maison 826 €/mois SAINT CIERS SUR GIRONDE (33820) 83 m² • 4 pièces • 3 chambres Surf.…",
   "type": "maison",
@@ -4966,6 +5008,27 @@
   "type": "appartement",
   "ville_agence": "Biarritz"
  },
+ "https://www.laforet.com/agence-immobiliere/bressuire/louer/bressuire/maison-2-pieces-22699763": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 1,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 545
+   }
+  ],
+  "pieces": 2,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 545,
+  "statut": "active",
+  "surface": 38.0,
+  "titre": "Maison 545 €/mois BRESSUIRE (79300) 38 m² • 2 pièces • 1 chambre Surface : 38.3 m² • 2 pièces • 1 chbre",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
  "https://www.laforet.com/agence-immobiliere/bressuire/louer/bressuire/maison-2-pieces-52806109": {
   "agence": "Laforêt (64, maisons)",
   "chambres": 1,
@@ -4991,18 +5054,22 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-09-23",
     "prix": 600
+   },
+   {
+    "date": "2026-12-02",
+    "prix": 580
    }
   ],
   "pieces": 2,
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-09-23",
-  "prix": 600,
-  "statut": "disparu",
+  "prix": 580,
+  "statut": "active",
   "surface": 23.0,
   "titre": "Maison 600 €/mois BRESSUIRE (79300) 23 m² • 2 pièces • 1 chambre Surface : 22.86 m² • 2…",
   "type": "maison",
@@ -5026,6 +5093,27 @@
   "statut": "disparu",
   "surface": 46.0,
   "titre": "Maison 560 €/mois BRESSUIRE (79300) 46 m² • 3 pièces • 2 chambres Garage • 1 salle d'eau",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.laforet.com/agence-immobiliere/bressuire/louer/bressuire/maison-3-pieces-22611800": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 2,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 710
+   }
+  ],
+  "pieces": 3,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 710,
+  "statut": "active",
+  "surface": 75.0,
+  "titre": "Maison 710 €/mois BRESSUIRE (79300) 75 m² • 3 pièces • 2 chambres Surf. terrain : 300 m²",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -5387,7 +5475,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-10-24",
@@ -5398,7 +5486,7 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-10-24",
   "prix": 625,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 81.0,
   "titre": "Maison 625 €/mois NUEIL LES AUBIERS (79250) 81 m² • 3 pièces • 2 chambres Cheminée • 1…",
   "type": "maison",
@@ -5808,7 +5896,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 4,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-10-06",
@@ -5819,7 +5907,7 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-10-06",
   "prix": 1744,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 130.0,
   "titre": "Maison 1 744 €/mois LE TEICH (33470) 130 m² • 5 pièces • 4 chambres Surf. terrain : 425…",
   "type": "maison",
@@ -5829,7 +5917,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-10-06",
@@ -5840,7 +5928,7 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-10-06",
   "prix": 1650,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 105.0,
   "titre": "Maison 1 650 €/mois MIOS (33380) 105 m² • 4 pièces • 3 chambres Surf. terrain : 1324 m²…",
   "type": "maison",
@@ -5976,7 +6064,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 5,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -5987,7 +6075,7 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-09-23",
   "prix": 1550,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 215.0,
   "titre": "Maison 1 550 €/mois CHICHE (79350) 215 m² • 7 pièces • 5 chambres Surf. terrain : 2000 m²",
   "type": "maison",
@@ -6081,7 +6169,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -6092,7 +6180,7 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-09-23",
   "prix": 1500,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 78.0,
   "titre": "Maison 1 500 €/mois LA ROCHELLE (17000) 78 m² • 4 pièces • 3 chambres Surf. terrain :…",
   "type": "maison",
@@ -6588,7 +6676,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-11-03",
@@ -6599,7 +6687,7 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-11-03",
   "prix": 1350,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 77.0,
   "titre": "Maison 1 350 €/mois MARTIGNAS SUR JALLE (33127) 77 m² • 4 pièces • 3 chambres Surf.…",
   "type": "maison",
@@ -6623,6 +6711,27 @@
   "statut": "disparu",
   "surface": 85.0,
   "titre": "Maison 1 390 €/mois MARTIGNAS SUR JALLE (33127) 85 m² • 4 pièces • 3 chambres Surf.…",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.laforet.com/agence-immobiliere/martignas/louer/martignas-sur-jalle/maison-4-pieces-52977625": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 3,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 1350
+   }
+  ],
+  "pieces": 4,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 1350,
+  "statut": "active",
+  "surface": 84.0,
+  "titre": "Maison 1 350 €/mois MARTIGNAS SUR JALLE (33127) 84 m² • 4 pièces • 3 chambres Surf. terrain : 650 m² • 1 salle de bain",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -6710,22 +6819,47 @@
   "type": "maison",
   "ville_agence": "Bayonne"
  },
+ "https://www.laforet.com/agence-immobiliere/mauleon/louer/la-petite-boissiere/maison-4-pieces-53008545": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 3,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 700
+   }
+  ],
+  "pieces": 4,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 700,
+  "statut": "active",
+  "surface": 95.0,
+  "titre": "Maison 700 €/mois LA PETITE BOISSIERE (79700) 95 m² • 4 pièces • 3 chambres Surf. terrain : 1186 m² • 1 salle de bain",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
  "https://www.laforet.com/agence-immobiliere/mauleon/louer/saint-amand-sur-sevre/maison-2-pieces-52273640": {
   "agence": "Laforêt (64, maisons)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-09-23",
     "prix": 460
+   },
+   {
+    "date": "2026-12-02",
+    "prix": 410
    }
   ],
   "pieces": 2,
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-09-23",
-  "prix": 460,
-  "statut": "disparu",
+  "prix": 410,
+  "statut": "active",
   "surface": 39.0,
   "titre": "Maison 460 €/mois SAINT AMAND SUR SEVRE (79700) 39 m² • 2 pièces • 1 chambre Surface :…",
   "type": "maison",
@@ -6781,7 +6915,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-10-30",
@@ -6792,7 +6926,7 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-10-30",
   "prix": 1200,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 112.0,
   "titre": "Maison 1 200 €/mois PONTENX LES FORGES (40200) 112 m² • 4 pièces • 3 chambres Surf.…",
   "type": "maison",
@@ -6837,6 +6971,69 @@
   "statut": "disparu",
   "surface": 92.0,
   "titre": "Maison 795 €/mois MONCOUTANT SUR SEVRE (79320) 92 m² • 4 pièces • 3 chambres Surf.…",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.laforet.com/agence-immobiliere/moncoutant-sur-sevre/louer/moncoutant-sur-sevre/maison-4-pieces-52989310": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 2,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 680
+   }
+  ],
+  "pieces": 4,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 680,
+  "statut": "active",
+  "surface": 100.0,
+  "titre": "Maison 680 €/mois MONCOUTANT SUR SEVRE (79320) 100 m² • 4 pièces • 2 chambres Surf. terrain : 961 m² • 1 salle d'eau",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.laforet.com/agence-immobiliere/moncoutant-sur-sevre/louer/moncoutant-sur-sevre/maison-5-pieces-53039265": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 3,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 750
+   }
+  ],
+  "pieces": 5,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 750,
+  "statut": "active",
+  "surface": 103.0,
+  "titre": "Maison 750 €/mois MONCOUTANT SUR SEVRE (79320) 103 m² • 5 pièces • 3 chambres Surf. terrain : 1654 m² • 1 salle d'eau",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.laforet.com/agence-immobiliere/moncoutant-sur-sevre/louer/moncoutant-sur-sevre/maison-6-pieces-52980707": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 4,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 720
+   }
+  ],
+  "pieces": 6,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 720,
+  "statut": "active",
+  "surface": 102.0,
+  "titre": "Maison 720 €/mois MONCOUTANT SUR SEVRE (79320) 102 m² • 6 pièces • 4 chambres Surf. terrain : 308 m² • 1 salle d'eau",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -6932,18 +7129,22 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-10-24",
     "prix": 830
+   },
+   {
+    "date": "2026-12-02",
+    "prix": 790
    }
   ],
   "pieces": 4,
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-10-24",
-  "prix": 830,
-  "statut": "disparu",
+  "prix": 790,
+  "statut": "active",
   "surface": 104.0,
   "titre": "Maison 830 €/mois CHEPNIERS (17210) 104 m² • 4 pièces • 3 chambres Surf. terrain : 250…",
   "type": "maison",
@@ -7516,18 +7717,22 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 4,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-10-27",
     "prix": 700
+   },
+   {
+    "date": "2026-12-02",
+    "prix": 650
    }
   ],
   "pieces": 6,
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-10-27",
-  "prix": 700,
-  "statut": "disparu",
+  "prix": 650,
+  "statut": "active",
   "surface": 126.0,
   "titre": "Maison 700 €/mois NUEIL LES AUBIERS (79250) 126 m² • 6 pièces • 4 chambres Cheminée • 1…",
   "type": "maison",
@@ -7911,6 +8116,27 @@
   "type": "appartement",
   "ville_agence": "Bayonne"
  },
+ "https://www.laforet.com/agence-immobiliere/parthenay/louer/chatillon-sur-thouet/maison-5-pieces-21718520": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 4,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 700
+   }
+  ],
+  "pieces": 5,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 700,
+  "statut": "active",
+  "surface": 119.0,
+  "titre": "Maison 700 €/mois CHATILLON SUR THOUET (79200) 119 m² • 5 pièces • 4 chambres Surf. terrain : 400 m²",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
  "https://www.laforet.com/agence-immobiliere/parthenay/louer/le-tallud/maison-3-pieces-52931175": {
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
@@ -7978,7 +8204,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -7989,7 +8215,7 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-09-23",
   "prix": 989,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 196.0,
   "titre": "Maison 989 €/mois PARTHENAY (79200) 196 m² • 5 pièces • 3 chambres Surf. terrain : 555…",
   "type": "maison",
@@ -7999,18 +8225,22 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-10-24",
     "prix": 700
+   },
+   {
+    "date": "2026-12-02",
+    "prix": 670
    }
   ],
   "pieces": 3,
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-10-24",
-  "prix": 700,
-  "statut": "disparu",
+  "prix": 670,
+  "statut": "active",
   "surface": 143.0,
   "titre": "Maison 700 €/mois SAINT LIN (79420) 143 m² • 3 pièces • 2 chambres Surf. terrain : 300 m²",
   "type": "maison",
@@ -8164,7 +8394,7 @@
   "prix": 588,
   "statut": "active",
   "surface": 39.0,
-  "titre": "Appartement 588 €/mois PAU (64000) 39 m² • 2 pièces • 1 chambre Ascenseur • Sous-sol • Garage • 1 cave",
+  "titre": "Appartement 588 €/mois PAU (64000) 39 m² • 2 pièces • 1 chambre Ascenseur • Sous-sol •…",
   "type": "appartement",
   "ville_agence": "Bayonne"
  },
@@ -9060,20 +9290,24 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-10-24",
     "prix": 972
+   },
+   {
+    "date": "2026-12-02",
+    "prix": 922
    }
   ],
   "pieces": 5,
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-10-24",
-  "prix": 972,
-  "statut": "disparu",
+  "prix": 922,
+  "statut": "active",
   "surface": 126.0,
-  "titre": "Maison 972 €/mois BORDS (17430) 126 m² • 5 pièces • 3 chambres Surf. terrain : 30 m² •…",
+  "titre": "Maison 922 €/mois BORDS (17430) 126 m² • 5 pièces • 3 chambres Surf. terrain : 30 m² • Terrasse • 1 salle d'eau • Parking",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -9119,6 +9353,27 @@
   "type": "maison",
   "ville_agence": "Bayonne"
  },
+ "https://www.laforet.com/agence-immobiliere/saintes-centre/louer/chaniers/maison-4-pieces-52977844": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 3,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 1350
+   }
+  ],
+  "pieces": 4,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 1350,
+  "statut": "active",
+  "surface": 105.0,
+  "titre": "Maison 1 350 €/mois CHANIERS (17610) 105 m² • 4 pièces • 3 chambres Surf. terrain : 1300 m²",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
  "https://www.laforet.com/agence-immobiliere/saintes-centre/louer/cognac/maison-3-pieces-52859756": {
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
@@ -9144,7 +9399,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -9155,7 +9410,7 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-09-23",
   "prix": 975,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 148.0,
   "titre": "Maison 975 €/mois COGNAC (16100) 148 m² • 6 pièces • 3 chambres 1 salle d'eau",
   "type": "maison",
@@ -9165,7 +9420,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-10-24",
@@ -9176,7 +9431,7 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-10-24",
   "prix": 613,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 61.0,
   "titre": "Maison 613 €/mois JARNAC (16200) 61 m² • 2 pièces • 1 chambre Surf. terrain : 400 m² •…",
   "type": "maison",
@@ -9186,7 +9441,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 4,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -9195,15 +9450,40 @@
    {
     "date": "2026-10-02",
     "prix": 1200
+   },
+   {
+    "date": "2026-12-02",
+    "prix": 1100
    }
   ],
   "pieces": 6,
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-09-23",
-  "prix": 1200,
-  "statut": "disparu",
+  "prix": 1100,
+  "statut": "active",
   "surface": 149.0,
   "titre": "Maison 1 242 €/mois PONS (17800) 149 m² • 6 pièces • 4 chambres Cheminée • Surf.…",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.laforet.com/agence-immobiliere/saintes-centre/louer/saintes/maison-3-pieces-53015609": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 2,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 850
+   }
+  ],
+  "pieces": 3,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 850,
+  "statut": "active",
+  "surface": 68.0,
+  "titre": "Maison 850 €/mois SAINTES (17100) 68 m² • 3 pièces • 2 chambres 1 salle d'eau",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -9331,6 +9611,48 @@
   "surface": 84.0,
   "titre": "Appartement 1 230 €/mois SALON DE PROVENCE (13300) 84 m² • 4 pièces • 3 chambres…",
   "type": "appartement",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.laforet.com/agence-immobiliere/saujon/louer/la-chay/maison-4-pieces-53018668": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 3,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 980
+   }
+  ],
+  "pieces": 4,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 980,
+  "statut": "active",
+  "surface": 89.0,
+  "titre": "Maison 980 €/mois LA CHAY (17600) 89 m² • 4 pièces • 3 chambres Surf. terrain : 437 m² • Terrasse • Accès handicapé • 1 salle d'eau",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.laforet.com/agence-immobiliere/saujon/louer/le-gua/maison-4-pieces-53035655": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 3,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 850
+   }
+  ],
+  "pieces": 4,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 850,
+  "statut": "active",
+  "surface": 83.0,
+  "titre": "Maison 850 €/mois LE GUA (17600) 83 m² • 4 pièces • 3 chambres Surf. terrain : 300 m² • Terrasse • 1 salle d'eau",
+  "type": "maison",
   "ville_agence": "Bayonne"
  },
  "https://www.laforet.com/agence-immobiliere/savigny-sur-orge/louer/saint-michel-sur-orge/appartement-2-pieces-52991950": {
@@ -9529,6 +9851,27 @@
   "type": "maison",
   "ville_agence": "Bayonne"
  },
+ "https://www.laforet.com/agence-immobiliere/thouars/louer/thouars/maison-2-pieces-21658051": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 1,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 480
+   }
+  ],
+  "pieces": 2,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 480,
+  "statut": "active",
+  "surface": 49.0,
+  "titre": "Maison 480 €/mois THOUARS (79100) 49 m² • 2 pièces • 1 chambre 1 salle d'eau",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
  "https://www.laforet.com/agence-immobiliere/thouars/louer/thouars/maison-2-pieces-22143600": {
   "agence": "Laforêt (64, maisons)",
   "chambres": 1,
@@ -9571,6 +9914,27 @@
   "type": "maison",
   "ville_agence": "Bayonne"
  },
+ "https://www.laforet.com/agence-immobiliere/thouars/louer/thouars/maison-3-pieces-22209643": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 2,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 624
+   }
+  ],
+  "pieces": 3,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 624,
+  "statut": "active",
+  "surface": 60.0,
+  "titre": "Maison 624 €/mois THOUARS (79100) 60 m² • 3 pièces • 2 chambres Surf. terrain : 30 m² • Garage • 1 cave • 1 salle d'eau",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
  "https://www.laforet.com/agence-immobiliere/thouars/louer/thouars/maison-3-pieces-22725100": {
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
@@ -9596,18 +9960,22 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-09-23",
     "prix": 710
+   },
+   {
+    "date": "2026-12-02",
+    "prix": 680
    }
   ],
   "pieces": 3,
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-09-23",
-  "prix": 710,
-  "statut": "disparu",
+  "prix": 680,
+  "statut": "active",
   "surface": 84.0,
   "titre": "Maison 710 €/mois THOUARS (79100) 84 m² • 3 pièces • 2 chambres Surf. terrain : 350 m²…",
   "type": "maison",
@@ -9638,7 +10006,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -9653,9 +10021,30 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-09-23",
   "prix": 730,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 88.0,
-  "titre": "Maison 760 €/mois THOUARS (79100) 88 m² • 4 pièces • 2 chambres Surf. terrain : 109 m²",
+  "titre": "Maison 730 €/mois THOUARS (79100) 88 m² • 4 pièces • 2 chambres Surf. terrain : 109 m² • 1 salle de bain",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.laforet.com/agence-immobiliere/thouars/louer/thouars/maison-5-pieces-21969150": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 4,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-02",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 770
+   }
+  ],
+  "pieces": 5,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-02",
+  "prix": 770,
+  "statut": "active",
+  "surface": 102.0,
+  "titre": "Maison 770 €/mois THOUARS (79100) 102 m² • 5 pièces • 4 chambres Surf. terrain : 500 m² • 1 salle d'eau",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -9663,7 +10052,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-11-04",
+  "derniere_vue": "2026-12-02",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -9672,13 +10061,17 @@
    {
     "date": "2026-10-29",
     "prix": 760
+   },
+   {
+    "date": "2026-12-02",
+    "prix": 680
    }
   ],
   "pieces": 4,
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-09-23",
-  "prix": 760,
-  "statut": "disparu",
+  "prix": 680,
+  "statut": "active",
   "surface": 110.0,
   "titre": "Maison 790 €/mois VAL EN VIGNES (79290) 110 m² • 4 pièces • 3 chambres Surf. terrain :…",
   "type": "maison",
@@ -12201,7 +12594,7 @@
   "prix": 1300,
   "statut": "active",
   "surface": 76.76,
-  "titre": "Location Appartement 3 pièces 76,76 m2 Biarritz - Saint-Charles - Phare - Larochefoucauld",
+  "titre": "Location Appartement 3 pièces 76 m2 Biarritz - Saint-Charles - Phare - Larochefoucauld",
   "type": "appartement",
   "ville_agence": "Anglet"
  },
