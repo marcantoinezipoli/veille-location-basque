@@ -3142,7 +3142,7 @@
   "prix": 685,
   "statut": "active",
   "surface": 50.0,
-  "titre": "Exclusivité BAYONNE 64 700 € par mois charges comprises 50,1 m2 , appartement , 2 pcs",
+  "titre": "BAYONNE 64 700 € par mois charges comprises 50,1 m2 , appartement , 2 pcs",
   "type": "appartement",
   "ville_agence": "Bayonne"
  },
@@ -6895,7 +6895,7 @@
   "prix": 850,
   "statut": "active",
   "surface": 163.0,
-  "titre": "0 / 0 Maison 850 €/mois SAINT AUBIN DE BAUBIGNE (79700) 163 m² • 6 pièces • 5 chambres Cheminée • Surf. terrain : 400 m² • 1 salle de bain •",
+  "titre": "Maison 850 €/mois SAINT AUBIN DE BAUBIGNE (79700) 163 m² • 6 pièces • 5 chambres…",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -9977,18 +9977,18 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-10-07",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
-    "date": "2026-10-02",
+    "date": "2026-12-03",
     "prix": 615
    }
   ],
   "pieces": 2,
   "position": "Bayonne (ville de l'agence)",
-  "premiere_vue": "2026-10-02",
+  "premiere_vue": "2026-12-03",
   "prix": 615,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 60.0,
   "titre": "Maison 615 €/mois THOUARS (79100) 60 m² • 2 pièces • 1 chambre 1 cave • 1 salle d'eau",
   "type": "maison",
@@ -10661,6 +10661,27 @@
   "statut": "disparu",
   "surface": 56.82,
   "titre": "Appartement 3 pièce(s) 2 chambre(s) 56.82 m²",
+  "type": "appartement",
+  "ville_agence": "Anglet"
+ },
+ "https://www.lelogisbasque.fr/location/1-anglet/appartement/2384-vue-superbe-stationnement-cave-et-loggia-vitree-pour-ce-grand-t2-a-anglet": {
+  "agence": "Le Logis Basque",
+  "chambres": 1,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-03",
+  "historique_prix": [
+   {
+    "date": "2026-12-03",
+    "prix": 890
+   }
+  ],
+  "pieces": 2,
+  "position": "Anglet (ville de l'agence)",
+  "premiere_vue": "2026-12-03",
+  "prix": 890,
+  "statut": "active",
+  "surface": 49.05,
+  "titre": "Coup de coeur Appartement 2 pièce(s) 1 chambre(s) 49.05 m² Anglet (64600) 890 € CC*",
   "type": "appartement",
   "ville_agence": "Anglet"
  },
@@ -11518,7 +11539,7 @@
   "prix": 878,
   "statut": "active",
   "surface": 72.0,
-  "titre": "Appartement Bayonne Appartement Bayonne Bayonne | 64100 878 € | 72 m² | Réf B8531800",
+  "titre": "Appartement Bayonne",
   "type": "appartement",
   "ville_agence": "Bayonne"
  },
