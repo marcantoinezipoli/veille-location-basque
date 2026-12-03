@@ -26,16 +26,16 @@
  "http://www.immobiarritz.fr/fiches/3-33-28_61354200/guethary-appartement-2-pieces-meuble-dans-une-residence-haut-de-gamme-recente.html": {
   "agence": "Immobiarritz",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "prix": 729
    }
   ],
   "pieces": 2,
   "position": "Biarritz (ville de l'agence)",
-  "premiere_vue": "2026-12-02",
+  "premiere_vue": "2026-12-03",
   "prix": 729,
   "statut": "active",
   "surface": 41.0,
@@ -69,10 +69,10 @@
   "agence": "Immobiarritz",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "pieces": 4,
   "position": "Biarritz (ville de l'agence)",
-  "premiere_vue": "2026-12-02",
+  "premiere_vue": "2026-12-03",
   "statut": "active",
   "surface": 115.0,
   "titre": "http://www.immobiarritz.fr/fiches/4-40-26_59836763/saint-jean-de-luz-acotz-maison-de-plain-pied-avec-terrasse-vue-mer-a-100m-de-la-plage.html",
@@ -104,16 +104,16 @@
   "agence": "Immobiarritz",
   "chambres": 4,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "prix": 2070
    }
   ],
   "pieces": 7,
   "position": "Biarritz (ville de l'agence)",
-  "premiere_vue": "2026-12-02",
+  "premiere_vue": "2026-12-03",
   "prix": 2070,
   "statut": "active",
   "surface": 212.0,
@@ -895,7 +895,7 @@
   "agence": "Nestenn (Bidart)",
   "chambres": 2,
   "classement": "match",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "dpe": "C",
   "historique_prix": [
    {
@@ -961,7 +961,7 @@
   "agence": "Nestenn (Bidart)",
   "chambres": 1,
   "classement": "match",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "dpe": "C",
   "historique_prix": [
    {
@@ -983,7 +983,7 @@
   "agence": "Nestenn (Bidart)",
   "chambres": 3,
   "classement": "match",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "dpe": "C",
   "historique_prix": [
    {
@@ -1005,7 +1005,7 @@
   "agence": "Nestenn (Bidart)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-15",
@@ -1026,7 +1026,7 @@
   "agence": "Nestenn (Bidart)",
   "chambres": 2,
   "classement": "match",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "dpe": "C",
   "historique_prix": [
    {
@@ -1107,7 +1107,7 @@
   "agence": "Nestenn (Bidart)",
   "chambres": 2,
   "classement": "match",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-08",
@@ -1395,7 +1395,7 @@
  "https://www.acotztarra.com/location-à-l-année-au-pays-basque/342-appartement.html": {
   "agence": "Acotztarra",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "dpe": "D",
   "historique_prix": [
    {
@@ -1537,7 +1537,7 @@
  "https://www.agence-benquet.com/appartement-maison/anglet-quartier-larochefoucauld-t2": {
   "agence": "Agence Benquet",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-17",
@@ -1576,7 +1576,7 @@
  "https://www.agence-benquet.com/appartement-maison/arcangues-proche-bourg-bergerie": {
   "agence": "Agence Benquet",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-02",
@@ -1835,7 +1835,7 @@
  "https://www.agence-benquet.com/appartement-maison/biarritz-rue-de-la-poste-appartement-t3-meuble-traversant-avec-balcon-loggia-et-cave": {
   "agence": "Agence Benquet",
   "classement": "match",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-30",
@@ -1855,7 +1855,7 @@
  "https://www.agence-benquet.com/appartement-maison/biarritz-verdun-t5": {
   "agence": "Agence Benquet",
   "classement": "match",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-24",
@@ -1917,7 +1917,7 @@
   "agence": "AJP Mateille Biarritz",
   "chambres": 2,
   "classement": "match",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-30",
@@ -1934,10 +1934,28 @@
   "type": "appartement",
   "ville_agence": "Anglet"
  },
+ "https://www.ajp-immobilier.com/annonces/locations/appartement/villefranque-64/59044940": {
+  "agence": "AJP Mateille Biarritz",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-03",
+  "historique_prix": [
+   {
+    "date": "2026-12-03",
+    "prix": 590
+   }
+  ],
+  "position": "Biarritz (ville de l'agence)",
+  "premiere_vue": "2026-12-03",
+  "prix": 590,
+  "statut": "active",
+  "titre": "Appartement",
+  "type": "appartement",
+  "ville_agence": "Biarritz"
+ },
  "https://www.ajp-immobilier.com/annonces/locations/local_professionnel/anglet-64/55329510": {
   "agence": "AJP Mateille Biarritz",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-04",
@@ -1968,7 +1986,7 @@
   "position": "Biarritz (ville de l'agence)",
   "premiere_vue": "2026-11-19",
   "prix": 1280,
-  "statut": "active",
+  "statut": "disparu",
   "titre": "Local commercial",
   "ville_agence": "Biarritz"
  },
@@ -1992,7 +2010,7 @@
  "https://www.ajp-immobilier.com/annonces/locations/local_professionnel/saint-jean-de-luz-64/60372591": {
   "agence": "AJP Mateille Biarritz",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-04",
@@ -2030,7 +2048,7 @@
  "https://www.ajp-immobilier.com/recherche?agency_id=367652&property=appartement&listing_type=rent": {
   "agence": "AJP Mateille Biarritz",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "position": "Biarritz (ville de l'agence)",
   "premiere_vue": "2026-11-03",
   "statut": "active",
@@ -2060,7 +2078,7 @@
  "https://www.century21.fr/projet-immobilier?localisation=27921&filtre=rent&type=appartement": {
   "agence": "Century 21 (Anglet, toutes agences)",
   "classement": "exclu",
-  "derniere_vue": "2026-12-01",
+  "derniere_vue": "2026-12-03",
   "position": "Anglet (ville de l'agence)",
   "premiere_vue": "2026-09-15",
   "statut": "active",
@@ -2093,7 +2111,7 @@
  "https://www.century21.fr/projet-immobilier?localisation=28023&filtre=rent&type=appartement": {
   "agence": "Century 21 (Bidart, toutes agences)",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "position": "Bidart (ville de l'agence)",
   "premiere_vue": "2026-09-15",
   "statut": "active",
@@ -2169,7 +2187,7 @@
  "https://www.century21.fr/trouver_logement/detail/15717590057": {
   "agence": "Century 21 (Biarritz, toutes agences)",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-14",
@@ -2198,7 +2216,7 @@
  "https://www.century21.fr/trouver_logement/detail/15852141764": {
   "agence": "Century 21 (Bidart, toutes agences)",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-29",
@@ -2448,7 +2466,7 @@
  "https://www.century21.fr/trouver_logement/detail/16935463112": {
   "agence": "Century 21 (Bayonne, toutes agences)",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-19",
@@ -2485,7 +2503,7 @@
  "https://www.century21.fr/trouver_logement/detail/16937861793": {
   "agence": "Century 21 (Bayonne, toutes agences)",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-15",
@@ -2674,7 +2692,7 @@
  "https://www.century21.fr/trouver_logement/detail/16975944963": {
   "agence": "Century 21 (Bidart, toutes agences)",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "position": "Bidart (ville de l'agence)",
   "premiere_vue": "2026-10-08",
   "statut": "active",
@@ -2826,7 +2844,7 @@
   "agence": "Century 21 (Bidart, toutes agences)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-21",
@@ -2864,7 +2882,7 @@
  "https://www.century21.fr/trouver_logement/detail/17072226940": {
   "agence": "Century 21 (Bidart, toutes agences)",
   "classement": "match",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-26",
@@ -2919,10 +2937,10 @@
  "https://www.century21.fr/trouver_logement/detail/17081241430": {
   "agence": "Century 21 (Biarritz, toutes agences)",
   "classement": "exclu",
-  "derniere_vue": "2026-11-16",
+  "derniere_vue": "2026-12-03",
   "position": "Biarritz (ville de l'agence)",
   "premiere_vue": "2026-11-09",
-  "statut": "disparu",
+  "statut": "active",
   "titre": "HENDAYE 64 595 € par mois charges comprises 37,0 m2 , appartement , 2 pcs",
   "type": "appartement",
   "ville_agence": "Biarritz"
@@ -2930,10 +2948,10 @@
  "https://www.century21.fr/trouver_logement/detail/17081966424": {
   "agence": "Century 21 (Biarritz, toutes agences)",
   "classement": "exclu",
-  "derniere_vue": "2026-11-27",
+  "derniere_vue": "2026-12-03",
   "position": "Biarritz (ville de l'agence)",
   "premiere_vue": "2026-11-02",
-  "statut": "disparu",
+  "statut": "active",
   "titre": "HENDAYE 64 615 € par mois charges comprises 27,7 m2 , appartement , 1 pc",
   "type": "appartement",
   "ville_agence": "Biarritz"
@@ -2953,7 +2971,7 @@
   "agence": "Century 21 (Bidart, toutes agences)",
   "chambres": 3,
   "classement": "match",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-16",
@@ -2973,7 +2991,7 @@
  "https://www.century21.fr/trouver_logement/detail/17114045854": {
   "agence": "Century 21 (Biarritz, toutes agences)",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-17",
@@ -3042,7 +3060,7 @@
  "https://www.century21.fr/trouver_logement/detail/17172384855": {
   "agence": "Century 21 (Bidart, toutes agences)",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-26",
@@ -3061,7 +3079,7 @@
  "https://www.century21.fr/trouver_logement/detail/17172501629": {
   "agence": "Century 21 (Bidart, toutes agences)",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-26",
@@ -3111,11 +3129,21 @@
  "https://www.century21.fr/trouver_logement/detail/17187098442": {
   "agence": "Century 21 (Bayonne, toutes agences)",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
-  "position": "Bayonne (ville de l'agence)",
+  "derniere_vue": "2026-12-03",
+  "historique_prix": [
+   {
+    "date": "2026-12-02",
+    "prix": 685
+   }
+  ],
+  "pieces": 2,
+  "position": "quartier Petit Bayonne",
   "premiere_vue": "2026-12-02",
+  "prix": 685,
   "statut": "active",
-  "titre": "Voir le détail du bien",
+  "surface": 50.0,
+  "titre": "Exclusivité BAYONNE 64 700 € par mois charges comprises 50,1 m2 , appartement , 2 pcs",
+  "type": "appartement",
   "ville_agence": "Bayonne"
  },
  "https://www.century21agencenivadour-bayonne.com/trouver_logement/detail/15635506173": {
@@ -3182,7 +3210,7 @@
  "https://www.human-immobilier.fr/annonce-location-appartement-bayonne_20-639": {
   "agence": "Human Immobilier Anglet",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-15",
@@ -3242,7 +3270,7 @@
  "https://www.human-immobilier.fr/annonce-location-appartement-bidache_21-704": {
   "agence": "Human Immobilier Anglet",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-23",
@@ -3266,7 +3294,7 @@
  "https://www.human-immobilier.fr/annonce-location-appartement-castets_20-643": {
   "agence": "Human Immobilier Anglet",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-25",
@@ -3286,7 +3314,7 @@
  "https://www.human-immobilier.fr/annonce-location-appartement-saubusse_20-618": {
   "agence": "Human Immobilier Anglet",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-04",
@@ -3310,7 +3338,7 @@
  "https://www.human-immobilier.fr/annonce-location-appartement-soustons_20-281": {
   "agence": "Human Immobilier Anglet",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-15",
@@ -3622,7 +3650,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-27",
@@ -3731,7 +3759,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -3835,7 +3863,7 @@
   "agence": "Laforêt (64, appartements)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-15",
@@ -3856,7 +3884,7 @@
   "agence": "Laforêt (64, appartements)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-15",
@@ -3940,7 +3968,7 @@
   "agence": "Laforêt (64, appartements)",
   "chambres": 2,
   "classement": "match",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-30",
@@ -3961,7 +3989,7 @@
   "agence": "Laforêt (64, appartements)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-04",
@@ -4346,7 +4374,7 @@
   "agence": "Laforêt (64, appartements)",
   "chambres": 4,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-26",
@@ -4642,7 +4670,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-27",
@@ -4663,7 +4691,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -4746,7 +4774,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-24",
@@ -5022,7 +5050,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -5064,7 +5092,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -5110,7 +5138,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -5485,7 +5513,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-24",
@@ -5906,7 +5934,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 4,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-06",
@@ -5927,7 +5955,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-06",
@@ -6074,7 +6102,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 5,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -6179,7 +6207,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -6686,7 +6714,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-03",
@@ -6728,7 +6756,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -6833,7 +6861,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -6850,11 +6878,32 @@
   "type": "maison",
   "ville_agence": "Bayonne"
  },
+ "https://www.laforet.com/agence-immobiliere/mauleon/louer/mauleon/maison-6-pieces-22338611": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 5,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-03",
+  "historique_prix": [
+   {
+    "date": "2026-12-03",
+    "prix": 850
+   }
+  ],
+  "pieces": 6,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-03",
+  "prix": 850,
+  "statut": "active",
+  "surface": 163.0,
+  "titre": "0 / 0 Maison 850 €/mois SAINT AUBIN DE BAUBIGNE (79700) 163 m² • 6 pièces • 5 chambres Cheminée • Surf. terrain : 400 m² • 1 salle de bain •",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
  "https://www.laforet.com/agence-immobiliere/mauleon/louer/saint-amand-sur-sevre/maison-2-pieces-52273640": {
   "agence": "Laforêt (64, maisons)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -6925,7 +6974,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-30",
@@ -6988,7 +7037,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -7009,7 +7058,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -7030,7 +7079,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 4,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -7139,7 +7188,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-24",
@@ -7185,7 +7234,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -7198,7 +7247,7 @@
   "prix": 700,
   "statut": "active",
   "surface": 85.0,
-  "titre": "Maison 700 €/mois MONTENDRE (17130) 85 m² • 4 pièces • 3 chambres Surface : 84.79 m² • 4 pièces • 3 chbres",
+  "titre": "Maison 700 €/mois MONTENDRE (17130) 85 m² • 4 pièces • 3 chambres Surface : 84.79 m² •…",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -7748,7 +7797,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 4,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-27",
@@ -8235,7 +8284,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -8256,7 +8305,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-24",
@@ -8281,7 +8330,7 @@
   "agence": "Laforêt (64, appartements)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-15",
@@ -8343,7 +8392,7 @@
  "https://www.laforet.com/agence-immobiliere/pau/louer/pau/appartement-1-piece-21702658": {
   "agence": "Laforêt (64, appartements)",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-05",
@@ -8363,7 +8412,7 @@
  "https://www.laforet.com/agence-immobiliere/pau/louer/pau/appartement-1-piece-21985510": {
   "agence": "Laforêt (64, appartements)",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-29",
@@ -8387,7 +8436,7 @@
  "https://www.laforet.com/agence-immobiliere/pau/louer/pau/appartement-1-piece-52833230": {
   "agence": "Laforêt (64, appartements)",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-02",
@@ -8412,7 +8461,7 @@
   "agence": "Laforêt (64, appartements)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -8475,7 +8524,7 @@
   "agence": "Laforêt (64, appartements)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-27",
@@ -8517,7 +8566,7 @@
   "agence": "Laforêt (64, appartements)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-13",
@@ -8563,7 +8612,7 @@
   "agence": "Laforêt (64, appartements)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-22",
@@ -8647,7 +8696,7 @@
   "agence": "Laforêt (64, appartements)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-30",
@@ -8668,7 +8717,7 @@
   "agence": "Laforêt (64, appartements)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-02",
@@ -9321,7 +9370,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-24",
@@ -9388,7 +9437,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -9430,7 +9479,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -9451,7 +9500,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-24",
@@ -9501,7 +9550,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -9669,7 +9718,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -9840,7 +9889,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -9853,7 +9902,7 @@
   "prix": 580,
   "statut": "active",
   "surface": 60.0,
-  "titre": "Maison 580 €/mois LORETZ D ARGENTON (79290) 60 m² • 3 pièces • 1 chambre Surf. terrain : 450 m² • 1 salle d'eau",
+  "titre": "Maison 580 €/mois LORETZ D ARGENTON (79290) 60 m² • 3 pièces • 1 chambre Surf. terrain…",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -9970,7 +10019,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -10012,7 +10061,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -10058,7 +10107,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -10083,7 +10132,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 4,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -10104,7 +10153,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -10125,7 +10174,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 3,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -10531,7 +10580,7 @@
  "https://www.lelogisbasque.fr/location/1-anglet/appartement/2378-adorable-t1-bis-avec-alcove-a-usage-de-chambre-balcon-et-stationnement-a-anglet": {
   "agence": "Le Logis Basque",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-21",
@@ -10556,7 +10605,7 @@
   "agence": "Le Logis Basque",
   "chambres": 3,
   "classement": "match",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-24",
@@ -10619,7 +10668,7 @@
   "agence": "Le Logis Basque",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -10657,6 +10706,27 @@
   "type": "maison",
   "ville_agence": "Anglet"
  },
+ "https://www.lelogisbasque.fr/location/1-anglet/maison/2387-belle-maison-individuelle-entierement-renovee-a-anglet-proche-cantau": {
+  "agence": "Le Logis Basque",
+  "chambres": 4,
+  "classement": "match",
+  "derniere_vue": "2026-12-03",
+  "historique_prix": [
+   {
+    "date": "2026-12-03",
+    "prix": 1715
+   }
+  ],
+  "pieces": 5,
+  "position": "Anglet (ville de l'agence)",
+  "premiere_vue": "2026-12-03",
+  "prix": 1715,
+  "statut": "active",
+  "surface": 115.63,
+  "titre": "Maison 5 pièce(s) 4 chambre(s) 115.63 m²",
+  "type": "maison",
+  "ville_agence": "Anglet"
+ },
  "https://www.lelogisbasque.fr/location/100-ciboure/appartement/2373-adorable-t2-recent-avec-terrasse-de-15m-et-2-stationnements-privatifs-a-ciboure": {
   "agence": "Le Logis Basque",
   "chambres": 1,
@@ -10672,7 +10742,7 @@
   "position": "Anglet (ville de l'agence)",
   "premiere_vue": "2026-11-12",
   "prix": 701,
-  "statut": "active",
+  "statut": "disparu",
   "surface": 42.5,
   "titre": "Appartement 2 pièce(s) 1 chambre(s) 42.5 m² Ciboure (64500) 701 € CC*",
   "type": "appartement",
@@ -10745,7 +10815,7 @@
   "agence": "Le Logis Basque",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-21",
@@ -11265,7 +11335,7 @@
   "agence": "Le Logis Basque",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-09",
@@ -11431,6 +11501,27 @@
   "type": "appartement",
   "ville_agence": "Bayonne"
  },
+ "https://www.manoirdefrance.fr/location,appartement-A-louer-t3-de-72-m2-au-coeur-du-petit-bayonne,B8531800": {
+  "agence": "Manoir de France",
+  "classement": "match",
+  "derniere_vue": "2026-12-03",
+  "dpe": "C",
+  "historique_prix": [
+   {
+    "date": "2026-12-03",
+    "prix": 878
+   }
+  ],
+  "pieces": 3,
+  "position": "quartier Petit Bayonne",
+  "premiere_vue": "2026-12-03",
+  "prix": 878,
+  "statut": "active",
+  "surface": 72.0,
+  "titre": "Appartement Bayonne Appartement Bayonne Bayonne | 64100 878 € | 72 m² | Réf B8531800",
+  "type": "appartement",
+  "ville_agence": "Bayonne"
+ },
  "https://www.manoirdefrance.fr/location,appartement-A-louer-t4-vide-au-coeur-de-bayonne-A-proximitA-de-la-cath,B779000": {
   "agence": "Manoir de France",
   "chambres": 3,
@@ -11563,7 +11654,7 @@
  "https://www.manoirdefrance.fr/location,appartement-appartement-90m2-bayonne-logement-etudiant-uniquement-,2105": {
   "agence": "Manoir de France",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-23",
@@ -11602,7 +11693,7 @@
  "https://www.manoirdefrance.fr/location,appartement-appartement-t2-meublA-avec-terrasse-tarnos,B3055000": {
   "agence": "Manoir de France",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-12-01",
   "statut": "active",
@@ -11614,17 +11705,17 @@
  "https://www.manoirdefrance.fr/location,appartement-appartement-t3-5872m2-biarritz,388-1093": {
   "agence": "Manoir de France",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "dpe": "D",
   "historique_prix": [
    {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "prix": 884
    }
   ],
   "pieces": 3,
   "position": "Biarritz (ville de l'agence)",
-  "premiere_vue": "2026-12-02",
+  "premiere_vue": "2026-12-03",
   "prix": 884,
   "statut": "active",
   "surface": 60.0,
@@ -11734,7 +11825,7 @@
  "https://www.manoirdefrance.fr/location,appartement-bel-appartement-t3-bayonne-marAchal-soult,290": {
   "agence": "Manoir de France",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "dpe": "F",
   "historique_prix": [
    {
@@ -11819,7 +11910,7 @@
  "https://www.manoirdefrance.fr/location,maison-maison-de-ville-7-piAces-207-m2,B2924000": {
   "agence": "Manoir de France",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-09-04",
@@ -11880,7 +11971,7 @@
  "https://www.manoirdefrance.fr/location,maison-mouguerre-corps-de-ferme-renove-et-meuble-t3,B297500SO": {
   "agence": "Manoir de France",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-10-16",
@@ -11918,7 +12009,7 @@
  "https://www.manoirdefrance.fr/location,maison-spacieuse-maison-individuelle-A-saint-pierre-d-irube,3041000": {
   "agence": "Manoir de France",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-18",
@@ -12105,9 +12196,9 @@
  "https://www.olaizola.immo/annonces/fiches/3-32-34_58619072/biarritz-a-louer-bail-mobilite-studio-meuble-vue-ocean.html": {
   "agence": "Agence Olaizola",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "position": "Biarritz (ville de l'agence)",
-  "premiere_vue": "2026-12-02",
+  "premiere_vue": "2026-12-03",
   "statut": "active",
   "titre": "https://www.olaizola.immo/annonces/fiches/3-32-34_58619072/biarritz-a-louer-bail-mobilite-studio-meuble-vue-ocean.html",
   "ville_agence": "Biarritz"
@@ -12125,9 +12216,9 @@
  "https://www.olaizola.immo/annonces/fiches/3-32-34_59176809/biarritz-studio-meuble-bail-mobilite.html": {
   "agence": "Agence Olaizola",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "position": "Biarritz (ville de l'agence)",
-  "premiere_vue": "2026-12-02",
+  "premiere_vue": "2026-12-03",
   "statut": "active",
   "titre": "https://www.olaizola.immo/annonces/fiches/3-32-34_59176809/biarritz-studio-meuble-bail-mobilite.html",
   "ville_agence": "Biarritz"
@@ -12135,9 +12226,9 @@
  "https://www.olaizola.immo/annonces/fiches/3-32-34_60725882/saint-jean-de-luz-studio-meuble-a-louer-a-l-annee.html": {
   "agence": "Agence Olaizola",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "position": "Biarritz (ville de l'agence)",
-  "premiere_vue": "2026-12-02",
+  "premiere_vue": "2026-12-03",
   "statut": "active",
   "titre": "https://www.olaizola.immo/annonces/fiches/3-32-34_60725882/saint-jean-de-luz-studio-meuble-a-louer-a-l-annee.html",
   "ville_agence": "Biarritz"
@@ -12158,9 +12249,9 @@
  "https://www.olaizola.immo/annonces/fiches/3-32-34_61666929/biarritz-beaurivage-a-louer-a-l-annee-studio-vide.html": {
   "agence": "Agence Olaizola",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "position": "quartier Beaurivage",
-  "premiere_vue": "2026-12-02",
+  "premiere_vue": "2026-12-03",
   "statut": "active",
   "titre": "https://www.olaizola.immo/annonces/fiches/3-32-34_61666929/biarritz-beaurivage-a-louer-a-l-annee-studio-vide.html",
   "ville_agence": "Biarritz"
@@ -12168,9 +12259,9 @@
  "https://www.olaizola.immo/annonces/fiches/3-32-35_58561148/saint-pee-sur-nivelle-a-louer-a-l-annee-t2-vide.html": {
   "agence": "Agence Olaizola",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "position": "Biarritz (ville de l'agence)",
-  "premiere_vue": "2026-12-02",
+  "premiere_vue": "2026-12-03",
   "statut": "active",
   "titre": "https://www.olaizola.immo/annonces/fiches/3-32-35_58561148/saint-pee-sur-nivelle-a-louer-a-l-annee-t2-vide.html",
   "ville_agence": "Biarritz"
@@ -12210,9 +12301,9 @@
  "https://www.olaizola.immo/annonces/fiches/4-39_61654198/bidart-colocation-etudiante-en-maison-neuve-grande-terrasse-et-piscine-500-cc-chambre.html": {
   "agence": "Agence Olaizola",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "position": "Bidart (ville de l'agence)",
-  "premiere_vue": "2026-12-02",
+  "premiere_vue": "2026-12-03",
   "statut": "active",
   "titre": "https://www.olaizola.immo/annonces/fiches/4-39_61654198/bidart-colocation-etudiante-en-maison-neuve-grande-terrasse-et-piscine-500-cc-chambre.html",
   "ville_agence": "Bidart"
@@ -12277,7 +12368,7 @@
  "https://www.orpi.com/annonce-location-appartement-t1-anglet-64600-9058a702-ca68-46e2-bba1-ae5c1932a9f5": {
   "agence": "Orpi Agence des 5 Cantons",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-12",
@@ -12357,7 +12448,7 @@
  "https://www.orpi.com/annonce-location-appartement-t1-biarritz-64200-ee8d6eec-1ef0-4664-9454-54e2d1902226": {
   "agence": "Orpi Agence des 5 Cantons",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -12439,7 +12530,7 @@
   "agence": "Orpi Agence des 5 Cantons",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "dpe": "A",
   "historique_prix": [
    {
@@ -12568,7 +12659,7 @@
   "agence": "Orpi Agence des 5 Cantons",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "historique_prix": [
    {
     "date": "2026-11-12",
@@ -12653,7 +12744,7 @@
   "agence": "Orpi Agence des 5 Cantons",
   "chambres": 2,
   "classement": "match",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "dpe": "A",
   "historique_prix": [
    {
@@ -12776,10 +12867,10 @@
  "https://www.squarehabitat.fr/annonces/location/bien/appartement/immobilier/nouvelle-aquitaine/landes/tarnos-40220": {
   "agence": "Square Habitat Bidart",
   "classement": "exclu",
-  "derniere_vue": "2026-11-28",
+  "derniere_vue": "2026-12-03",
   "position": "Bidart (ville de l'agence)",
   "premiere_vue": "2026-09-06",
-  "statut": "disparu",
+  "statut": "active",
   "titre": "Location appartement Tarnos (40220)",
   "type": "appartement",
   "ville_agence": "Bidart"
@@ -12892,7 +12983,7 @@
  "https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/saint-vincent-de-tyrosse/a391f881-7856-4678-bc14-fb670779c073": {
   "agence": "Square Habitat Bidart",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "pieces": 3,
   "position": "Bidart (ville de l'agence)",
   "premiere_vue": "2026-11-24",
@@ -13033,7 +13124,7 @@
   "agence": "Square Habitat Bidart",
   "chambres": 2,
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-03",
   "dpe": "F",
   "historique_prix": [
    {
