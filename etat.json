@@ -843,7 +843,7 @@
    "classement": "exclu",
    "contexte": "Ancienne bergerie rénovée avec goût – Maison de caractère aux prestations haut de gamme 161m² 2 529€",
    "derniere_vue": "2026-12-03",
-   "ecart_prix_pct": 0,
+   "ecart_prix_pct": 1,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -2274,7 +2274,7 @@
    "derniere_vue": "2026-12-03",
    "description": "Situé à BIARRITZ, dans une résidence calme, en location non meublée, T4 de 124m² en duplex avec garage privatif.Il se compose :- Au rez-de chaussée : 3 chambres dont une avec dressing, une salle de bain avec WC, un garage privatif avec accès direct à l'appartement et un cellier- À l'étage : le séjour, la cuisine et une salle d'eau avec WCIl possède aussi une terrasse sur chaque niveau.Disponible de suite !Les charges comprennent la taxe d'ordures ménagères, l'entretien annuel de la chaudière gaz et les charges de copropriété. Appartement Duplex à louer 4 pièces - 124,06 m 2 BIARRITZ - 64 Retour aux résultats Créer une alerte Modifier la recherche Accueil Location Location Appartement Location Appartement Pyrenees-Atlantiques (64) Location Appartement BIARRITZ (64200) Appartement Duplex à louer 4 pièces - 124,06 m 2 BIARRITZ - 64 Ref : 16358 1 814 € par mois charges comprises Voir sur la carte 1/8 2/8 3/8 4/8 5/8 6/8 + 2 7/8 8/8 Exclusivité Envoyer un message Message Téléphoner à l'agence Téléphoner Planifier une visite et déposer un dossier Envoyer ce bien à un ami Description Situé à BIARRITZ, dans une résidence calme, en location non meublée, T4 de 124m² en duplex avec garage pri",
    "dpe": null,
-   "ecart_prix_pct": -7,
+   "ecart_prix_pct": -6,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -3047,7 +3047,7 @@
    "chambres": null,
    "classement": "exclu",
    "contexte": "Trier par : Ville Biens Prix Location parking BORDEAUX 90 C.C. € / mois Box fermé - 17 rue saint jean - bordeaux - box fermé (n°2) au sous-sol ...",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "itineraire_pos": "43.4929,-1.4748",
    "itineraire_source": "route",
    "km_hopital": 3.0,
@@ -3079,7 +3079,7 @@
    "chambres": null,
    "classement": "exclu",
    "contexte": "Trier par : Ville Biens Prix Location parking BORDEAUX 90 C.C. € / mois Box fermé - 17 rue saint jean - bordeaux - box fermé (n°2) au sous-sol ...",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "itineraire_pos": "43.4929,-1.4748",
    "itineraire_source": "route",
    "km_hopital": 3.0,
@@ -3111,7 +3111,7 @@
    "chambres": null,
    "classement": "exclu",
    "contexte": "Trier par : Ville Biens Prix Location parking BORDEAUX 90 C.C. € / mois Box fermé - 17 rue saint jean - bordeaux - box fermé (n°2) au sous-sol ...",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "itineraire_pos": "43.4929,-1.4748",
    "itineraire_source": "route",
    "km_hopital": 3.0,
@@ -5242,6 +5242,45 @@
    "url": "https://www.laforet.com/agence-immobiliere/moncoutant-sur-sevre/louer/moncoutant-sur-sevre/maison-2-pieces-22145794#section-video",
    "ville_agence": "Bayonne"
   },
+  "https://www.laforet.com/agence-immobiliere/moncoutant-sur-sevre/louer/moncoutant-sur-sevre/maison-2-pieces-22217636": {
+   "agence": "Laforêt (64, maisons)",
+   "atouts": [
+    "loyer 510 €"
+   ],
+   "chambres": 1,
+   "classement": "exclu",
+   "contexte": "0 / 0 Maison 510 €/mois MONCOUTANT SUR SEVRE (79320) 40 m² • 2 pièces • 1 chambre 1 salle d'eau En savoir plus Appeler",
+   "derniere_vue": "2026-12-03",
+   "ecart_prix_pct": 27,
+   "etiquette_prix": "au-dessus du marché",
+   "historique_prix": [
+    {
+     "date": "2026-12-03",
+     "prix": 510
+    }
+   ],
+   "itineraire_pos": "43.4929,-1.4748",
+   "itineraire_source": "route",
+   "km_hopital": 3.0,
+   "lat": 43.4929,
+   "lon": -1.4748,
+   "min_velo": 12,
+   "min_voiture": 5,
+   "motif_exclusion": "hors zone (79320)",
+   "pieces": 2,
+   "position": "Bayonne (ville de l'agence)",
+   "premiere_vue": "2026-12-03",
+   "prix": 510,
+   "prix_m2": 12.8,
+   "reserves": [],
+   "score": 2,
+   "statut": "active",
+   "surface": 40.0,
+   "titre": "Maison 510 €/mois MONCOUTANT SUR SEVRE (79320) 40 m² • 2 pièces • 1 chambre 1 salle d'eau",
+   "type": "maison",
+   "url": "https://www.laforet.com/agence-immobiliere/moncoutant-sur-sevre/louer/moncoutant-sur-sevre/maison-2-pieces-22217636#section-video",
+   "ville_agence": "Bayonne"
+  },
   "https://www.laforet.com/agence-immobiliere/moncoutant-sur-sevre/louer/moncoutant-sur-sevre/maison-4-pieces-52989310": {
    "agence": "Laforêt (64, maisons)",
    "atouts": [
@@ -6854,7 +6893,7 @@
    ],
    "chambres": 3,
    "classement": "exclu",
-   "contexte": "0 / 0 Maison 1 350 €/mois CHANIERS (17610) 105 m² • 4 pièces • 3 chambres Surf. terrain : 1300 m² En savoir plus Appeler",
+   "contexte": "0 / 0 Maison 1 350 €/mois CHANIERS (17610) 105 m² • 4 pièces • 3 chambres Cheminée • Surf. terrain : 1300 m² • 1 salle de bain • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-03",
    "ecart_prix_pct": 28,
    "etiquette_prix": "au-dessus du marché",
@@ -6881,7 +6920,7 @@
    "score": 4,
    "statut": "active",
    "surface": 105.0,
-   "titre": "Maison 1 350 €/mois CHANIERS (17610) 105 m² • 4 pièces • 3 chambres Surf. terrain :…",
+   "titre": "Maison 1 350 €/mois CHANIERS (17610) 105 m² • 4 pièces • 3 chambres Cheminée • Surf. terrain : 1300 m² • 1 salle de bain • 1 salle d'eau",
    "type": "maison",
    "url": "https://www.laforet.com/agence-immobiliere/saintes-centre/louer/chaniers/maison-4-pieces-52977844",
    "ville_agence": "Bayonne"
@@ -7576,6 +7615,49 @@
    "titre": "Maison 730 €/mois THOUARS (79100) 88 m² • 4 pièces • 2 chambres Surf. terrain : 109 m²…",
    "type": "maison",
    "url": "https://www.laforet.com/agence-immobiliere/thouars/louer/thouars/maison-4-pieces-52890037",
+   "ville_agence": "Bayonne"
+  },
+  "https://www.laforet.com/agence-immobiliere/thouars/louer/thouars/maison-4-pieces-53042593": {
+   "agence": "Laforêt (64, maisons)",
+   "atouts": [
+    "terrasse",
+    "cave",
+    "sous-sol",
+    "78 m²",
+    "loyer 700 €"
+   ],
+   "chambres": 3,
+   "classement": "exclu",
+   "contexte": "Nouveauté 1 / 12 Maison 700 €/mois THOUARS (79100) 78 m² • 4 pièces • 3 chambres Surf. terrain : 423 m² • Terrasse • Sous-sol • 1 cave En savoir plus Appeler",
+   "derniere_vue": "2026-12-03",
+   "ecart_prix_pct": -11,
+   "etiquette_prix": "bon prix",
+   "historique_prix": [
+    {
+     "date": "2026-12-03",
+     "prix": 700
+    }
+   ],
+   "itineraire_pos": "43.4929,-1.4748",
+   "itineraire_source": "route",
+   "km_hopital": 3.0,
+   "lat": 43.4929,
+   "lon": -1.4748,
+   "min_velo": 12,
+   "min_voiture": 5,
+   "motif_exclusion": "hors zone (79100)",
+   "pieces": 4,
+   "position": "Bayonne (ville de l'agence)",
+   "premiere_vue": "2026-12-03",
+   "prix": 700,
+   "prix_m2": 9.0,
+   "reserves": [],
+   "score": 10,
+   "statut": "active",
+   "surface": 78.0,
+   "titre": "Maison 700 €/mois THOUARS (79100) 78 m² • 4 pièces • 3 chambres Surf. terrain : 423 m² • Terrasse • Sous-sol • 1 cave",
+   "type": "maison",
+   "url": "https://www.laforet.com/agence-immobiliere/thouars/louer/thouars/maison-4-pieces-53042593",
    "ville_agence": "Bayonne"
   },
   "https://www.laforet.com/agence-immobiliere/thouars/louer/thouars/maison-5-pieces-21969150": {
@@ -8462,7 +8544,7 @@
    "classement": "exclu",
    "contexte": "Exclusivité Coup de coeur Appartement 2 pièce(s) 1 chambre(s) 24.59 m² Biarritz (64200) 590 € CC*",
    "derniere_vue": "2026-12-02",
-   "ecart_prix_pct": 53,
+   "ecart_prix_pct": 54,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -8529,6 +8611,60 @@
    "titre": "Appartement 2 pièce(s) 1 chambre(s) 51.61 m² Biarritz (64200) 690 € CC*",
    "type": "appartement",
    "url": "https://www.lelogisbasque.fr/location/80-biarritz/appartement/2372-t2-a-biarritz-beaurivage-avec-stationnement-privatif",
+   "ville_agence": "Biarritz"
+  },
+  "https://www.lelogisbasque.fr/location/80-biarritz/appartement/2386-superbe-t3-bis-au-coeur-du-parc-d-hiver-a-biarritz-a-louer-jusqu-au-30-juin-2027": {
+   "agence": "Le Logis Basque",
+   "atouts": [
+    "calme",
+    "à pied",
+    "84 m²",
+    "loyer 995 €"
+   ],
+   "chambres": 2,
+   "classement": "match",
+   "contexte": "Exclusivité Nouveauté Appartement 3 pièce(s) 2 chambre(s) 84.56 m² Biarritz (64200) 995 € CC*",
+   "derniere_vue": "2026-12-03",
+   "description": "Location Biarritz : Superbe T3 bis au coeur du Parc d'Hiver à BIARRITZ à louer jusqu'au 30 juin 2027. Appartement 3 pièce(s) 2 chambre(s) 84.56 m² Agence immobilière à Anglet Location Biarritz Appartement Laurence VISCARRET Négociatrice Appeler l'agent Contacter l'agent Contacter l'agent Retour aux résultats Télécharger la fiche Partager ce bien Exclusivité Nouveauté Afficher toutes les photos Appartement 3 pièce(s) 2 chambre(s) 84.56 m² Biarritz (64200) 995 € CC* * Charges comprises Référence 1970/BIARRITZ A propos de ce bien Administrateurs de biens immobiliers, nous proposons à la location un appartement de 84.56 m² environ à BIARRITZ, disponible à compter du 17 décembre 2026 jusqu'au 30 juin 2027. Une visite virtuelle vous permet de découvrir ce magnifique appartement situé au coeur d'un parc arboré, dans un environnement privilégié. Cet appartement de type 3 bis (séjour double) meublé est situé au calme du très recherché quartier du Parc d'Hiver à BIARRITZ, au 2ème étage d'une résidence entourée de verdure. La résidence se trouve à 100 mètres de l'arrêt de bus qui amène directement au lycée de BIARRITZ, les commerces du quartier se trouvent à 5 minutes à pied et le centre vill",
+   "dpe": null,
+   "ecart_prix_pct": -24,
+   "etiquette_prix": "bon prix",
+   "fiche_lue": true,
+   "historique_prix": [
+    {
+     "date": "2026-12-03",
+     "prix": 995
+    }
+   ],
+   "itineraire_pos": "43.4855,-1.5185",
+   "itineraire_source": "route",
+   "km_hopital": 4.9,
+   "lat": 43.4855,
+   "lon": -1.5185,
+   "mail": "location@lelogisbasque.fr",
+   "meuble": true,
+   "min_velo": 20,
+   "min_voiture": 9,
+   "photo": "https://logis-basque.staticlbi.com/1200xauto/images/biens/1/a4cd4b04a5f73cc03e5bc5463cbef203/photo_f905ab2eab9c268d5aae8e416ffb0811.jpg",
+   "photo_cherchee": true,
+   "photos": [
+    "https://logis-basque.staticlbi.com/1200xauto/images/biens/1/a4cd4b04a5f73cc03e5bc5463cbef203/photo_f905ab2eab9c268d5aae8e416ffb0811.jpg"
+   ],
+   "photos_cherchees": true,
+   "pieces": 3,
+   "position": "Anglet (ville de l'agence)",
+   "premiere_vue": "2026-12-03",
+   "prix": 995,
+   "prix_m2": 11.8,
+   "reserves": [],
+   "score": 9,
+   "signaux": [],
+   "statut": "active",
+   "surface": 84.56,
+   "tel": "0559590954",
+   "titre": "Appartement 3 pièce(s) 2 chambre(s) 84.56 m²",
+   "type": "appartement",
+   "url": "https://www.lelogisbasque.fr/location/80-biarritz/appartement/2386-superbe-t3-bis-au-coeur-du-parc-d-hiver-a-biarritz-a-louer-jusqu-au-30-juin-2027",
    "ville_agence": "Biarritz"
   },
   "https://www.lelogisbasque.fr/location/99-bidart/maison/2366-beaucoup-de-charme-pour-cette-maison-au-calme-d-une-impasse-a-bidart": {
@@ -11034,7 +11170,7 @@
    "derniere_vue": "2026-12-03",
    "description": "À LOUER – APPARTEMENT T2 BIS MEUBLÉVenez découvrir cet agréable appartement de type T2 bis meublé, situé au sein d'une résidence calme.<br Location appartement 3 pièces - 48.61m² à Biarritz (64200) Location appartement 3 pièces - 48.61m² à Biarritz (64200) À LOUER – APPARTEMENT T2 BIS MEUBLÉ Venez découvrir cet agréable appartement de type T2 bis meublé, situé au sein d'une résidence calme. Cet appartement semi-enterré se compose d'une entrée donnant directement sur une cuisine, d'un coin salon ainsi que d'une salle d'eau avec WC. L'espace nuit comprend une grande chambre et une seconde chambre, plus petite. Le logement est proposé entièrement meublé. Idéalement situé à proximité des transports en commun et proche du centre ville. Honoraires de 637,75 € TTC à la charge du locataire comprenant 147,28 € TTC pour l'état des lieux. Zone soumise à encadrement des loyers. Loyer de référence majoré (loyer de base à ne pas dépasser) 928.45 €/mois. Loyer de base 799.00 €/mois. Provision sur charges 1 €/mois, régularisation annuelle. Dépôt de garantie 1 598 €. Logement à consommation énergétique excessive : Classe énergie F, Classe climat C La loi impose que le niveau de performance énergéti",
    "dpe": "F",
-   "ecart_prix_pct": 110,
+   "ecart_prix_pct": 111,
    "etiquette_prix": "au-dessus du marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -12988,6 +13124,12 @@
    "agences_ok": 17,
    "date": "2026-12-03",
    "nouveautes": 12
+  },
+  {
+   "actives": 147,
+   "agences_ok": 18,
+   "date": "2026-12-03",
+   "nouveautes": 13
   }
  ]
 }
