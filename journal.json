@@ -957,6 +957,48 @@
   "type": "appartement",
   "ville_agence": "Bidart"
  },
+ "https://nestenn.com/location/appartement/ahetze-64210": {
+  "agence": "Nestenn (Bidart)",
+  "chambres": 1,
+  "classement": "match",
+  "derniere_vue": "2026-12-04",
+  "historique_prix": [
+   {
+    "date": "2026-12-04",
+    "prix": 1250
+   }
+  ],
+  "pieces": 3,
+  "position": "Biarritz (ville de l'agence)",
+  "premiere_vue": "2026-12-04",
+  "prix": 1250,
+  "statut": "active",
+  "surface": 50.0,
+  "titre": "7 appartements en location à Ahetze",
+  "type": "appartement",
+  "ville_agence": "Biarritz"
+ },
+ "https://nestenn.com/location/appartement/anglet-64600": {
+  "agence": "Nestenn (Bidart)",
+  "chambres": 1,
+  "classement": "match",
+  "derniere_vue": "2026-12-04",
+  "historique_prix": [
+   {
+    "date": "2026-12-04",
+    "prix": 1250
+   }
+  ],
+  "pieces": 3,
+  "position": "Anglet (ville de l'agence)",
+  "premiere_vue": "2026-12-04",
+  "prix": 1250,
+  "statut": "active",
+  "surface": 50.0,
+  "titre": "7 appartements en location à Anglet",
+  "type": "appartement",
+  "ville_agence": "Anglet"
+ },
  "https://nestenn.com/location/appartement/appartement-a-louer-capbreton-t2-bis-meuble-a-l-annee-chambre-et-bureau-terrasse-ref-39780621": {
   "agence": "Nestenn (Bidart)",
   "chambres": 1,
@@ -1022,6 +1064,27 @@
   "type": "appartement",
   "ville_agence": "Bidart"
  },
+ "https://nestenn.com/location/appartement/appartement-a-louer-narrosse-proche-dax-studio-meuble-duplex-mezzanine-terrasse-parking-ref-39837969": {
+  "agence": "Nestenn (Bidart)",
+  "chambres": 0,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-04",
+  "historique_prix": [
+   {
+    "date": "2026-12-04",
+    "prix": 405
+   }
+  ],
+  "pieces": 1,
+  "position": "Bidart (ville de l'agence)",
+  "premiere_vue": "2026-12-04",
+  "prix": 405,
+  "statut": "active",
+  "surface": 20.0,
+  "titre": "EXCLU À 53.4 km de 64210 Bidart Appartement à louer 20m² 1 pièce 0 chambre 405 € CC/Mois",
+  "type": "appartement",
+  "ville_agence": "Bidart"
+ },
  "https://nestenn.com/location/appartement/appartement-a-louer-saint-vincent-de-tyrosse-t3-rdc-2-chambres-cour-garage-ref-39808775": {
   "agence": "Nestenn (Bidart)",
   "chambres": 2,
@@ -1041,6 +1104,27 @@
   "statut": "active",
   "surface": 70.0,
   "titre": "Appartement à louer Saint-Vincent-de-Tyrosse T3 RDC 2 chambres cour garage",
+  "type": "appartement",
+  "ville_agence": "Bidart"
+ },
+ "https://nestenn.com/location/appartement/appartement-a-louer-t2-meuble-centre-ville-dax-balcon-location-a-l-annee-ref-39825709": {
+  "agence": "Nestenn (Bidart)",
+  "chambres": 1,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-04",
+  "historique_prix": [
+   {
+    "date": "2026-12-04",
+    "prix": 690
+   }
+  ],
+  "pieces": 2,
+  "position": "Bidart (ville de l'agence)",
+  "premiere_vue": "2026-12-04",
+  "prix": 690,
+  "statut": "active",
+  "surface": 37.0,
+  "titre": "EXCLU À 52.1 km de 64210 Bidart Appartement à louer 37m² 2 pièces 1 chambre 690 € CC/Mois",
   "type": "appartement",
   "ville_agence": "Bidart"
  },
@@ -1066,6 +1150,69 @@
   "type": "appartement",
   "ville_agence": "Bidart"
  },
+ "https://nestenn.com/location/appartement/arbonne-64210": {
+  "agence": "Nestenn (Bidart)",
+  "chambres": 1,
+  "classement": "match",
+  "derniere_vue": "2026-12-04",
+  "historique_prix": [
+   {
+    "date": "2026-12-04",
+    "prix": 1250
+   }
+  ],
+  "pieces": 3,
+  "position": "Biarritz (ville de l'agence)",
+  "premiere_vue": "2026-12-04",
+  "prix": 1250,
+  "statut": "active",
+  "surface": 50.0,
+  "titre": "7 appartements en location à Arbonne",
+  "type": "appartement",
+  "ville_agence": "Biarritz"
+ },
+ "https://nestenn.com/location/appartement/arcangues-64200": {
+  "agence": "Nestenn (Bidart)",
+  "chambres": 1,
+  "classement": "match",
+  "derniere_vue": "2026-12-04",
+  "historique_prix": [
+   {
+    "date": "2026-12-04",
+    "prix": 1250
+   }
+  ],
+  "pieces": 3,
+  "position": "Biarritz (ville de l'agence)",
+  "premiere_vue": "2026-12-04",
+  "prix": 1250,
+  "statut": "active",
+  "surface": 50.0,
+  "titre": "7 appartements en location à Arcangues",
+  "type": "appartement",
+  "ville_agence": "Biarritz"
+ },
+ "https://nestenn.com/location/appartement/bassussarry-64200": {
+  "agence": "Nestenn (Bidart)",
+  "chambres": 1,
+  "classement": "match",
+  "derniere_vue": "2026-12-04",
+  "historique_prix": [
+   {
+    "date": "2026-12-04",
+    "prix": 1250
+   }
+  ],
+  "pieces": 3,
+  "position": "Biarritz (ville de l'agence)",
+  "premiere_vue": "2026-12-04",
+  "prix": 1250,
+  "statut": "active",
+  "surface": 50.0,
+  "titre": "7 appartements en location à Bassussarry",
+  "type": "appartement",
+  "ville_agence": "Biarritz"
+ },
  "https://nestenn.com/location/appartement/belle-maison-de-plain-pied-bayonne-175-m2-ref-39504141": {
   "agence": "Nestenn (Bidart)",
   "chambres": 4,
@@ -1080,6 +1227,111 @@
   "titre": "Belle maison de plain pied Bayonne 175 m2",
   "type": "appartement",
   "ville_agence": "Bidart"
+ },
+ "https://nestenn.com/location/appartement/biarritz-64200": {
+  "agence": "Nestenn (Bidart)",
+  "chambres": 1,
+  "classement": "match",
+  "derniere_vue": "2026-12-04",
+  "historique_prix": [
+   {
+    "date": "2026-12-04",
+    "prix": 1250
+   }
+  ],
+  "pieces": 3,
+  "position": "Biarritz (ville de l'agence)",
+  "premiere_vue": "2026-12-04",
+  "prix": 1250,
+  "statut": "active",
+  "surface": 50.0,
+  "titre": "7 appartements en location à Biarritz",
+  "type": "appartement",
+  "ville_agence": "Biarritz"
+ },
+ "https://nestenn.com/location/appartement/ciboure-64500": {
+  "agence": "Nestenn (Bidart)",
+  "chambres": 1,
+  "classement": "match",
+  "derniere_vue": "2026-12-04",
+  "historique_prix": [
+   {
+    "date": "2026-12-04",
+    "prix": 1250
+   }
+  ],
+  "pieces": 3,
+  "position": "Biarritz (ville de l'agence)",
+  "premiere_vue": "2026-12-04",
+  "prix": 1250,
+  "statut": "active",
+  "surface": 50.0,
+  "titre": "7 appartements en location à Ciboure",
+  "type": "appartement",
+  "ville_agence": "Biarritz"
+ },
+ "https://nestenn.com/location/appartement/guethary-64210": {
+  "agence": "Nestenn (Bidart)",
+  "chambres": 1,
+  "classement": "match",
+  "derniere_vue": "2026-12-04",
+  "historique_prix": [
+   {
+    "date": "2026-12-04",
+    "prix": 1250
+   }
+  ],
+  "pieces": 3,
+  "position": "Biarritz (ville de l'agence)",
+  "premiere_vue": "2026-12-04",
+  "prix": 1250,
+  "statut": "active",
+  "surface": 50.0,
+  "titre": "7 appartements en location à Guethary",
+  "type": "appartement",
+  "ville_agence": "Biarritz"
+ },
+ "https://nestenn.com/location/appartement/saint-jean-de-luz-64500": {
+  "agence": "Nestenn (Bidart)",
+  "chambres": 1,
+  "classement": "match",
+  "derniere_vue": "2026-12-04",
+  "historique_prix": [
+   {
+    "date": "2026-12-04",
+    "prix": 1250
+   }
+  ],
+  "pieces": 3,
+  "position": "Biarritz (ville de l'agence)",
+  "premiere_vue": "2026-12-04",
+  "prix": 1250,
+  "statut": "active",
+  "surface": 50.0,
+  "titre": "7 appartements en location à Saint-Jean-De-Luz",
+  "type": "appartement",
+  "ville_agence": "Biarritz"
+ },
+ "https://nestenn.com/location/appartement/saint-pee-sur-nivelle-64310": {
+  "agence": "Nestenn (Bidart)",
+  "chambres": 1,
+  "classement": "match",
+  "derniere_vue": "2026-12-04",
+  "historique_prix": [
+   {
+    "date": "2026-12-04",
+    "prix": 1250
+   }
+  ],
+  "pieces": 3,
+  "position": "Biarritz (ville de l'agence)",
+  "premiere_vue": "2026-12-04",
+  "prix": 1250,
+  "statut": "active",
+  "surface": 50.0,
+  "titre": "7 appartements en location à Saint-Pee-Sur-Nivelle",
+  "type": "appartement",
+  "ville_agence": "Biarritz"
  },
  "https://nestenn.com/location/appartement/t3-recent-au-centre-de-guidel-75m-ref-39739037": {
   "agence": "Nestenn (Bidart)",
@@ -1976,7 +2228,7 @@
  "https://www.ajp-immobilier.com/annonces/locations/local_professionnel/biarritz-64/55328908": {
   "agence": "AJP Mateille Biarritz",
   "classement": "exclu",
-  "derniere_vue": "2026-11-29",
+  "derniere_vue": "2026-12-04",
   "historique_prix": [
    {
     "date": "2026-11-19",
@@ -1986,14 +2238,14 @@
   "position": "Biarritz (ville de l'agence)",
   "premiere_vue": "2026-11-19",
   "prix": 1280,
-  "statut": "disparu",
+  "statut": "active",
   "titre": "Local commercial",
   "ville_agence": "Biarritz"
  },
  "https://www.ajp-immobilier.com/annonces/locations/local_professionnel/biarritz-64/55328998": {
   "agence": "AJP Mateille Biarritz",
   "classement": "exclu",
-  "derniere_vue": "2026-12-02",
+  "derniere_vue": "2026-12-04",
   "historique_prix": [
    {
     "date": "2026-10-23",
@@ -3836,6 +4088,27 @@
   "statut": "disparu",
   "surface": 104.0,
   "titre": "Maison 950 €/mois SAINT LOUP LAMAIRE (79600) 104 m² • 4 pièces • 3 chambres Surf.…",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.laforet.com/agence-immobiliere/airvault/louer/saint-loup-lamaire/maison-4-pieces-53042383": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 3,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-04",
+  "historique_prix": [
+   {
+    "date": "2026-12-04",
+    "prix": 750
+   }
+  ],
+  "pieces": 4,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-04",
+  "prix": 750,
+  "statut": "active",
+  "surface": 103.0,
+  "titre": "Maison 750 €/mois SAINT LOUP LAMAIRE (79600) 103 m² • 4 pièces • 3 chambres Surf. terrain : 1227 m²",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -5960,12 +6233,16 @@
    {
     "date": "2026-10-06",
     "prix": 1650
+   },
+   {
+    "date": "2026-12-04",
+    "prix": 1600
    }
   ],
   "pieces": 4,
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-10-06",
-  "prix": 1650,
+  "prix": 1600,
   "statut": "active",
   "surface": 105.0,
   "titre": "Maison 1 650 €/mois MIOS (33380) 105 m² • 4 pièces • 3 chambres Surf. terrain : 1324 m²…",
@@ -6095,6 +6372,27 @@
   "statut": "disparu",
   "surface": 160.0,
   "titre": "Maison 2 500 €/mois LA CELLE SAINT CLOUD (78170) 160 m² • 5 pièces • 3 chambres Surf.…",
+  "type": "maison",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.laforet.com/agence-immobiliere/la-chapelle-saint-laurent/louer/boisme/maison-3-pieces-52453490": {
+  "agence": "Laforêt (64, maisons)",
+  "chambres": 1,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-04",
+  "historique_prix": [
+   {
+    "date": "2026-12-04",
+    "prix": 515
+   }
+  ],
+  "pieces": 3,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-04",
+  "prix": 515,
+  "statut": "active",
+  "surface": 58.0,
+  "titre": "Maison 515 €/mois BOISME (79300) 58 m² • 3 pièces • 1 chambre 1 salle d'eau",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -6719,12 +7017,16 @@
    {
     "date": "2026-11-03",
     "prix": 1350
+   },
+   {
+    "date": "2026-12-04",
+    "prix": 1250
    }
   ],
   "pieces": 4,
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-11-03",
-  "prix": 1350,
+  "prix": 1250,
   "statut": "active",
   "surface": 77.0,
   "titre": "Maison 1 350 €/mois MARTIGNAS SUR JALLE (33127) 77 m² • 4 pièces • 3 chambres Surf.…",
@@ -10790,6 +11092,27 @@
   "type": "maison",
   "ville_agence": "Anglet"
  },
+ "https://www.lelogisbasque.fr/location/1-anglet/maison/2390-belle-maison-quartier-chiberta-a-anglet-a-louer-jusqu-au-30-juin-2027": {
+  "agence": "Le Logis Basque",
+  "chambres": 3,
+  "classement": "match",
+  "derniere_vue": "2026-12-04",
+  "historique_prix": [
+   {
+    "date": "2026-12-04",
+    "prix": 1600
+   }
+  ],
+  "pieces": 5,
+  "position": "quartier Chiberta",
+  "premiere_vue": "2026-12-04",
+  "prix": 1600,
+  "statut": "active",
+  "surface": 100.5,
+  "titre": "Maison 5 pièce(s) 3 chambre(s) 100.5 m²",
+  "type": "maison",
+  "ville_agence": "Anglet"
+ },
  "https://www.lelogisbasque.fr/location/100-ciboure/appartement/2373-adorable-t2-recent-avec-terrasse-de-15m-et-2-stationnements-privatifs-a-ciboure": {
   "agence": "Le Logis Basque",
   "chambres": 1,
@@ -11398,7 +11721,7 @@
   "agence": "Le Logis Basque",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-03",
+  "derniere_vue": "2026-12-04",
   "historique_prix": [
    {
     "date": "2026-11-09",
@@ -12370,6 +12693,16 @@
   "surface": 350.0,
   "titre": "https://www.olaizola.immo/annonces/fiches/3-32-36_58885748/bidart-a-louer-a-l-annee-appartement-t3-bis-meuble.html",
   "type": "maison",
+  "ville_agence": "Biarritz"
+ },
+ "https://www.olaizola.immo/annonces/fiches/4-39_60427470/arbonne-a-louer-a-l-annee-maison-meublee-typique-du-pays-basque.html": {
+  "agence": "Agence Olaizola",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-04",
+  "position": "Biarritz (ville de l'agence)",
+  "premiere_vue": "2026-12-04",
+  "statut": "active",
+  "titre": "https://www.olaizola.immo/annonces/fiches/4-39_60427470/arbonne-a-louer-a-l-annee-maison-meublee-typique-du-pays-basque.html",
   "ville_agence": "Biarritz"
  },
  "https://www.olaizola.immo/annonces/fiches/4-39_61654198/.html": {

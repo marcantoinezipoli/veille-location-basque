@@ -69,7 +69,7 @@
    "derniere_vue": "2026-12-04",
    "description": "ARBONNE - Maison de plain-pied avec quatre chambres et piscine chauffée - À vendre à Arbonne, cette maison de plain-pied de 212 m² habitables réunit quatre chambres, une... 64210 Arbonne ARBONNE - Maison de plain-pied avec quatre chambres et piscine chauffée Vendre Acheter Louer Estimer Faire gérer Vacances Nos agences Bidart Biarritz Saint-Jean-de-Luz Notre équipe Nos vidéos Blog Contact Vendre Acheter Louer Estimer Faire gérer Vacances Nos agences Bidart Biarritz Saint-Jean-de-Luz Notre équipe Nos vidéos Blog Contact Accueil Maisons A vendre Maison Ref. :OLAVMO1627 64210 Arbonne ARBONNE - Maison de plain-pied avec quatre chambres et piscine chauffée 1 970 000 € ** À vendre à Arbonne, cette maison de plain-pied de 212 m² habitables réunit quatre chambres, une piscine chauffée et un terrain de 1 756 m². Les espaces de vie comprennent un salon, un coin télévision et une salle à manger, prolongés par une cuisine équipée avec cellier. Les larges ouvertures relient les pièces à la terrasse et au jardin, pour profiter des espaces intérieurs comme extérieurs. Les quatre chambres s'accompagnent d'une salle de bains avec douche et baignoire, de trois salles d'eau et de deux WC. Des rangeme",
    "dpe": null,
-   "ecart_prix_pct": -35,
+   "ecart_prix_pct": -61,
    "etiquette_prix": "bon prix",
    "fiche_lue": true,
    "historique_prix": [
@@ -130,7 +130,7 @@
    "derniere_vue": "2026-12-04",
    "description": "A LOUER - DAX, Venez découvrir ce bel appartement meublé situé au premier étage avec ascenseur, composé d'une entrée avec placard, d'une cuisine... A LOUER - Appartement Dax 3 pièces 68 m2 - 2 chambres - balcon - parking CONTRAT NESTENN On aime beaucoup 0 Partager -1 Partager ce bien N° Mandat : G5656-2026-2 / Réf : G5656-2026-2 CONTRAT NESTENN 0 -1 Partager ce bien CONTRAT NESTENN 0 -1 Partager ce bien Voir les 10 photos Description Caractéristiques Énergie et diagnostics Localisation Je simule mon prêt Mentions légales N° Mandat : G5656-2026-2 / Réf : G5656-2026-2 40100 DAX Appartement à louer 720 € CC/Mois à partir de €/mois 3 pièces 2 chambres 69 m² habitables A LOUER - Appartement Dax 3 pièces 68 m2 - 2 chambres - balcon - parking On aime beaucoup A LOUER - DAX, Venez découvrir ce bel appartement meublé situé au premier étage avec ascenseur, composé d'une entrée avec placard, d'une cuisine séparée (équipée d'une cuisinière, d'une hotte, d'un réfrigérateur), et d'un séjour lumineux. Il dispose également d'un grand couloir avec placards, de deux chambres avec placards, d'une salle de bains (avec machine à laver) et d'un W.C. indépendant. Ses atouts : - 2 Places de parking en rés",
    "dpe": "C",
-   "ecart_prix_pct": -35,
+   "ecart_prix_pct": -39,
    "etiquette_prix": "bon prix",
    "fiche_lue": true,
    "historique_prix": [
@@ -224,6 +224,110 @@
    "url": "https://nestenn.com/location/appartement/a-louer-saint-vincent-de-tyrosse-appartement-rdc-2-chambres-jardinet-gararge-ref-39808775",
    "ville_agence": "Bidart"
   },
+  "https://nestenn.com/location/appartement/ahetze-64210": {
+   "agence": "Nestenn (Bidart)",
+   "atouts": [
+    "rénové",
+    "abri",
+    "loyer 1250 €"
+   ],
+   "chambres": 1,
+   "classement": "match",
+   "contact_cherche": true,
+   "contexte": "Consultez les annonces similaires proposées par nos agences immobilières dans les villes avoisinantes : location appartement Arbonne (64210) location appartement Guethary (64210) location appartement Ahetze (64210) location appartement Biarritz (64200) location appartement Arcangues (64200) location",
+   "derniere_vue": "2026-12-04",
+   "description": "Consultez sur cette page toutes les annonces de Location d'appartement à Ahetze (64210) publiées par les agences du groupe Nestenn. 7 appartements en location à Ahetze Filtres Trier par : Les plus pertinents Les moins chers Les plus chers Créer une alerte 7 appartements en location à Ahetze Accédez directement au type de bien recherché : vente appartement Ahetze - location maison Ahetze - location studio Ahetze EXCLU À 29.6 km de 64210 Ahetze Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une impasse, il bénéficie d'un environnement paisible, à l'abri de l'agitation. Entièrement rénové, aménagé et décoré avec... Annonce proposée par Sarah POUILLET EXCLU À 29.6 km de 64210 Ahetze Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une impasse, il",
+   "dpe": null,
+   "ecart_prix_pct": 0,
+   "etiquette_prix": "dans le marché",
+   "fiche_lue": true,
+   "historique_prix": [
+    {
+     "date": "2026-12-04",
+     "prix": 1250
+    }
+   ],
+   "itineraire_pos": "43.4832,-1.5586",
+   "itineraire_source": "route",
+   "km_hopital": 8.2,
+   "lat": 43.4832,
+   "lon": -1.5586,
+   "meuble": true,
+   "min_velo": 33,
+   "min_voiture": 13,
+   "photo_cherchee": true,
+   "photos_cherchees": true,
+   "pieces": 3,
+   "position": "Biarritz (ville de l'agence)",
+   "premiere_vue": "2026-12-04",
+   "prix": 1250,
+   "prix_m2": 25.0,
+   "reserves": [
+    "rez-de-chaussée"
+   ],
+   "score": 4,
+   "signaux": [
+    "Rez-de-chaussée"
+   ],
+   "statut": "active",
+   "surface": 50.0,
+   "titre": "7 appartements en location à Ahetze",
+   "type": "appartement",
+   "url": "https://nestenn.com/location/appartement/ahetze-64210",
+   "ville_agence": "Biarritz"
+  },
+  "https://nestenn.com/location/appartement/anglet-64600": {
+   "agence": "Nestenn (Bidart)",
+   "atouts": [
+    "rénové",
+    "abri",
+    "loyer 1250 €"
+   ],
+   "chambres": 1,
+   "classement": "match",
+   "contact_cherche": true,
+   "contexte": "Consultez les annonces similaires proposées par nos agences immobilières dans les villes avoisinantes : location appartement Arbonne (64210) location appartement Guethary (64210) location appartement Ahetze (64210) location appartement Biarritz (64200) location appartement Arcangues (64200) location",
+   "derniere_vue": "2026-12-04",
+   "description": "Consultez sur cette page toutes les annonces de Location d'appartement à Anglet (64600) publiées par les agences du groupe Nestenn. 7 appartements en location à Anglet Filtres Trier par : Les plus pertinents Les moins chers Les plus chers Créer une alerte 7 appartements en location à Anglet Accédez directement au type de bien recherché : vente appartement Anglet - location maison Anglet - location studio Anglet EXCLU À 19 km de 64600 Anglet Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une impasse, il bénéficie d'un environnement paisible, à l'abri de l'agitation. Entièrement rénové, aménagé et décoré avec... Annonce proposée par Sarah POUILLET EXCLU À 19 km de 64600 Anglet Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une impasse, il bén",
+   "dpe": null,
+   "ecart_prix_pct": 51,
+   "etiquette_prix": "au-dessus du marché",
+   "fiche_lue": true,
+   "historique_prix": [
+    {
+     "date": "2026-12-04",
+     "prix": 1250
+    }
+   ],
+   "itineraire_pos": "43.4855,-1.5185",
+   "itineraire_source": "route",
+   "km_hopital": 4.9,
+   "lat": 43.4855,
+   "lon": -1.5185,
+   "meuble": true,
+   "min_velo": 20,
+   "min_voiture": 9,
+   "photo_cherchee": true,
+   "photos_cherchees": true,
+   "pieces": 3,
+   "position": "Anglet (ville de l'agence)",
+   "premiere_vue": "2026-12-04",
+   "prix": 1250,
+   "prix_m2": 25.0,
+   "reserves": [
+    "rez-de-chaussée"
+   ],
+   "score": 4,
+   "signaux": [
+    "Rez-de-chaussée"
+   ],
+   "statut": "active",
+   "surface": 50.0,
+   "titre": "7 appartements en location à Anglet",
+   "type": "appartement",
+   "url": "https://nestenn.com/location/appartement/anglet-64600",
+   "ville_agence": "Anglet"
+  },
   "https://nestenn.com/location/appartement/appartement-a-louer-capbreton-t2-bis-meuble-a-l-annee-chambre-et-bureau-terrasse-ref-39780621": {
    "agence": "Nestenn (Bidart)",
    "atouts": [
@@ -243,7 +347,7 @@
    "derniere_vue": "2026-12-04",
    "description": "Vous recherchez un cocon chaleureux et paisible à Capbreton ? Laissez-vous séduire par ce charmant appartement T2 bis meublé de plus de 49 m², situé en... Appartement à louer Capbreton T2 bis meublé à l'année chambre et bureau terrasse CONTRAT NESTENN 0 Partager -1 Partager ce bien N° Mandat : G5874-2026 / Réf : G5874-2026 CONTRAT NESTENN 0 -1 Partager ce bien CONTRAT NESTENN 0 -1 Partager ce bien Voir les 11 photos Description Caractéristiques Énergie et diagnostics Localisation Je simule mon prêt Mentions légales N° Mandat : G5874-2026 / Réf : G5874-2026 40130 CAPBRETON Appartement à louer 1 250 € CC/Mois à partir de €/mois 3 pièces 1 chambre 50 m² habitables Appartement à louer Capbreton T2 bis meublé à l'année chambre et bureau terrasse Vous recherchez un cocon chaleureux et paisible à Capbreton ? Laissez-vous séduire par ce charmant appartement T2 bis meublé de plus de 49 m², situé en rez-de-chaussée d'une maison au fond d'une impasse, dans un environnement calme et préservé. Entièrement rénové et décoré avec goût, ce logement offre une atmosphère cosy et soignée, où confort et fonctionnalité se conjuguent harmonieusement. Vous découvrirez une agréable pièce de vie lumineuse d",
    "dpe": "C",
-   "ecart_prix_pct": 56,
+   "ecart_prix_pct": 47,
    "etiquette_prix": "au-dessus du marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -302,7 +406,7 @@
    "derniere_vue": "2026-12-04",
    "description": "À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité.... Appartement à louer Capbreton T2 bis meublé à l'année chambre et bureau terrasse CONTRAT NESTENN 0 Partager -1 Partager ce bien N° Mandat : G5874-2026 / Réf : G5874C CONTRAT NESTENN 0 -1 Partager ce bien CONTRAT NESTENN 0 -1 Partager ce bien Voir les 11 photos Description Caractéristiques Énergie et diagnostics Localisation Je simule mon prêt Mentions légales N° Mandat : G5874-2026 / Réf : G5874C 40130 CAPBRETON Appartement à louer 1 250 € CC/Mois à partir de €/mois 1 pièce 3 chambres 50 m² habitables Appartement à louer Capbreton T2 bis meublé à l'année chambre et bureau terrasse À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une impasse, il bénéficie d'un environnement paisible, à l'abri de l'agitation. Entièrement rénové, aménagé et décoré avec soin, ce logement séduit par son ambiance chaleureuse et son agencement fonctionnel. Dès l'entrée, vous apprécierez une ",
    "dpe": "C",
-   "ecart_prix_pct": 56,
+   "ecart_prix_pct": 47,
    "etiquette_prix": "au-dessus du marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -354,7 +458,7 @@
    "classement": "exclu",
    "contexte": "EXCLU À 52 km de 64210 Bidart Appartement à louer 46m² 2 pièces 1 chambre 720 € CC/Mois",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -2,
+   "ecart_prix_pct": -7,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -384,6 +488,45 @@
    "url": "https://nestenn.com/location/appartement/appartement-a-louer-dax-proche-centre-ville-t2-meuble-balcon-parking-ref-39777734",
    "ville_agence": "Bidart"
   },
+  "https://nestenn.com/location/appartement/appartement-a-louer-narrosse-proche-dax-studio-meuble-duplex-mezzanine-terrasse-parking-ref-39837969": {
+   "agence": "Nestenn (Bidart)",
+   "atouts": [
+    "loyer 405 €"
+   ],
+   "chambres": 0,
+   "classement": "exclu",
+   "contexte": "EXCLU À 53.4 km de 64210 Bidart Appartement à louer 20m² 1 pièce 0 chambre 405 € CC/Mois",
+   "derniere_vue": "2026-12-04",
+   "ecart_prix_pct": 19,
+   "etiquette_prix": "au-dessus du marché",
+   "historique_prix": [
+    {
+     "date": "2026-12-04",
+     "prix": 405
+    }
+   ],
+   "itineraire_pos": "43.437,-1.5915",
+   "itineraire_source": "route",
+   "km_hopital": 12.6,
+   "lat": 43.437,
+   "lon": -1.5915,
+   "min_velo": 50,
+   "min_voiture": 14,
+   "pieces": 1,
+   "position": "Bidart (ville de l'agence)",
+   "premiere_vue": "2026-12-04",
+   "prix": 405,
+   "prix_m2": 20.2,
+   "reserves": [],
+   "score": 2,
+   "signaux": [],
+   "statut": "active",
+   "surface": 20.0,
+   "titre": "EXCLU À 53.4 km de 64210 Bidart Appartement à louer 20m² 1 pièce 0 chambre 405 € CC/Mois",
+   "type": "appartement",
+   "url": "https://nestenn.com/location/appartement/appartement-a-louer-narrosse-proche-dax-studio-meuble-duplex-mezzanine-terrasse-parking-ref-39837969",
+   "ville_agence": "Bidart"
+  },
   "https://nestenn.com/location/appartement/appartement-a-louer-saint-vincent-de-tyrosse-t3-rdc-2-chambres-cour-garage-ref-39808775": {
    "agence": "Nestenn (Bidart)",
    "atouts": [
@@ -399,7 +542,7 @@
    "derniere_vue": "2026-12-04",
    "description": "Nous vous proposons de découvrir cet agréable appartement de 69 m², loué vide à l'année, dans une petite copropriété de 10 appartements. Il est... Appartement à louer Saint-Vincent-de-Tyrosse T3 RDC 2 chambres cour garage CONTRAT NESTENN 0 Partager -1 Partager ce bien N° Mandat : G5827 / Réf : G5827-2026 CONTRAT NESTENN 0 -1 Partager ce bien Aménagement IA CONTRAT NESTENN 0 -1 Partager ce bien Voir les 8 photos Simuler un aménagement ? Aménagement IA Description Caractéristiques Énergie et diagnostics Localisation Je simule mon prêt Mentions légales N° Mandat : G5827 / Réf : G5827-2026 40230 SAINT VINCENT DE TYROSSE Appartement à louer 880 € CC/Mois à partir de €/mois 3 pièces 2 chambres 70 m² habitables Appartement à louer Saint-Vincent-de-Tyrosse T3 RDC 2 chambres cour garage Nous vous proposons de découvrir cet agréable appartement de 69 m², loué vide à l'année, dans une petite copropriété de 10 appartements. Il est idéalement situé au coeur de la charmante commune de Saint-Vincent-de-Tyrosse, en plein bourg, proche école et collège. Dès l'entrée, vous apprécierez ses volumes généreux et sa luminosité naturelle, qui lui confèrent une atmosphère chaleureuse et accueillante. Il se",
    "dpe": "C",
-   "ecart_prix_pct": -21,
+   "ecart_prix_pct": -26,
    "etiquette_prix": "bon prix",
    "fiche_lue": true,
    "historique_prix": [
@@ -437,6 +580,464 @@
    "type": "appartement",
    "url": "https://nestenn.com/location/appartement/appartement-a-louer-saint-vincent-de-tyrosse-t3-rdc-2-chambres-cour-garage-ref-39808775",
    "ville_agence": "Bidart"
+  },
+  "https://nestenn.com/location/appartement/appartement-a-louer-t2-meuble-centre-ville-dax-balcon-location-a-l-annee-ref-39825709": {
+   "agence": "Nestenn (Bidart)",
+   "atouts": [
+    "loyer 690 €"
+   ],
+   "chambres": 1,
+   "classement": "exclu",
+   "contexte": "EXCLU À 52.1 km de 64210 Bidart Appartement à louer 37m² 2 pièces 1 chambre 690 € CC/Mois",
+   "derniere_vue": "2026-12-04",
+   "ecart_prix_pct": 10,
+   "etiquette_prix": "dans le marché",
+   "historique_prix": [
+    {
+     "date": "2026-12-04",
+     "prix": 690
+    }
+   ],
+   "itineraire_pos": "43.437,-1.5915",
+   "itineraire_source": "route",
+   "km_hopital": 12.6,
+   "lat": 43.437,
+   "lon": -1.5915,
+   "min_velo": 50,
+   "min_voiture": 14,
+   "motif_exclusion": "T2 de 37 m², sous le seuil de 55 m²",
+   "pieces": 2,
+   "position": "Bidart (ville de l'agence)",
+   "premiere_vue": "2026-12-04",
+   "prix": 690,
+   "prix_m2": 18.6,
+   "reserves": [],
+   "score": 2,
+   "statut": "active",
+   "surface": 37.0,
+   "titre": "EXCLU À 52.1 km de 64210 Bidart Appartement à louer 37m² 2 pièces 1 chambre 690 € CC/Mois",
+   "type": "appartement",
+   "url": "https://nestenn.com/location/appartement/appartement-a-louer-t2-meuble-centre-ville-dax-balcon-location-a-l-annee-ref-39825709",
+   "ville_agence": "Bidart"
+  },
+  "https://nestenn.com/location/appartement/arbonne-64210": {
+   "agence": "Nestenn (Bidart)",
+   "atouts": [
+    "rénové",
+    "abri",
+    "loyer 1250 €"
+   ],
+   "chambres": 1,
+   "classement": "match",
+   "contact_cherche": true,
+   "contexte": "Consultez les annonces similaires proposées par nos agences immobilières dans les villes avoisinantes : location appartement Arbonne (64210) location appartement Guethary (64210) location appartement Ahetze (64210) location appartement Biarritz (64200) location appartement Arcangues (64200) location",
+   "derniere_vue": "2026-12-04",
+   "description": "Consultez sur cette page toutes les annonces de Location d'appartement à Arbonne (64210) publiées par les agences du groupe Nestenn. 7 appartements en location à Arbonne Filtres Trier par : Les plus pertinents Les moins chers Les plus chers Créer une alerte 7 appartements en location à Arbonne Accédez directement au type de bien recherché : vente appartement Arbonne - location maison Arbonne - location studio Arbonne EXCLU À 27.1 km de 64210 Arbonne Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une impasse, il bénéficie d'un environnement paisible, à l'abri de l'agitation. Entièrement rénové, aménagé et décoré avec... Annonce proposée par Sarah POUILLET EXCLU À 27.1 km de 64210 Arbonne Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une imp",
+   "dpe": null,
+   "ecart_prix_pct": 0,
+   "etiquette_prix": "dans le marché",
+   "fiche_lue": true,
+   "historique_prix": [
+    {
+     "date": "2026-12-04",
+     "prix": 1250
+    }
+   ],
+   "itineraire_pos": "43.4832,-1.5586",
+   "itineraire_source": "route",
+   "km_hopital": 8.2,
+   "lat": 43.4832,
+   "lon": -1.5586,
+   "meuble": true,
+   "min_velo": 33,
+   "min_voiture": 13,
+   "photo_cherchee": true,
+   "photos_cherchees": true,
+   "pieces": 3,
+   "position": "Biarritz (ville de l'agence)",
+   "premiere_vue": "2026-12-04",
+   "prix": 1250,
+   "prix_m2": 25.0,
+   "reserves": [
+    "rez-de-chaussée"
+   ],
+   "score": 4,
+   "signaux": [
+    "Rez-de-chaussée"
+   ],
+   "statut": "active",
+   "surface": 50.0,
+   "titre": "7 appartements en location à Arbonne",
+   "type": "appartement",
+   "url": "https://nestenn.com/location/appartement/arbonne-64210",
+   "ville_agence": "Biarritz"
+  },
+  "https://nestenn.com/location/appartement/arcangues-64200": {
+   "agence": "Nestenn (Bidart)",
+   "atouts": [
+    "rénové",
+    "abri",
+    "loyer 1250 €"
+   ],
+   "chambres": 1,
+   "classement": "match",
+   "contact_cherche": true,
+   "contexte": "Consultez les annonces similaires proposées par nos agences immobilières dans les villes avoisinantes : location appartement Arbonne (64210) location appartement Guethary (64210) location appartement Ahetze (64210) location appartement Biarritz (64200) location appartement Arcangues (64200) location",
+   "derniere_vue": "2026-12-04",
+   "description": "Consultez sur cette page toutes les annonces de Location d'appartement à Arcangues (64200) publiées par les agences du groupe Nestenn. 7 appartements en location à Arcangues Filtres Trier par : Les plus pertinents Les moins chers Les plus chers Créer une alerte 7 appartements en location à Arcangues Accédez directement au type de bien recherché : vente appartement Arcangues - location maison Arcangues - location studio Arcangues EXCLU À 25.7 km de 64200 Arcangues Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une impasse, il bénéficie d'un environnement paisible, à l'abri de l'agitation. Entièrement rénové, aménagé et décoré avec... Annonce proposée par Sarah POUILLET EXCLU À 25.7 km de 64200 Arcangues Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée a",
+   "dpe": null,
+   "ecart_prix_pct": 0,
+   "etiquette_prix": "dans le marché",
+   "fiche_lue": true,
+   "historique_prix": [
+    {
+     "date": "2026-12-04",
+     "prix": 1250
+    }
+   ],
+   "itineraire_pos": "43.4832,-1.5586",
+   "itineraire_source": "route",
+   "km_hopital": 8.2,
+   "lat": 43.4832,
+   "lon": -1.5586,
+   "meuble": true,
+   "min_velo": 33,
+   "min_voiture": 13,
+   "photo_cherchee": true,
+   "photos_cherchees": true,
+   "pieces": 3,
+   "position": "Biarritz (ville de l'agence)",
+   "premiere_vue": "2026-12-04",
+   "prix": 1250,
+   "prix_m2": 25.0,
+   "reserves": [
+    "rez-de-chaussée"
+   ],
+   "score": 4,
+   "signaux": [
+    "Rez-de-chaussée"
+   ],
+   "statut": "active",
+   "surface": 50.0,
+   "titre": "7 appartements en location à Arcangues",
+   "type": "appartement",
+   "url": "https://nestenn.com/location/appartement/arcangues-64200",
+   "ville_agence": "Biarritz"
+  },
+  "https://nestenn.com/location/appartement/bassussarry-64200": {
+   "agence": "Nestenn (Bidart)",
+   "atouts": [
+    "rénové",
+    "abri",
+    "loyer 1250 €"
+   ],
+   "chambres": 1,
+   "classement": "match",
+   "contact_cherche": true,
+   "contexte": "Consultez les annonces similaires proposées par nos agences immobilières dans les villes avoisinantes : location appartement Arbonne (64210) location appartement Guethary (64210) location appartement Ahetze (64210) location appartement Biarritz (64200) location appartement Arcangues (64200) location",
+   "derniere_vue": "2026-12-04",
+   "description": "Consultez sur cette page toutes les annonces de Location d'appartement à Bassussarry (64200) publiées par les agences du groupe Nestenn. 7 appartements en location à Bassussarry Filtres Trier par : Les plus pertinents Les moins chers Les plus chers Créer une alerte 7 appartements en location à Bassussarry Accédez directement au type de bien recherché : vente appartement Bassussarry - location maison Bassussarry - location studio Bassussarry EXCLU À 23.4 km de 64200 Bassussarry Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une impasse, il bénéficie d'un environnement paisible, à l'abri de l'agitation. Entièrement rénové, aménagé et décoré avec... Annonce proposée par Sarah POUILLET EXCLU À 23.4 km de 64200 Bassussarry Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une ma",
+   "dpe": null,
+   "ecart_prix_pct": 0,
+   "etiquette_prix": "dans le marché",
+   "fiche_lue": true,
+   "historique_prix": [
+    {
+     "date": "2026-12-04",
+     "prix": 1250
+    }
+   ],
+   "itineraire_pos": "43.4832,-1.5586",
+   "itineraire_source": "route",
+   "km_hopital": 8.2,
+   "lat": 43.4832,
+   "lon": -1.5586,
+   "meuble": true,
+   "min_velo": 33,
+   "min_voiture": 13,
+   "photo_cherchee": true,
+   "photos_cherchees": true,
+   "pieces": 3,
+   "position": "Biarritz (ville de l'agence)",
+   "premiere_vue": "2026-12-04",
+   "prix": 1250,
+   "prix_m2": 25.0,
+   "reserves": [
+    "rez-de-chaussée"
+   ],
+   "score": 4,
+   "signaux": [
+    "Rez-de-chaussée"
+   ],
+   "statut": "active",
+   "surface": 50.0,
+   "titre": "7 appartements en location à Bassussarry",
+   "type": "appartement",
+   "url": "https://nestenn.com/location/appartement/bassussarry-64200",
+   "ville_agence": "Biarritz"
+  },
+  "https://nestenn.com/location/appartement/biarritz-64200": {
+   "agence": "Nestenn (Bidart)",
+   "atouts": [
+    "rénové",
+    "abri",
+    "loyer 1250 €"
+   ],
+   "chambres": 1,
+   "classement": "match",
+   "contact_cherche": true,
+   "contexte": "Consultez les annonces similaires proposées par nos agences immobilières dans les villes avoisinantes : location appartement Arbonne (64210) location appartement Guethary (64210) location appartement Ahetze (64210) location appartement Biarritz (64200) location appartement Arcangues (64200) location",
+   "derniere_vue": "2026-12-04",
+   "description": "Consultez sur cette page toutes les annonces de Location d'appartement à Biarritz (64200) publiées par les agences du groupe Nestenn. 7 appartements en location à Biarritz Filtres Trier par : Les plus pertinents Les moins chers Les plus chers Créer une alerte 7 appartements en location à Biarritz Accédez directement au type de bien recherché : vente appartement Biarritz - location maison Biarritz - location studio Biarritz EXCLU À 22.5 km de 64200 Biarritz Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une impasse, il bénéficie d'un environnement paisible, à l'abri de l'agitation. Entièrement rénové, aménagé et décoré avec... Annonce proposée par Sarah POUILLET EXCLU À 22.5 km de 64200 Biarritz Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d",
+   "dpe": null,
+   "ecart_prix_pct": 0,
+   "etiquette_prix": "dans le marché",
+   "fiche_lue": true,
+   "historique_prix": [
+    {
+     "date": "2026-12-04",
+     "prix": 1250
+    }
+   ],
+   "itineraire_pos": "43.4832,-1.5586",
+   "itineraire_source": "route",
+   "km_hopital": 8.2,
+   "lat": 43.4832,
+   "lon": -1.5586,
+   "meuble": true,
+   "min_velo": 33,
+   "min_voiture": 13,
+   "photo_cherchee": true,
+   "photos_cherchees": true,
+   "pieces": 3,
+   "position": "Biarritz (ville de l'agence)",
+   "premiere_vue": "2026-12-04",
+   "prix": 1250,
+   "prix_m2": 25.0,
+   "reserves": [
+    "rez-de-chaussée"
+   ],
+   "score": 4,
+   "signaux": [
+    "Rez-de-chaussée"
+   ],
+   "statut": "active",
+   "surface": 50.0,
+   "titre": "7 appartements en location à Biarritz",
+   "type": "appartement",
+   "url": "https://nestenn.com/location/appartement/biarritz-64200",
+   "ville_agence": "Biarritz"
+  },
+  "https://nestenn.com/location/appartement/ciboure-64500": {
+   "agence": "Nestenn (Bidart)",
+   "atouts": [
+    "rénové",
+    "abri",
+    "loyer 1250 €"
+   ],
+   "chambres": 1,
+   "classement": "match",
+   "contact_cherche": true,
+   "contexte": "Consultez les annonces similaires proposées par nos agences immobilières dans les villes avoisinantes : location appartement Arbonne (64210) location appartement Guethary (64210) location appartement Ahetze (64210) location appartement Biarritz (64200) location appartement Arcangues (64200) location",
+   "derniere_vue": "2026-12-04",
+   "description": "Consultez sur cette page toutes les annonces de Location d'appartement à Ciboure (64500) publiées par les agences du groupe Nestenn. 7 appartements en location à Ciboure Filtres Trier par : Les plus pertinents Les moins chers Les plus chers Créer une alerte 7 appartements en location à Ciboure Accédez directement au type de bien recherché : vente appartement Ciboure - location maison Ciboure - location studio Ciboure EXCLU À 36 km de 64500 Ciboure Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une impasse, il bénéficie d'un environnement paisible, à l'abri de l'agitation. Entièrement rénové, aménagé et décoré avec... Annonce proposée par Sarah POUILLET EXCLU À 36 km de 64500 Ciboure Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une impasse",
+   "dpe": null,
+   "ecart_prix_pct": 0,
+   "etiquette_prix": "dans le marché",
+   "fiche_lue": true,
+   "historique_prix": [
+    {
+     "date": "2026-12-04",
+     "prix": 1250
+    }
+   ],
+   "itineraire_pos": "43.4832,-1.5586",
+   "itineraire_source": "route",
+   "km_hopital": 8.2,
+   "lat": 43.4832,
+   "lon": -1.5586,
+   "meuble": true,
+   "min_velo": 33,
+   "min_voiture": 13,
+   "photo_cherchee": true,
+   "photos_cherchees": true,
+   "pieces": 3,
+   "position": "Biarritz (ville de l'agence)",
+   "premiere_vue": "2026-12-04",
+   "prix": 1250,
+   "prix_m2": 25.0,
+   "reserves": [
+    "ciboure",
+    "rez-de-chaussée"
+   ],
+   "score": -6,
+   "signaux": [
+    "Rez-de-chaussée"
+   ],
+   "statut": "active",
+   "surface": 50.0,
+   "titre": "7 appartements en location à Ciboure",
+   "type": "appartement",
+   "url": "https://nestenn.com/location/appartement/ciboure-64500",
+   "ville_agence": "Biarritz"
+  },
+  "https://nestenn.com/location/appartement/guethary-64210": {
+   "agence": "Nestenn (Bidart)",
+   "atouts": [
+    "rénové",
+    "abri",
+    "loyer 1250 €"
+   ],
+   "chambres": 1,
+   "classement": "match",
+   "contact_cherche": true,
+   "contexte": "Consultez les annonces similaires proposées par nos agences immobilières dans les villes avoisinantes : location appartement Arbonne (64210) location appartement Guethary (64210) location appartement Ahetze (64210) location appartement Biarritz (64200) location appartement Arcangues (64200) location",
+   "derniere_vue": "2026-12-04",
+   "description": "Consultez sur cette page toutes les annonces de Location d'appartement à Guethary (64210) publiées par les agences du groupe Nestenn. 7 appartements en location à Guethary Filtres Trier par : Les plus pertinents Les moins chers Les plus chers Créer une alerte 7 appartements en location à Guethary Accédez directement au type de bien recherché : vente appartement Guethary - location maison Guethary - location studio Guethary EXCLU À 29.5 km de 64210 Guethary Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une impasse, il bénéficie d'un environnement paisible, à l'abri de l'agitation. Entièrement rénové, aménagé et décoré avec... Annonce proposée par Sarah POUILLET EXCLU À 29.5 km de 64210 Guethary Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d",
+   "dpe": null,
+   "ecart_prix_pct": 0,
+   "etiquette_prix": "dans le marché",
+   "fiche_lue": true,
+   "historique_prix": [
+    {
+     "date": "2026-12-04",
+     "prix": 1250
+    }
+   ],
+   "itineraire_pos": "43.4832,-1.5586",
+   "itineraire_source": "route",
+   "km_hopital": 8.2,
+   "lat": 43.4832,
+   "lon": -1.5586,
+   "meuble": true,
+   "min_velo": 33,
+   "min_voiture": 13,
+   "photo_cherchee": true,
+   "photos_cherchees": true,
+   "pieces": 3,
+   "position": "Biarritz (ville de l'agence)",
+   "premiere_vue": "2026-12-04",
+   "prix": 1250,
+   "prix_m2": 25.0,
+   "reserves": [
+    "rez-de-chaussée"
+   ],
+   "score": 4,
+   "signaux": [
+    "Rez-de-chaussée"
+   ],
+   "statut": "active",
+   "surface": 50.0,
+   "titre": "7 appartements en location à Guethary",
+   "type": "appartement",
+   "url": "https://nestenn.com/location/appartement/guethary-64210",
+   "ville_agence": "Biarritz"
+  },
+  "https://nestenn.com/location/appartement/saint-jean-de-luz-64500": {
+   "agence": "Nestenn (Bidart)",
+   "atouts": [
+    "rénové",
+    "saint-jean",
+    "abri",
+    "loyer 1250 €"
+   ],
+   "chambres": 1,
+   "classement": "match",
+   "contact_cherche": true,
+   "contexte": "Consultez les annonces similaires proposées par nos agences immobilières dans les villes avoisinantes : location appartement Arbonne (64210) location appartement Guethary (64210) location appartement Ahetze (64210) location appartement Biarritz (64200) location appartement Arcangues (64200) location",
+   "derniere_vue": "2026-12-04",
+   "description": "Consultez sur cette page toutes les annonces de Location d'appartement à Saint jean de luz (64500) publiées par les agences du groupe Nestenn. 7 appartements en location à Saint-Jean-De-Luz Filtres Trier par : Les plus pertinents Les moins chers Les plus chers Créer une alerte 7 appartements en location à Saint-Jean-De-Luz Accédez directement au type de bien recherché : vente appartement Saint-Jean-de-Luz - location maison Saint-Jean-de-Luz - location studio Saint-Jean-de-Luz EXCLU À 32.9 km de 64500 Saint-Jean-de-Luz Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une impasse, il bénéficie d'un environnement paisible, à l'abri de l'agitation. Entièrement rénové, aménagé et décoré avec... Annonce proposée par Sarah POUILLET EXCLU À 32.9 km de 64500 Saint-Jean-de-Luz Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et",
+   "dpe": null,
+   "ecart_prix_pct": 0,
+   "etiquette_prix": "dans le marché",
+   "fiche_lue": true,
+   "historique_prix": [
+    {
+     "date": "2026-12-04",
+     "prix": 1250
+    }
+   ],
+   "itineraire_pos": "43.4832,-1.5586",
+   "itineraire_source": "route",
+   "km_hopital": 8.2,
+   "lat": 43.4832,
+   "lon": -1.5586,
+   "meuble": true,
+   "min_velo": 33,
+   "min_voiture": 13,
+   "photo_cherchee": true,
+   "photos_cherchees": true,
+   "pieces": 3,
+   "position": "Biarritz (ville de l'agence)",
+   "premiere_vue": "2026-12-04",
+   "prix": 1250,
+   "prix_m2": 25.0,
+   "reserves": [
+    "saint-jean-de-luz",
+    "rez-de-chaussée"
+   ],
+   "score": -5,
+   "signaux": [
+    "Rez-de-chaussée"
+   ],
+   "statut": "active",
+   "surface": 50.0,
+   "titre": "7 appartements en location à Saint-Jean-De-Luz",
+   "type": "appartement",
+   "url": "https://nestenn.com/location/appartement/saint-jean-de-luz-64500",
+   "ville_agence": "Biarritz"
+  },
+  "https://nestenn.com/location/appartement/saint-pee-sur-nivelle-64310": {
+   "agence": "Nestenn (Bidart)",
+   "atouts": [
+    "rénové",
+    "abri",
+    "loyer 1250 €"
+   ],
+   "chambres": 1,
+   "classement": "match",
+   "contact_cherche": true,
+   "contexte": "Consultez les annonces similaires proposées par nos agences immobilières dans les villes avoisinantes : location appartement Arbonne (64210) location appartement Guethary (64210) location appartement Ahetze (64210) location appartement Biarritz (64200) location appartement Arcangues (64200) location",
+   "derniere_vue": "2026-12-04",
+   "description": "Consultez sur cette page toutes les annonces de Location d'appartement à Saint pee sur nivelle (64310) publiées par les agences du groupe Nestenn. 7 appartements en location à Saint-Pee-Sur-Nivelle Filtres Trier par : Les plus pertinents Les moins chers Les plus chers Créer une alerte 7 appartements en location à Saint-Pee-Sur-Nivelle Accédez directement au type de bien recherché : vente appartement Saint-Pee-sur-Nivelle - location maison Saint-Pee-sur-Nivelle - location studio Saint-Pee-sur-Nivelle EXCLU À 34.1 km de 64310 Saint-Pee-sur-Nivelle Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une impasse, il bénéficie d'un environnement paisible, à l'abri de l'agitation. Entièrement rénové, aménagé et décoré avec... Annonce proposée par Sarah POUILLET EXCLU À 34.1 km de 64310 Saint-Pee-sur-Nivelle Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre d",
+   "dpe": null,
+   "ecart_prix_pct": 0,
+   "etiquette_prix": "dans le marché",
+   "fiche_lue": true,
+   "historique_prix": [
+    {
+     "date": "2026-12-04",
+     "prix": 1250
+    }
+   ],
+   "itineraire_pos": "43.4832,-1.5586",
+   "itineraire_source": "route",
+   "km_hopital": 8.2,
+   "lat": 43.4832,
+   "lon": -1.5586,
+   "meuble": true,
+   "min_velo": 33,
+   "min_voiture": 13,
+   "photo_cherchee": true,
+   "photos_cherchees": true,
+   "pieces": 3,
+   "position": "Biarritz (ville de l'agence)",
+   "premiere_vue": "2026-12-04",
+   "prix": 1250,
+   "prix_m2": 25.0,
+   "reserves": [
+    "rez-de-chaussée"
+   ],
+   "score": 4,
+   "signaux": [
+    "Rez-de-chaussée"
+   ],
+   "statut": "active",
+   "surface": 50.0,
+   "titre": "7 appartements en location à Saint-Pee-Sur-Nivelle",
+   "type": "appartement",
+   "url": "https://nestenn.com/location/appartement/saint-pee-sur-nivelle-64310",
+   "ville_agence": "Biarritz"
   },
   "https://nestenn.com/location/appartement/t3-recent-au-centre-de-guidel-75m-ref-39739037": {
    "agence": "Nestenn (Bidart)",
@@ -512,7 +1113,7 @@
    "derniere_vue": "2026-12-04",
    "description": "Consultez sur cette page toutes les annonces de Location à Bidart (64210) publiées par les agences du groupe Nestenn. Location à Bidart Filtres Trier par : Les plus pertinents Les moins chers Les plus chers Créer une alerte Location à Bidart Accédez directement au type de bien recherché : location maison Bidart (64210) - location appartement Bidart (64210) - location studio Bidart (64210) - location local professionnel Bidart (64210) - location bureau Bidart (64210) - location garage parking Bidart (64210) 2 biens immobiliers en location à Bidart EXCLU On aime beaucoup À 51.1 km de 64210 Bidart Appartement à louer 69m² 3 pièces 2 chambres 720 € CC/Mois A LOUER - DAX, Venez découvrir ce bel appartement meublé situé au premier étage avec ascenseur, composé d'une entrée avec placard, d'une cuisine séparée (équipée d'une cuisinière, d'une hotte, d'un réfrigérateur), et d'un séjour lumineux. Il dispose également d'un grand couloir avec placards, de deux chambres avec placards, d'une salle de... EXCLU À 51.1 km de 64210 Bidart Appartement à louer 63m² 3 pièces 2 chambres 800 € CC/Mois Libre de suite. Venez découvrir ce magnifique appartement T3 en rez-de-chaussée, idéalement situé au sei",
    "dpe": null,
-   "ecart_prix_pct": -35,
+   "ecart_prix_pct": -39,
    "etiquette_prix": "bon prix",
    "fiche_lue": true,
    "historique_prix": [
@@ -569,7 +1170,7 @@
    "derniere_vue": "2026-12-04",
    "description": "Découvrez notre APPARTEMENT en location de vacances à ST JEAN DE LUZ CENTRE VILLE. Acotztarra, spécialiste de la location saisonnière au Pays Basque depuis plus de 50 ans ! APPARTEMENT à ST JEAN DE LUZ CENTRE VILLE Accueil - L'Agence - Transactions - Locations à l’année - Le Pays-Basque - Comment venir ? - Nos Partenaires - Honoraires - Contact +33(0)5 59 26 03 99 Menu Locations Vacances Villas Appartements Prix en baisse ! Nous Contacter Home Location à l'année au Pays Basque APPARTEMENT - RECHERCHE PAR RÉFÉRENCE - Availability date: APPARTEMENT à ST JEAN DE LUZ CENTRE VILLE Référence : 432 2 pièces 55m² New Previous Next Display all pictures Appartement spacieux d'environ 55 m². A St Jean de Luz, dans le centre vile Au 3ème étage avec ascenseur d'une résidence de bon standing, quelques marches à monter avant l'accès à l'ascenseur. Une entrée avec placard. Un séjour ouvrant sur balcon (vue dégagée). Canapé-lit 2 places.TV. Une cuisine bien équipée. Plaque de cuisson 4 feux vitro céramique, hotte, four, micro-ondes, lave-linge, lave-vaisselle, évier, réfrigérateur+ compartiment congélateur, placards. La cuisine ouvre sur une looggia de 6 m² couverte et fermée par baie coulissante. ",
    "dpe": "D",
-   "ecart_prix_pct": 2,
+   "ecart_prix_pct": -3,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -701,7 +1302,7 @@
    "classement": "exclu",
    "contexte": "ANGLET – QUARTIER LAROCHEFOUCAULD – APPARTEMENT T2 MEUBLÉ AVEC TERRASSE, PARKING ET CAVE 46.10m² 915€",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 17,
+   "ecart_prix_pct": 19,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -783,8 +1384,8 @@
    "classement": "exclu",
    "contexte": "Ancienne bergerie rénovée avec goût – Maison de caractère aux prestations haut de gamme 161m² 2 529€",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 4,
-   "etiquette_prix": "dans le marché",
+   "ecart_prix_pct": -37,
+   "etiquette_prix": "bon prix",
    "historique_prix": [
     {
      "date": "2026-11-02",
@@ -1003,8 +1604,8 @@
    "derniere_vue": "2026-12-04",
    "description": "BIARRITZ – RUE DE LA POSTE – APPARTEMENT T3 MEUBLÉ TRAVERSANT AVEC BALCON, LOGGIA ET CAVE À louer meublé à l’année – Situé rue de La Poste à Biarritz, au sein d’une copropriété avec ascenseur, à proximité du centre-ville et de ses commodités. Situé rue de La Poste à Biarritz,… BIARRITZ – RUE DE LA POSTE – APPARTEMENT T3 MEUBLÉ TRAVERSANT AVEC BALCON, LOGGIA ET CAVE Aller au contenu BIARRITZ – RUE DE LA POSTE – APPARTEMENT T3 MEUBLÉ TRAVERSANT AVEC BALCON, LOGGIA ET CAVE Biarritz HYPER CENTRE 1 012 € 1 012 € HYPER CENTRE Descriptif du bien BIARRITZ – RUE DE LA POSTE – APPARTEMENT T3 MEUBLÉ TRAVERSANT AVEC BALCON, LOGGIA ET CAVE À louer meublé à l’année – Situé rue de La Poste à Biarritz, au sein d’une copropriété avec ascenseur, à proximité du centre-ville et de ses commodités. Situé rue de La Poste à Biarritz, au sein d’une copropriété avec ascenseur, cet appartement meublé traversant de type T3 offre un cadre de vie agréable et fonctionnel, à proximité du centre-ville et de ses commodités. D’une superficie habitable de 65,06 m², ce logement situé au 2e étage bénéficie d’une distribution fonctionnelle et de beaux volumes, idéal pour une location à l’année. Dès l’entrée, l’apparteme",
    "dpe": null,
-   "ecart_prix_pct": 3,
-   "etiquette_prix": "dans le marché",
+   "ecart_prix_pct": -38,
+   "etiquette_prix": "bon prix",
    "fiche_lue": true,
    "historique_prix": [
     {
@@ -1070,8 +1671,8 @@
    "derniere_vue": "2026-12-04",
    "description": "BIARRITZ – HAUT DE VERDUN – APPARTEMENT DUPLEX T5 MEUBLÉ AVEC BALCON ET PARKING À louer meublé à l’année – Situé rue de Folin, dans le quartier du Haut de Verdun à Biarritz, à proximité du centre-ville. Situé rue de Folin à Biarritz, au sein d’une copropriété, cet appartement meublé… BIARRITZ – HAUT DE VERDUN – APPARTEMENT DUPLEX T5 MEUBLÉ AVEC BALCON ET PARKING Aller au contenu BIARRITZ – HAUT DE VERDUN – APPARTEMENT DUPLEX T5 MEUBLÉ AVEC BALCON ET PARKING Biarritz LUMINEUX 1 872 € 1 872 € LUMINEUX Descriptif du bien BIARRITZ – HAUT DE VERDUN – APPARTEMENT DUPLEX T5 MEUBLÉ AVEC BALCON ET PARKING À louer meublé à l’année – Situé rue de Folin, dans le quartier du Haut de Verdun à Biarritz, à proximité du centre-ville. Situé rue de Folin à Biarritz, au sein d’une copropriété, cet appartement meublé de type T5 en duplex offre un cadre de vie agréable, à proximité du centre-ville et de ses commodités. D’une superficie habitable de 90,67 m², ce logement situé au 2e et dernier étage du bâtiment A bénéficie d’une distribution fonctionnelle sur deux niveaux et de beaux volumes, idéals pour une location à l’année. La résidence ne dispose pas d’ascenseur. Dès l’entrée, un dégagement agrément",
    "dpe": null,
-   "ecart_prix_pct": 36,
-   "etiquette_prix": "au-dessus du marché",
+   "ecart_prix_pct": -18,
+   "etiquette_prix": "bon prix",
    "fiche_lue": true,
    "historique_prix": [
     {
@@ -1133,7 +1734,7 @@
    "derniere_vue": "2026-12-04",
    "description": "Tous les renseignements sur cet appartement en location sur Anglet - 4 pièces, 67m² avec 2 chambre(s) à 795€ - Notre conseiller dans l'agence AJP Mateille Immobilier Biarritz est à votre disposition pour vous faire visiter cet appartement en location à Anglet. Location appartement Anglet : 795 € - AJP Mateille Immobilier Biarritz ACHATS VENTES LOCATIONS GESTION LOCATIVE SYNDIC LMNP IMMOBILIER NEUF VACANCES ENTREPRISES DEVENIR FRANCHISÉ ACHATS VENTES LOCATIONS GESTION LOCATIVE SYNDIC LMNP IMMOBILIER NEUF LOCATIONS DE VACANCES ENTREPRISES DEVENIR FRANCHISÉ AJP Recrute AJP Actualités Service Qualité Clients Location appartement Anglet : 795 € - AJP Mateille Immobilier Biarritz <<< Retour à la liste des annonces Précédente Suivante 67 m² 0 m² 4 2 1 67 m² 0 m² 4 2 1 Ref506 présentée par AJP Mateille Immobilier Biarritz Afficher le numéro Contact pour infos et visite 795 € CC Consulter notre barème d'honoraires Description de ce bien CONTACTS UNIQUEMENT VIA LA MESSAGERIE SVPSitué avenue de Maignon à Anglet, au sein d'une résidence sécurisée avec gardien, découvrez cet agréable appartement T4.Il se compose d'un double séjour offrant un bel espace de vie, de deux chambres, d'une cuisine am",
    "dpe": null,
-   "ecart_prix_pct": -30,
+   "ecart_prix_pct": -28,
    "etiquette_prix": "bon prix",
    "fiche_lue": true,
    "historique_prix": [
@@ -1257,7 +1858,7 @@
    "chambres": null,
    "classement": "exclu",
    "contexte": "Local commercial 1 280 €",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-12-04",
    "historique_prix": [
     {
      "date": "2026-11-19",
@@ -1278,7 +1879,7 @@
    "prix": 1280,
    "reserves": [],
    "score": 2,
-   "statut": "disparu",
+   "statut": "active",
    "surface": null,
    "titre": "Local commercial",
    "type": null,
@@ -1291,7 +1892,7 @@
    "chambres": null,
    "classement": "exclu",
    "contexte": "Local commercial 2 865 €",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-04",
    "historique_prix": [
     {
      "date": "2026-10-23",
@@ -2160,8 +2761,8 @@
    "derniere_vue": "2026-12-04",
    "description": "Situé à BIARRITZ, dans une résidence calme, en location non meublée, T4 de 124m² en duplex avec garage privatif.Il se compose :- Au rez-de chaussée : 3 chambres dont une avec dressing, une salle de bain avec WC, un garage privatif avec accès direct à l'appartement et un cellier- À l'étage : le séjour, la cuisine et une salle d'eau avec WCIl possède aussi une terrasse sur chaque niveau.Disponible de suite !Les charges comprennent la taxe d'ordures ménagères, l'entretien annuel de la chaudière gaz et les charges de copropriété. Appartement Duplex à louer 4 pièces - 124,06 m 2 BIARRITZ - 64 Retour aux résultats Créer une alerte Modifier la recherche Accueil Location Location Appartement Location Appartement Pyrenees-Atlantiques (64) Location Appartement BIARRITZ (64200) Appartement Duplex à louer 4 pièces - 124,06 m 2 BIARRITZ - 64 Ref : 16358 1 814 € par mois charges comprises Voir sur la carte 1/8 2/8 3/8 4/8 5/8 6/8 + 2 7/8 8/8 Exclusivité Envoyer un message Message Téléphoner à l'agence Téléphoner Planifier une visite et déposer un dossier Envoyer ce bien à un ami Description Situé à BIARRITZ, dans une résidence calme, en location non meublée, T4 de 124m² en duplex avec garage pri",
    "dpe": null,
-   "ecart_prix_pct": -4,
-   "etiquette_prix": "dans le marché",
+   "ecart_prix_pct": -42,
+   "etiquette_prix": "bon prix",
    "fiche_lue": true,
    "historique_prix": [
     {
@@ -2517,7 +3118,7 @@
    "derniere_vue": "2026-12-02",
    "description": "Location meublée à l'année T3 Saint-JeanÀ proximité immédiate des transports en commun TxikTxak, découvrez ce lumineux T3 de 57 m², idéalement situé au 3 et dernier étage (sans ascenseur) d'une petite copropriété.L'appartement se compose d'une entrée avec cuisine aménagée et entièrement équipée (réfrigérateur, lave-vaisselle, four, micro-ondes et cave à vin), ouverte sur un agréable séjour donnant accès à un large balcon.L'espace nuit comprend deux chambres avec placards intégrés, toutes deux donnant sur un second balcon puis d'une salle de bains ainsi qu'un WC indépendant.La copropriété dispose également d'un parking avec emplacements libres. Appartement T3 à louer 3 pièces - 57 m 2 ANGLET - 64 Retour aux résultats Créer une alerte Modifier la recherche Accueil Location Location Appartement Location Appartement Pyrenees-Atlantiques (64) Location Appartement ANGLET (64600) Appartement T3 à louer 3 pièces - 57 m 2 ANGLET - 64 Ref : 5587 1 000 € par mois charges comprises Voir sur la carte 1/8 2/8 3/8 4/8 5/8 6/8 + 2 7/8 8/8 Exclusivité Envoyer un message Message Téléphoner à l'agence Téléphoner Planifier une visite et déposer un dossier Visiter le site dédié Envoyer ce bien à un ami",
    "dpe": null,
-   "ecart_prix_pct": 9,
+   "ecart_prix_pct": 3,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -2573,7 +3174,7 @@
    "derniere_vue": "2026-12-04",
    "description": "T2 - 50m2- PETIT BAYONNET2 de 50 m² à louer à l'année, non meublé.Il se compose d'une agréable pièce de vie avec cuisine ouverte, d'une chambre avec rangements, d'un WC séparé et d'une salle d'eau entièrement rénovée.Disponible à partir du 15/12. Appartement T2 à louer 2 pièces - 50,10 m 2 BAYONNE - 64 Retour aux résultats Créer une alerte Modifier la recherche Accueil Location Location Appartement Location Appartement Pyrenees-Atlantiques (64) Location Appartement BAYONNE (64100) Appartement T2 à louer 2 pièces - 50,10 m 2 BAYONNE - 64 Ref : 5592 700 € par mois charges comprises Voir sur la carte 1/4 2/4 3/4 4/4 Exclusivité Envoyer un message Message Téléphoner à l'agence Téléphoner Planifier une visite et déposer un dossier Visiter le site dédié Envoyer ce bien à un ami Description T2 - 50m2- PETIT BAYONNE T2 de 50 m² à louer à l'année, non meublé. Il se compose d'une agréable pièce de vie avec cuisine ouverte, d'une chambre avec rangements, d'un WC séparé et d'une salle d'eau entièrement rénovée. Disponible à partir du 15/12. Vue globale Surface totale : 50,1 m 2 Surface habitable : 50,1 m 2 Type d'appartement : T2 Étage : 1 er Nombre de pièces : 2 Entrée Séjour Chambre Cuisine ",
    "dpe": null,
-   "ecart_prix_pct": 36,
+   "ecart_prix_pct": 37,
    "etiquette_prix": "au-dessus du marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -2622,7 +3223,7 @@
    "classement": "exclu",
    "contexte": "Appartement 2 pièces - 40 m² BAYONNE (64100) 820 € / mois",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 103,
+   "ecart_prix_pct": 105,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -2667,7 +3268,7 @@
    "classement": "exclu",
    "contexte": "Appartement 3 pièces - 58 m² BIDACHE (64520) 890 € / mois",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -13,
+   "ecart_prix_pct": -11,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -2710,7 +3311,7 @@
    "classement": "exclu",
    "contexte": "Appartement 2 pièces - 45 m² CASTETS (40260) 640 € / mois",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -16,
+   "ecart_prix_pct": -14,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -2754,7 +3355,7 @@
    "classement": "exclu",
    "contexte": "Appartement 3 pièces - 58 m² SAUBUSSE (40180) 900 € / mois",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -13,
+   "ecart_prix_pct": -11,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -2802,7 +3403,7 @@
    "classement": "exclu",
    "contexte": "Appartement 3 pièces - 57 m² SOUSTONS (40140) 884 € / mois",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -14,
+   "ecart_prix_pct": -12,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -3029,7 +3630,7 @@
    "classement": "exclu",
    "contexte": "1 / 11 Maison 800 €/mois Agen (47000) 64 m² • 3 pièces • 2 chambres Surf. terrain : 1400 m² • Sous-sol • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 24,
+   "ecart_prix_pct": 25,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -3109,7 +3710,7 @@
    "classement": "exclu",
    "contexte": "1 / 20 Maison 550 €/mois AVAILLES THOUARSAIS (79600) 81 m² • 3 pièces • 2 chambres Surf. terrain : 2000 m² En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -33,
+   "ecart_prix_pct": -32,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -3179,6 +3780,46 @@
    "url": "https://www.laforet.com/agence-immobiliere/airvault/louer/gourge/maison-4-pieces-52919717",
    "ville_agence": "Bayonne"
   },
+  "https://www.laforet.com/agence-immobiliere/airvault/louer/saint-loup-lamaire/maison-4-pieces-53042383": {
+   "agence": "Laforêt (64, maisons)",
+   "atouts": [
+    "103 m²",
+    "loyer 750 €"
+   ],
+   "chambres": 3,
+   "classement": "exclu",
+   "contexte": "1 / 19 Maison 750 €/mois SAINT LOUP LAMAIRE (79600) 103 m² • 4 pièces • 3 chambres Surf. terrain : 1227 m² En savoir plus Appeler",
+   "derniere_vue": "2026-12-04",
+   "ecart_prix_pct": -27,
+   "etiquette_prix": "bon prix",
+   "historique_prix": [
+    {
+     "date": "2026-12-04",
+     "prix": 750
+    }
+   ],
+   "itineraire_pos": "43.4929,-1.4748",
+   "itineraire_source": "route",
+   "km_hopital": 3.0,
+   "lat": 43.4929,
+   "lon": -1.4748,
+   "min_velo": 12,
+   "min_voiture": 5,
+   "motif_exclusion": "hors zone (79600)",
+   "pieces": 4,
+   "position": "Bayonne (ville de l'agence)",
+   "premiere_vue": "2026-12-04",
+   "prix": 750,
+   "prix_m2": 7.3,
+   "reserves": [],
+   "score": 4,
+   "statut": "active",
+   "surface": 103.0,
+   "titre": "Maison 750 €/mois SAINT LOUP LAMAIRE (79600) 103 m² • 4 pièces • 3 chambres Surf. terrain : 1227 m²",
+   "type": "maison",
+   "url": "https://www.laforet.com/agence-immobiliere/airvault/louer/saint-loup-lamaire/maison-4-pieces-53042383#section-video",
+   "ville_agence": "Bayonne"
+  },
   "https://www.laforet.com/agence-immobiliere/anglet/louer/anglet/appartement-1-piece-52842685": {
    "agence": "Laforêt (64, appartements)",
    "atouts": [
@@ -3195,8 +3836,8 @@
    "derniere_vue": "2026-12-04",
    "description": "16/09/2026 - ✅ À louer, 3 chambres dans une maison entièrement rénovée, située à Chiberta, dans un environnement calme et privilégié. La maison ... ➽ Laforêt immobilier, expert immobilier ★ ★ ★ depuis 34 ans. Appartement T1 ANGLET à louer 580 €/mois Charges comprises 30 m² • 1 pièce • 1 chambre Partager Partager par SMS Enregistrer Caractéristiques Surface et espace de vie 1 pièce Surface : 30 m² 1 chbre Autres Ann. const. : 1976 Description À louer, 3 chambres dans une maison entièrement rénovée, située à Chiberta, dans un environnement calme et privilégié. La maison dispose d'une piscine, d'un garage et de beaux espaces de vie. La location est réservée aux étudiants pour la période du 1er septembre au 31 mai. Les charges comprennent l'eau, l'électricité, le chauffage et l'accès à Internet. Pour tout renseignement complémentaire ou pour organiser une visite, n'hésitez pas à nous contacter. Loyer hors charges 480,00 € par mois, provision charges 100,00 € par mois, loyer charges comprises 580,00 € par mois Dépôt de garantie : 480,00 € Honoraires TTC charge locataire : 390,00 € TTC**, dont 90,00 € au titre de la réalisation de l'état des lieux 580,00 € CC par mois* Mentions légales e",
    "dpe": null,
-   "ecart_prix_pct": 14,
-   "etiquette_prix": "dans le marché",
+   "ecart_prix_pct": 16,
+   "etiquette_prix": "au-dessus du marché",
    "fiche_lue": true,
    "historique_prix": [
     {
@@ -3253,7 +3894,7 @@
    "derniere_vue": "2026-12-04",
    "description": "16/09/2026 - ✅ À louer, 1 chambres restant à l'étage d'une maison entièrement rénovée, située à Chiberta, dans un environnement calme et privil�... ➽ Laforêt immobilier, expert immobilier ★ ★ ★ depuis 34 ans. Appartement T1 ANGLET à louer 500 €/mois Charges comprises 28 m² • 1 pièce • 1 chambre Partager Partager par SMS Enregistrer Caractéristiques Surface et espace de vie 1 pièce Surface : 28 m² 1 chbre Description À louer, 1 chambres restant à l'étage d'une maison entièrement rénovée, située à Chiberta, dans un environnement calme et privilégié. La maison dispose d'une piscine, d'un garage et de beaux espaces de vie. La location est réservée aux étudiants pour la période du 1er septembre au 31 mai. Les charges comprennent l'eau, l'électricité, le chauffage et l'accès à Internet. Pour tout renseignement complémentaire ou pour organiser une visite, n'hésitez pas à nous contacter. Bien proposé par Pascal BOUQUET (RSAC n° 938252459) - Agent Commercial Loyer hors charges 400,00 € par mois, provision charges 100,00 € par mois, loyer charges comprises 500,00 € par mois Dépôt de garantie : 480,00 € Honoraires TTC charge locataire : 364,00 € TTC**, dont 84,00 € au titre de la réalisation ",
    "dpe": null,
-   "ecart_prix_pct": 6,
+   "ecart_prix_pct": 8,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -3376,7 +4017,7 @@
    "derniere_vue": "2026-12-04",
    "description": "30/11/2026 - ✅ À louer à partir du 1er décembre, pour une durée de 6 mois, agréable appartement idéalement situé au centre d'Anglet, dans un envi... ➽ Laforêt immobilier, expert immobilier ★ ★ ★ depuis 35 ans. Appartement T3 ANGLET à louer 1 183 €/mois Charges comprises 67 m² • 3 pièces • 2 chambres Partager Partager par SMS Enregistrer Caractéristiques Surface et espace de vie 3 pièces Surface : 67 m² 2 chbres Description À louer à partir du 1er décembre, pour une durée de 6 mois, agréable appartement idéalement situé au centre d'Anglet, dans un environnement pratique et recherché, à proximité des commerces et commodités. L'appartement dispose de deux chambres, d'un séjour confortable, d'une cuisine indépendante entièrement équipée et d'une terrasse couverte, idéale pour profiter d'un espace extérieur en toute saison. Situé au 2éme étage avec ascenseur, il bénéficie également de places de parking. Les charges sont comprises dans le loyer : électricité, chauffage, eau et Internet. Disponibilité : 1er décembre Location de 6 mois. Loyer hors charges 991,60 € par mois, provision charges 191,80 € par mois, loyer charges comprises 1 183,40 € par mois Dépôt de garantie : 991,60 € 1 183,4",
    "dpe": null,
-   "ecart_prix_pct": 5,
+   "ecart_prix_pct": 7,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -3437,7 +4078,7 @@
    "derniere_vue": "2026-12-04",
    "description": "04/10/2026 - ✅ À louer à Anglet, dans une résidence proche de toutes les commodités, agréable T4 de 85 m² situé au 7e étage avec ascenseur. Loc... ➽ Laforêt immobilier, expert immobilier ★ ★ ★ depuis 34 ans. Appartement T4 ANGLET à louer 1 298 €/mois Charges comprises 85 m² • 4 pièces • 2 chambres Partager Partager par SMS Enregistrer Caractéristiques Surface et espace de vie 4 pièces Surface : 85 m² 2 chbres 1 salle de bain Intérieur Cuisine Indépendante Chauffage Gaz Ascenseur Balcon Terrasse 1 cave Extérieur Aerien Autres Ann. const. : 1975 Soumis à la copropriété Description À louer à Anglet, dans une résidence proche de toutes les commodités, agréable T4 de 85 m² situé au 7e étage avec ascenseur. Location proposée en bail mobilité d'octobre 2026 à juin 2027, sous réserve de remplir les conditions. Il se compose d'un double séjour de plus de 27 m² ouvrant sur une grande terrasse de plus de 15 m² exposée Sud, de 2 chambres avec balcon, d'une cuisine séparée aménagée et équipée, d'une salle de bains et de WC séparés. Places de stationnement dans la résidence. Contactez-nous pour plus d'informations ou organiser une visite. Bien proposé par Pascal BOUQUET (RSAC n° 938252459) - Age",
    "dpe": null,
-   "ecart_prix_pct": -9,
+   "ecart_prix_pct": -8,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -3664,7 +4305,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 12 Appartement 2 405 €/mois BAYONNE (64100) 183 m² • 7 pièces • 4 chambres Ascenseur • Garage • 1 salle de bain • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 30,
+   "ecart_prix_pct": 31,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -3793,7 +4434,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 5 Maison 685 €/mois BLAYE (33390) 86 m² • 3 pièces • 2 chambres Surf. terrain : 11 m² En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -21,
+   "ecart_prix_pct": -20,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -3833,7 +4474,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 900 €/mois BLAYE (33390) 100 m² • 4 pièces • 3 chambres Surf. terrain : 400 m² • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -11,
+   "ecart_prix_pct": -10,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -3874,7 +4515,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 826 €/mois SAINT CIERS SUR GIRONDE (33820) 83 m² • 4 pièces • 3 chambres Surf. terrain : 227 m² • Terrasse • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -1,
+   "ecart_prix_pct": 0,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -4032,7 +4673,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 7 Maison 545 €/mois BRESSUIRE (79300) 38 m² • 2 pièces • 1 chambre Surface : 38.3 m² • 2 pièces • 1 chbre En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 42,
+   "ecart_prix_pct": 43,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -4076,7 +4717,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 600 €/mois BRESSUIRE (79300) 23 m² • 2 pièces • 1 chambre Surface : 22.86 m² • 2 pièces • 1 chbre En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 150,
+   "ecart_prix_pct": 152,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -4120,7 +4761,7 @@
    "classement": "exclu",
    "contexte": "1 / 7 Maison 710 €/mois BRESSUIRE (79300) 75 m² • 3 pièces • 2 chambres Surf. terrain : 300 m² En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -6,
+   "ecart_prix_pct": -5,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -4201,7 +4842,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 625 €/mois NUEIL LES AUBIERS (79250) 81 m² • 3 pièces • 2 chambres Cheminée • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-03",
-   "ecart_prix_pct": -24,
+   "ecart_prix_pct": -23,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -4395,7 +5036,7 @@
    "classement": "exclu",
    "contexte": "1 / 11 Maison 1 744 €/mois LE TEICH (33470) 130 m² • 5 pièces • 4 chambres Surf. terrain : 425 m² • Terrasse • Accès handicapé • Garage En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 33,
+   "ecart_prix_pct": 34,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -4431,18 +5072,28 @@
     "terrasse",
     "garage",
     "105 m²",
-    "loyer 1650 €"
+    "loyer 1600 €"
    ],
+   "baisse": {
+    "ancien": 1650,
+    "date": "2026-12-04",
+    "nouveau": 1600
+   },
    "chambres": 3,
    "classement": "exclu",
    "contexte": "0 / 0 Maison 1 650 €/mois MIOS (33380) 105 m² • 4 pièces • 3 chambres Surf. terrain : 1324 m² • Terrasse • Piscine • Garage En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 55,
+   "ecart_prix_pct": 52,
    "etiquette_prix": "au-dessus du marché",
+   "evenement": "baisse",
    "historique_prix": [
     {
      "date": "2026-10-06",
      "prix": 1650
+    },
+    {
+     "date": "2026-12-04",
+     "prix": 1600
     }
    ],
    "itineraire_pos": "43.4929,-1.4748",
@@ -4456,8 +5107,8 @@
    "pieces": 4,
    "position": "Bayonne (ville de l'agence)",
    "premiere_vue": "2026-10-06",
-   "prix": 1650,
-   "prix_m2": 15.7,
+   "prix": 1600,
+   "prix_m2": 15.2,
    "reserves": [],
    "score": 10,
    "statut": "active",
@@ -4465,6 +5116,45 @@
    "titre": "Maison 1 650 €/mois MIOS (33380) 105 m² • 4 pièces • 3 chambres Surf. terrain : 1324 m²…",
    "type": "maison",
    "url": "https://www.laforet.com/agence-immobiliere/gujan/louer/mios/maison-4-pieces-52759823",
+   "ville_agence": "Bayonne"
+  },
+  "https://www.laforet.com/agence-immobiliere/la-chapelle-saint-laurent/louer/boisme/maison-3-pieces-52453490": {
+   "agence": "Laforêt (64, maisons)",
+   "atouts": [
+    "loyer 515 €"
+   ],
+   "chambres": 1,
+   "classement": "exclu",
+   "contexte": "0 / 0 Maison 515 €/mois BOISME (79300) 58 m² • 3 pièces • 1 chambre 1 salle d'eau En savoir plus Appeler",
+   "derniere_vue": "2026-12-04",
+   "ecart_prix_pct": -11,
+   "etiquette_prix": "bon prix",
+   "historique_prix": [
+    {
+     "date": "2026-12-04",
+     "prix": 515
+    }
+   ],
+   "itineraire_pos": "43.4929,-1.4748",
+   "itineraire_source": "route",
+   "km_hopital": 3.0,
+   "lat": 43.4929,
+   "lon": -1.4748,
+   "min_velo": 12,
+   "min_voiture": 5,
+   "motif_exclusion": "hors zone (79300)",
+   "pieces": 3,
+   "position": "Bayonne (ville de l'agence)",
+   "premiere_vue": "2026-12-04",
+   "prix": 515,
+   "prix_m2": 8.9,
+   "reserves": [],
+   "score": 2,
+   "statut": "active",
+   "surface": 58.0,
+   "titre": "Maison 515 €/mois BOISME (79300) 58 m² • 3 pièces • 1 chambre 1 salle d'eau",
+   "type": "maison",
+   "url": "https://www.laforet.com/agence-immobiliere/la-chapelle-saint-laurent/louer/boisme/maison-3-pieces-52453490#section-video",
    "ville_agence": "Bayonne"
   },
   "https://www.laforet.com/agence-immobiliere/la-chapelle-saint-laurent/louer/chiche/maison-7-pieces-22318451": {
@@ -4477,7 +5167,7 @@
    "classement": "exclu",
    "contexte": "1 / 8 Maison 1 550 €/mois CHICHE (79350) 215 m² • 7 pièces • 5 chambres Surf. terrain : 2000 m² En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -29,
+   "ecart_prix_pct": -28,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -4517,7 +5207,7 @@
    "classement": "exclu",
    "contexte": "1 / 14 Maison 1 500 €/mois LA ROCHELLE (17000) 78 m² • 4 pièces • 3 chambres Surf. terrain : 139 m² En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 90,
+   "ecart_prix_pct": 92,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -4683,18 +5373,28 @@
    "agence": "Laforêt (64, maisons)",
    "atouts": [
     "77 m²",
-    "loyer 1350 €"
+    "loyer 1250 €"
    ],
+   "baisse": {
+    "ancien": 1350,
+    "date": "2026-12-04",
+    "nouveau": 1250
+   },
    "chambres": 3,
    "classement": "exclu",
    "contexte": "Nouveauté 0 / 0 Maison 1 350 €/mois MARTIGNAS SUR JALLE (33127) 77 m² • 4 pièces • 3 chambres Surf. terrain : 57 m² • 1 salle de bain • Meublé En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 73,
+   "ecart_prix_pct": 62,
    "etiquette_prix": "au-dessus du marché",
+   "evenement": "baisse",
    "historique_prix": [
     {
      "date": "2026-11-03",
      "prix": 1350
+    },
+    {
+     "date": "2026-12-04",
+     "prix": 1250
     }
    ],
    "itineraire_pos": "43.4929,-1.4748",
@@ -4708,8 +5408,8 @@
    "pieces": 4,
    "position": "Bayonne (ville de l'agence)",
    "premiere_vue": "2026-11-03",
-   "prix": 1350,
-   "prix_m2": 17.5,
+   "prix": 1250,
+   "prix_m2": 16.2,
    "reserves": [],
    "score": 3,
    "statut": "active",
@@ -4770,7 +5470,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 1 350 €/mois MARTIGNAS SUR JALLE (33127) 84 m² • 4 pièces • 3 chambres Surf. terrain : 650 m² • 1 salle de bain En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 59,
+   "ecart_prix_pct": 61,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -4891,7 +5591,7 @@
    "classement": "exclu",
    "contexte": "1 / 12 Maison 700 €/mois LA PETITE BOISSIERE (79700) 95 m² • 4 pièces • 3 chambres Surf. terrain : 1186 m² • 1 salle de bain En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -27,
+   "ecart_prix_pct": -26,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -4931,7 +5631,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 850 €/mois SAINT AUBIN DE BAUBIGNE (79700) 163 m² • 6 pièces • 5 chambres Cheminée • Surf. terrain : 400 m² • 1 salle de bain • 2 salles d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -49,
+   "ecart_prix_pct": -48,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -4975,7 +5675,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 460 €/mois SAINT AMAND SUR SEVRE (79700) 39 m² • 2 pièces • 1 chambre Surface : 39.33 m² • 2 pièces • 1 chbre En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 4,
+   "ecart_prix_pct": 5,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -5019,7 +5719,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 0 / 0 Maison 1 200 €/mois PONTENX LES FORGES (40200) 112 m² • 4 pièces • 3 chambres Surf. terrain : 100 m² • 1 salle de bain En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 6,
+   "ecart_prix_pct": 7,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -5097,7 +5797,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 510 €/mois MONCOUTANT SUR SEVRE (79320) 40 m² • 2 pièces • 1 chambre 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 27,
+   "ecart_prix_pct": 28,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -5137,7 +5837,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 680 €/mois MONCOUTANT SUR SEVRE (79320) 100 m² • 4 pièces • 2 chambres Surf. terrain : 961 m² • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -33,
+   "ecart_prix_pct": -32,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -5177,7 +5877,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 19 Maison 750 €/mois MONCOUTANT SUR SEVRE (79320) 103 m² • 5 pièces • 3 chambres Surf. terrain : 1654 m² • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -28,
+   "ecart_prix_pct": -27,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -5217,7 +5917,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 720 €/mois MONCOUTANT SUR SEVRE (79320) 102 m² • 6 pièces • 4 chambres Surf. terrain : 308 m² • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-03",
-   "ecart_prix_pct": -30,
+   "ecart_prix_pct": -29,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -5302,7 +6002,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 830 €/mois CHEPNIERS (17210) 104 m² • 4 pièces • 3 chambres Surf. terrain : 250 m² • 1 salle d'eau • Meublé En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -25,
+   "ecart_prix_pct": -24,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -5346,7 +6046,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 10 Maison 700 €/mois MONTENDRE (17130) 85 m² • 4 pièces • 3 chambres Surface : 84.79 m² • 4 pièces • 3 chbres En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -19,
+   "ecart_prix_pct": -18,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -5515,7 +6215,7 @@
    "classement": "exclu",
    "contexte": "1 / 13 Maison 700 €/mois NUEIL LES AUBIERS (79250) 126 m² • 6 pièces • 4 chambres Cheminée • 1 cave • 2 salles d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -49,
+   "ecart_prix_pct": -48,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -5717,7 +6417,7 @@
    "classement": "exclu",
    "contexte": "1 / 11 Maison 700 €/mois CHATILLON SUR THOUET (79200) 119 m² • 5 pièces • 4 chambres Surf. terrain : 400 m² En savoir plus Appeler",
    "derniere_vue": "2026-12-02",
-   "ecart_prix_pct": -42,
+   "ecart_prix_pct": -41,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -5848,7 +6548,7 @@
    "classement": "exclu",
    "contexte": "1 / 12 Appartement 445 €/mois BILLERE (64140) 21 m² • 1 pièce • 1 chambre 1 salle d'eau • Meublé En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 110,
+   "ecart_prix_pct": 112,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -5932,7 +6632,7 @@
    "classement": "exclu",
    "contexte": "1 / 5 Appartement 595 €/mois PAU (64000) 34 m² • 1 pièce Terrasse • Ascenseur • Meublé En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 67,
+   "ecart_prix_pct": 69,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -5982,7 +6682,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Appartement 590 €/mois PAU (64000) 25 m² • 1 pièce Ascenseur • 1 salle d'eau • Balcon • Meublé En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 122,
+   "ecart_prix_pct": 124,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -6029,7 +6729,7 @@
    "classement": "exclu",
    "contexte": "1 / 12 Appartement 588 €/mois PAU (64000) 39 m² • 2 pièces • 1 chambre Ascenseur • Sous-sol • Garage • 1 cave En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 50,
+   "ecart_prix_pct": 51,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -6070,7 +6770,7 @@
    "classement": "exclu",
    "contexte": "1 / 7 Appartement 700 €/mois PAU (64000) 36 m² • 2 pièces • 1 chambre Ascenseur • 1 salle de bain • Balcon • Meublé En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 92,
+   "ecart_prix_pct": 94,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -6116,7 +6816,7 @@
    "classement": "exclu",
    "contexte": "1 / 8 Appartement 798 €/mois PAU (64000) 45 m² • 2 pièces • 1 chambre Terrasse • Ascenseur • 1 salle d'eau • Meublé En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 64,
+   "ecart_prix_pct": 66,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -6161,7 +6861,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 15 Appartement 650 €/mois PAU (64000) 51 m² • 2 pièces • 1 chambre Terrasse • 1 salle d'eau • Balcon En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 26,
+   "ecart_prix_pct": 27,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -6287,7 +6987,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 10 Appartement 795 €/mois PAU (64000) 64 m² • 3 pièces • 2 chambres Ascenseur • Garage • 1 salle d'eau • Balcon En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 23,
+   "ecart_prix_pct": 24,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -6329,7 +7029,7 @@
    "classement": "exclu",
    "contexte": "1 / 10 Appartement 1 100 €/mois PAU (64000) 110 m² • 4 pièces • 3 chambres Sous-sol • 1 cave • 1 salle de bain • Meublé En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -1,
+   "ecart_prix_pct": 0,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -6371,7 +7071,7 @@
    "classement": "exclu",
    "contexte": "1 / 16 Maison 1 375 €/mois PAU (64000) 82 m² • 4 pièces • 3 chambres Terrasse • Garage • 2 salles d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-02",
-   "ecart_prix_pct": 66,
+   "ecart_prix_pct": 68,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -6657,7 +7357,7 @@
    "classement": "exclu",
    "contexte": "1 / 10 Maison 922 €/mois BORDS (17430) 126 m² • 5 pièces • 3 chambres Surf. terrain : 30 m² • Terrasse • 1 salle d'eau • Parking En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -28,
+   "ecart_prix_pct": -27,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -6741,7 +7441,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 1 350 €/mois CHANIERS (17610) 105 m² • 4 pièces • 3 chambres Cheminée • Surf. terrain : 1300 m² • 1 salle de bain • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 28,
+   "ecart_prix_pct": 29,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -6781,7 +7481,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 975 €/mois COGNAC (16100) 148 m² • 6 pièces • 3 chambres 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -35,
+   "ecart_prix_pct": -34,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -6821,7 +7521,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 6 Maison 613 €/mois JARNAC (16200) 61 m² • 2 pièces • 1 chambre Surf. terrain : 400 m² • Terrasse • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -1,
+   "ecart_prix_pct": 0,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -6867,7 +7567,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 1 242 €/mois PONS (17800) 149 m² • 6 pièces • 4 chambres Cheminée • Surf. terrain : 2024 m² • Terrasse • 1 salle de bain Contacter l'agence Appeler",
    "derniere_vue": "2026-12-02",
-   "ecart_prix_pct": -27,
+   "ecart_prix_pct": -26,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -6914,7 +7614,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 8 Maison 850 €/mois SAINTES (17100) 68 m² • 3 pièces • 2 chambres 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 24,
+   "ecart_prix_pct": 25,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -6955,7 +7655,7 @@
    "classement": "exclu",
    "contexte": "1 / 7 Maison 980 €/mois LA CHAY (17600) 89 m² • 4 pièces • 3 chambres Surf. terrain : 437 m² • Terrasse • Accès handicapé • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-02",
-   "ecart_prix_pct": 9,
+   "ecart_prix_pct": 10,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -6996,7 +7696,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 7 Maison 850 €/mois LE GUA (17600) 83 m² • 4 pièces • 3 chambres Surf. terrain : 300 m² • Terrasse • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 1,
+   "ecart_prix_pct": 2,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -7085,7 +7785,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 0 / 0 Maison 580 €/mois LORETZ D ARGENTON (79290) 60 m² • 3 pièces • 1 chambre Surf. terrain : 450 m² • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -4,
+   "ecart_prix_pct": -3,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -7174,7 +7874,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 7 Maison 480 €/mois THOUARS (79100) 49 m² • 2 pièces • 1 chambre 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-02",
-   "ecart_prix_pct": -3,
+   "ecart_prix_pct": -2,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -7214,7 +7914,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 615 €/mois THOUARS (79100) 60 m² • 2 pièces • 1 chambre 1 cave • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 1,
+   "ecart_prix_pct": 2,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -7255,7 +7955,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 624 €/mois THOUARS (79100) 60 m² • 3 pièces • 2 chambres Surf. terrain : 30 m² • Garage • 1 cave • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 3,
+   "ecart_prix_pct": 4,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -7340,7 +8040,7 @@
    "classement": "exclu",
    "contexte": "1 / 12 Maison 710 €/mois THOUARS (79100) 84 m² • 3 pièces • 2 chambres Surf. terrain : 350 m² • Garage • 1 salle de bain En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -20,
+   "ecart_prix_pct": -19,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -7429,7 +8129,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 730 €/mois THOUARS (79100) 88 m² • 4 pièces • 2 chambres Surf. terrain : 109 m² • 1 salle de bain En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -18,
+   "ecart_prix_pct": -17,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -7476,7 +8176,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 12 Maison 700 €/mois THOUARS (79100) 78 m² • 4 pièces • 3 chambres Surf. terrain : 423 m² • Terrasse • Sous-sol • 1 cave En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -11,
+   "ecart_prix_pct": -10,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -7516,7 +8216,7 @@
    "classement": "exclu",
    "contexte": "1 / 13 Maison 770 €/mois THOUARS (79100) 102 m² • 5 pièces • 4 chambres Surf. terrain : 500 m² • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-03",
-   "ecart_prix_pct": -26,
+   "ecart_prix_pct": -25,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -7556,7 +8256,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 682 €/mois THOUARS (79100) 107 m² • 6 pièces • 3 chambres Surf. terrain : 387 m² En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -37,
+   "ecart_prix_pct": -36,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -7601,7 +8301,7 @@
    "classement": "exclu",
    "contexte": "1 / 14 Maison 790 €/mois VAL EN VIGNES (79290) 110 m² • 4 pièces • 3 chambres Surf. terrain : 700 m² En savoir plus Appeler",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -39,
+   "ecart_prix_pct": -38,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -7727,7 +8427,7 @@
    "classement": "exclu",
    "contexte": "Exclusivité Coup de coeur Appartement 1 pièce(s) 29.41 m² Anglet (64600) 720 € CC*",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 65,
+   "ecart_prix_pct": 68,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -7780,7 +8480,7 @@
    "derniere_vue": "2026-12-04",
    "description": "Location Anglet : Beau T4 avec loggia vitrée et stationnement privatif idéalement placé à ANGLET BAB2. Appartement 4 pièce(s) 3 chambre(s) 81 m² Agence immobilière à Anglet Location Anglet Appartement Isabelle LAVIELLE Négociatrice Appeler l'agent Contacter l'agent Contacter l'agent Retour aux résultats Télécharger la fiche Partager ce bien Exclusivité Nouveauté Afficher toutes les photos Appartement 4 pièce(s) 3 chambre(s) 81 m² Anglet (64600) 1 180 € CC* * Charges comprises Référence 2316 A propos de ce bien Administrateurs de biens immobiliers, nous proposons à la location un appartement de 81 m² environ à ANGLET, disponible le 21 décembre 2026. Cet appartement de type 4 est situé au 2 ème étage d’une résidence érigée au calme d'une résidence elle-même située au coeur de l'activité commerciale d'ANGLET, centre commercial BAB2 accessible immédiatement à pied. Il se compose d'une entrée sur dégagement avec rangements desservant un séjour avec cuisine aménagée et entièrement équipée donnant sur loggia entièrement vitrée. Le coin nuit dessert trois belles chambres, une salle d'eau, un wc séparé et un grand dressing. L'appartement bénéficie d'un emplacement de parking privatif dans l",
    "dpe": null,
-   "ecart_prix_pct": -14,
+   "ecart_prix_pct": -12,
    "etiquette_prix": "bon prix",
    "fiche_lue": true,
    "historique_prix": [
@@ -7927,7 +8627,7 @@
    "classement": "exclu",
    "contexte": "Coup de coeur Appartement 2 pièce(s) 1 chambre(s) 49.05 m² Anglet (64600) 890 € CC*",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 7,
+   "ecart_prix_pct": 9,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -7966,7 +8666,7 @@
    "classement": "exclu",
    "contexte": "Coup de coeur Appartement 2 pièce(s) 1 chambre(s) 49.05 m² Anglet (64600) 890 € CC*",
    "derniere_vue": "2026-12-03",
-   "ecart_prix_pct": 7,
+   "ecart_prix_pct": 9,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -8013,7 +8713,7 @@
    "derniere_vue": "2026-12-04",
    "description": "Location Anglet : Belle maison individuelle entièrement rénovée à ANGLET proche Cantau. Maison 5 pièce(s) 4 chambre(s) 115.63 m² Agence immobilière à Anglet Location Anglet Maison Laurence VISCARRET Négociatrice Appeler l'agent Contacter l'agent Contacter l'agent Retour aux résultats Télécharger la fiche Partager ce bien Exclusivité Nouveauté Afficher toutes les photos Maison 5 pièce(s) 4 chambre(s) 115.63 m² Anglet (64600) 1 715 € CC* * Charges comprises Référence 2206 A propos de ce bien Administrateurs de biens immobiliers, nous proposons à la location une belle maison entièrement rénovée de 115.63 m² à ANGLET, disponible début janvier 2027. Idéale pour une famille, cette maison individuelle sur terrain clos de type 5 est située dans une ruelle à sens unique particulièrement calme tout en étant à proximité des écoles, lycées, commerces et ligne du trambus. Elle se compose d'une entrée sur couloir desservant un séjour donnant sur une terrasse ensoleillée, une cuisine indépendante aménagée, une salle de bains avec baignoire et douche, de quatre chambres avec placards aménagés et d'un wc séparé avec lave-mains. Le garage attenant comprend également un coin sanitaires avec wc et cha",
    "dpe": null,
-   "ecart_prix_pct": -12,
+   "ecart_prix_pct": -11,
    "etiquette_prix": "bon prix",
    "fiche_lue": true,
    "historique_prix": [
@@ -8051,6 +8751,66 @@
    "titre": "Maison 5 pièce(s) 4 chambre(s) 115.63 m²",
    "type": "maison",
    "url": "https://www.lelogisbasque.fr/location/1-anglet/maison/2387-belle-maison-individuelle-entierement-renovee-a-anglet-proche-cantau",
+   "ville_agence": "Anglet"
+  },
+  "https://www.lelogisbasque.fr/location/1-anglet/maison/2390-belle-maison-quartier-chiberta-a-anglet-a-louer-jusqu-au-30-juin-2027": {
+   "agence": "Le Logis Basque",
+   "atouts": [
+    "terrasse",
+    "jardin",
+    "garage",
+    "calme",
+    "cuisine aménagée",
+    "double vitrage",
+    "chiberta",
+    "buanderie",
+    "100 m²",
+    "loyer 1600 €"
+   ],
+   "chambres": 3,
+   "classement": "match",
+   "contexte": "Exclusivité Nouveauté Maison 5 pièce(s) 3 chambre(s) 100.5 m² Anglet (64600) 1 600 € CC*",
+   "derniere_vue": "2026-12-04",
+   "description": "Location Anglet : Belle maison quartier Chiberta à ANGLET à louer jusqu'au 30 juin 2027. Maison 5 pièce(s) 3 chambre(s) 100.5 m² Agence immobilière à Anglet Location Anglet Maison Karine FERON Négociatrice Appeler l'agent Contacter l'agent Contacter l'agent Retour aux résultats Télécharger la fiche Partager ce bien Exclusivité Nouveauté Afficher toutes les photos Maison 5 pièce(s) 3 chambre(s) 100.5 m² Anglet (64600) 1 600 € CC* * Charges comprises Référence 2393 A propos de ce bien Administrateurs de biens immobiliers, nous proposons à la location une belle maison de 100.50 m² environ à BAYONNE, disponible de suite et jusqu'au 30 juin 2027. Cette belle maison individuelle louée meublée sur terrain plat et clos de type 4 est située au cœur du quartier Chiberta au calme d'une ruelle paisible à quelques minutes seulement des plages. Elle se compose d'une entrée sur couloir desservant un beau séjour, une véranda sur la terrasse à l'arrière et le jardin, une cuisine aménagée, une salle d'eau, un WC séparé et trois chambres. Un grand garage avec coin buanderie et un jardin plat viennent agrémenter ce beau logement. Le chauffage est au gaz, les menuiseries sont en double vitrage et le mo",
+   "dpe": null,
+   "ecart_prix_pct": -4,
+   "etiquette_prix": "dans le marché",
+   "fiche_lue": true,
+   "historique_prix": [
+    {
+     "date": "2026-12-04",
+     "prix": 1600
+    }
+   ],
+   "itineraire_pos": "43.509,-1.533",
+   "itineraire_source": "route",
+   "km_hopital": 9.5,
+   "lat": 43.509,
+   "lon": -1.533,
+   "mail": "karine@lelogisbasque.fr",
+   "meuble": true,
+   "min_velo": 38,
+   "min_voiture": 15,
+   "photo": "https://logis-basque.staticlbi.com/1200xauto/images/biens/1/5763e872ccc4eb6b107a6c519af9039a/photo_86e0b602df8e432761981c1350bdd619.jpg",
+   "photo_cherchee": true,
+   "photos": [
+    "https://logis-basque.staticlbi.com/1200xauto/images/biens/1/5763e872ccc4eb6b107a6c519af9039a/photo_86e0b602df8e432761981c1350bdd619.jpg"
+   ],
+   "photos_cherchees": true,
+   "pieces": 5,
+   "position": "quartier Chiberta",
+   "premiere_vue": "2026-12-04",
+   "prix": 1600,
+   "prix_m2": 15.9,
+   "reserves": [],
+   "score": 24,
+   "signaux": [],
+   "statut": "active",
+   "surface": 100.5,
+   "tel": "0559590954",
+   "titre": "Maison 5 pièce(s) 3 chambre(s) 100.5 m²",
+   "type": "maison",
+   "url": "https://www.lelogisbasque.fr/location/1-anglet/maison/2390-belle-maison-quartier-chiberta-a-anglet-a-louer-jusqu-au-30-juin-2027",
    "ville_agence": "Anglet"
   },
   "https://www.lelogisbasque.fr/location/100-ciboure/appartement/2373-adorable-t2-recent-avec-terrasse-de-15m-et-2-stationnements-privatifs-a-ciboure": {
@@ -8103,7 +8863,7 @@
    "classement": "exclu",
    "contexte": "Exclusivité Nouveauté Appartement 2 pièce(s) 1 chambre(s) 40.91 m² Ustaritz (64480) 725 € CC*",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 5,
+   "ecart_prix_pct": 7,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -8148,7 +8908,7 @@
    "classement": "exclu",
    "contexte": "Exclusivité Coup de coeur Maison 3 pièce(s) 2 chambre(s) 99.34 m² Urcuit (64990) 1 500 € CC*",
    "derniere_vue": "2026-12-01",
-   "ecart_prix_pct": -20,
+   "ecart_prix_pct": -18,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -8390,8 +9150,8 @@
    "classement": "exclu",
    "contexte": "Exclusivité Coup de coeur Appartement 2 pièce(s) 1 chambre(s) 24.59 m² Biarritz (64200) 590 € CC*",
    "derniere_vue": "2026-12-02",
-   "ecart_prix_pct": 58,
-   "etiquette_prix": "au-dessus du marché",
+   "ecart_prix_pct": -4,
+   "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
      "date": "2026-11-02",
@@ -8428,8 +9188,8 @@
    "chambres": 1,
    "classement": "exclu",
    "contexte": "Exclusivité Nouveauté Appartement 2 pièce(s) 1 chambre(s) 51.61 m² Biarritz (64200) 690 € CC*",
-   "derniere_vue": "2026-12-03",
-   "ecart_prix_pct": -12,
+   "derniere_vue": "2026-12-04",
+   "ecart_prix_pct": -46,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -8473,7 +9233,7 @@
    "derniere_vue": "2026-12-04",
    "description": "Location Biarritz : Superbe T3 bis au coeur du Parc d'Hiver à BIARRITZ à louer jusqu'au 30 juin 2027. Appartement 3 pièce(s) 2 chambre(s) 84.56 m² Agence immobilière à Anglet Location Biarritz Appartement Laurence VISCARRET Négociatrice Appeler l'agent Contacter l'agent Contacter l'agent Retour aux résultats Télécharger la fiche Partager ce bien Exclusivité Nouveauté Afficher toutes les photos Appartement 3 pièce(s) 2 chambre(s) 84.56 m² Biarritz (64200) 995 € CC* * Charges comprises Référence 1970/BIARRITZ A propos de ce bien Administrateurs de biens immobiliers, nous proposons à la location un appartement de 84.56 m² environ à BIARRITZ, disponible à compter du 17 décembre 2026 jusqu'au 30 juin 2027. Une visite virtuelle vous permet de découvrir ce magnifique appartement situé au coeur d'un parc arboré, dans un environnement privilégié. Cet appartement de type 3 bis (séjour double) meublé est situé au calme du très recherché quartier du Parc d'Hiver à BIARRITZ, au 2ème étage d'une résidence entourée de verdure. La résidence se trouve à 100 mètres de l'arrêt de bus qui amène directement au lycée de BIARRITZ, les commerces du quartier se trouvent à 5 minutes à pied et le centre vill",
    "dpe": null,
-   "ecart_prix_pct": -22,
+   "ecart_prix_pct": -53,
    "etiquette_prix": "bon prix",
    "fiche_lue": true,
    "historique_prix": [
@@ -8717,7 +9477,7 @@
    "derniere_vue": "2026-12-04",
    "description": "Ã? LOUER T3 de 72 m2 au coeur du Petit Bayonne Bayonne Bonjour Accueil Achat Location Gestion locative Estimation Nos services Notre Agence Extranet gestion Ma sélection Contact Bayonne 878 € Ã? LOUER T3 de 72 m2 au coeur du Petit Bayonne à louer de 3 pièce(s) sur 72 m² Retour au listing Points clés... 3 pièce(s) , 72 m² 1 salle(s) de bains Ref. B8531800 Descriptif du bien • Ã? LOUER T3 de 72 m2 au coeur du Petit Bayonne À louer, au coeur du Petit Bayonne, à proximité immédiate de la faculté, découvrez ce bel appartement T3 de 72 m2, situé rue des Cordeliers au 3ème étage d\\'un immeuble sans ascenseur. L\\'appartement se compose d\\'une entrée avec placard desservant deux chambres, une salle d\\'eau, des WC séparés ainsi qu\\'un spacieux séjour avec coin cuisine de 30 m2. Cette pièce de vie lumineuse dispose de deux fenêtres donnant sur la place Pelletier. L\\'eau est comprise dans les charges. Le chauffage et la production d\\'eau chaude sont individuels et électriques. DISPONIBLE IMMEDIATEMENT Manoir de France : 05.59.59.66.33 No B8531800 BAYONNE Appartement nombre de pièces : 3 Surface habitable : 72.00m2 DPE : C ZONE SOUMISE A ENCADREMENT DES LOYERS LOYER CC / mois : 878.95EUR charge",
    "dpe": "C",
-   "ecart_prix_pct": 21,
+   "ecart_prix_pct": 22,
    "etiquette_prix": "au-dessus du marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -8909,7 +9669,7 @@
    "derniere_vue": "2026-12-04",
    "description": "Appartement 90m2 BAYONNE - LOGEMENT ETUDIANT UNIQUEMENT Bayonne Bonjour Accueil Achat Location Gestion locative Estimation Nos services Notre Agence Extranet gestion Ma sélection Contact Bayonne 785 € Appartement 90m2 BAYONNE - LOGEMENT ETUDIANT UNIQUEMENT à louer de 2 pièce(s) sur 90 m² Retour au listing Points clés... 2 pièce(s) , 90 m² 1 salle(s) de bains Ref. 2105 Descriptif du bien • Appartement 90m2 BAYONNE - LOGEMENT ETUDIANT UNIQUEMENT LOGEMENT ETUDIANT DE SEPTEMBRE 2026 A JUIN 2027 Beaucoup de charme et de cachet pour ce grand T2 Bis meublé sis rue des basques en plein coeur du centre ville de Bayonne. A 2 pas des halles, des bords de Nive, ce logement de 90 m2 offre un très beau volume : Vaste séjour, cuisine ouverte meublée et équipée. Une salle d\\'eau équipée d\\'une grande douche, WC séparés. Une chambre et une pièce attenante, un grand dressing au calme coté escalier; Une cave compléte cette location. No2105000 BAYONNE Disponible SEPTEMBRE 2026 à JUIN 2027 Manoir de France: 05.59.59.66.33 Appartement. Nombre de pièces : T2 bis Surface habitable :90.00M2 LOYER CC / mois : 785.28EUR dont 39EUR de provision sur charges soumis à régularisation annuelle et 27EUR de Box Inte",
    "dpe": null,
-   "ecart_prix_pct": -14,
+   "ecart_prix_pct": -13,
    "etiquette_prix": "bon prix",
    "fiche_lue": true,
    "historique_prix": [
@@ -9039,8 +9799,8 @@
    "derniere_vue": "2026-12-04",
    "description": "Appartement T3 58.72m2 BIARRITZ Biarritz Bonjour Accueil Achat Location Gestion locative Estimation Nos services Notre Agence Extranet gestion Ma sélection Contact Biarritz 884 € Appartement T3 58.72m2 BIARRITZ à louer de 3 pièce(s) sur 60 m² Retour au listing Points clés... 3 pièce(s) , 60 m² Ref. 388-1093 Descriptif du bien • Appartement T3 58.72m2 BIARRITZ Venez découvrir cet appartement de type 3 de 60m2, situé au rez-de-chaussée d\\'un petit immeuble sans ascenseu, situé quartier Floquet à Biarritz. Cet appartement se compose d\\'un séjour, d\\'une cuisine ouverte, aménagée et équipée d\\'une plaque et d\\'une hotte, d\\'un four et d\\'un réfrigérateur, de deux chambres de 15m2 et 11m2 et d\\'une salle d\\'eau avec w.c séparés. Vous serez séduits par la clarté de cet appartement et sa localisation. DISPONIBLE IMMEDIATEMENT Manoir de France: 05.59.59.66.33 NoB3880100 BAYONNE Appartement Nombre de pièces : 3 Surface habitable : 58.72m2 DPE : D ZONE SOUMISE A ENCADREMENT DES LOYERS LOYER CC / mois : 884.44EUR par mois dont 33.00EUR de charges comprises Loyer de base : 851.44EUR Loyer de référence majoré (loyer de base a ne pas dépasser): 851.44 EUR Complément : / 33.00 EUR de charges loca",
    "dpe": "D",
-   "ecart_prix_pct": -3,
-   "etiquette_prix": "dans le marché",
+   "ecart_prix_pct": -41,
+   "etiquette_prix": "bon prix",
    "fiche_lue": true,
    "historique_prix": [
     {
@@ -9100,7 +9860,7 @@
    "derniere_vue": "2026-12-02",
    "description": "Appartement T3 Rue Sainte-Catherine Bayonne Bonjour Accueil Achat Location Gestion locative Estimation Nos services Notre Agence Extranet gestion Ma sélection Contact Bayonne 660 € Appartement T3 Rue Sainte-Catherine à louer de 3 pièce(s) sur 54 m² Retour au listing Points clés... 3 pièce(s) , 54 m² 2 chambre(s) 1 salle(s) de bains Ref. B549002 Descriptif du bien • Appartement T3 Rue Sainte-Catherine Situé rue Sainte-Catherine, au 1er étage d\\'un immeuble sans ascenseur, ce bel appartement de type 3 vous séduira par son agencement fonctionnel. Il se compose d\\'un séjour de 16,89 m2 avec coin cuisine, de deux chambres, d\\'une salle de bains ainsi que d\\'un WC séparé. Un logement agréable et pratique, idéal pour votre quotidien ! DISPONIBLE LE 25 NOVEMBRE 2026 Manoir de France: 05.59.59.66.33 NoB2900500 BAYONNE Appartement Nombre de pièces : 3 Surface habitable : 54.61 m2 DPE : C ZONE SOUMISE A ENCADREMENT DES LOYERS LOYER CC / mois : 660.55EUR par mois charges comprises Loyer de base : 622.55EUR Loyer de référence majoré (loyer de base a ne pas dépasser): 622.55EUR 38.00EUR de charges locatives (provision) Dépôt de garantie : 622.55EUR Honoraires de location : 557.00EUR dont 109.00E",
    "dpe": "C",
-   "ecart_prix_pct": 21,
+   "ecart_prix_pct": 22,
    "etiquette_prix": "au-dessus du marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -9225,7 +9985,7 @@
    "derniere_vue": "2026-12-04",
    "description": "Bel appartement T3 - Bayonne marÃ©chal soult Bayonne Bonjour Accueil Achat Location Gestion locative Estimation Nos services Notre Agence Extranet gestion Ma sélection Contact Bayonne 916 € Bel appartement T3 - Bayonne marÃ©chal soult à louer de 3 pièce(s) sur 68 m² Retour au listing Points clés... 3 pièce(s) , 68 m² 1 salle(s) de bains Ref. 290 Descriptif du bien • Bel appartement T3 - Bayonne marÃ©chal soult A découvrir rapidement ! Bel appartement de type 3, idéalement situé avenue maréchal Soult à Bayonne. Vous découvrirez une belle pièce de vie lumineuse avec une cuisine équipée d\\'une plaque de cuisson, d\\'une hotte aspirante et de nombreux rangements. Deux belles chambres de 12m2 et 14m2, une salle d\\'eau, et les WC séparés. Possibilité de place de parking à 60 euros / mois en sus ! Vous trouverez les commerces et les transports au pied de l\\'appartement. DISPONIBLE LE 25 NOVEMBRE 2026 Manoir de France: 05.59.59.66.33 NoB2900500 BAYONNE Appartement Nombre de pièces : 3 Surface habitable : 68.51 m2 DPE : F ZONE SOUMISE A ENCADREMENT DES LOYERS LOYER CC / mois : 916.82EUR par mois charges comprises Loyer de base : 835.82EUR Loyer de référence majoré (loyer de base a ne pas dép",
    "dpe": "F",
-   "ecart_prix_pct": 34,
+   "ecart_prix_pct": 35,
    "etiquette_prix": "au-dessus du marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -9288,7 +10048,7 @@
    "classement": "exclu",
    "contexte": "Maison Mouguerre Maison Mouguerre Mouguerre | 64990 1700 € | 207 m² | Réf B2924000",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -24,
+   "ecart_prix_pct": -23,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -9372,7 +10132,7 @@
    "classement": "exclu",
    "contexte": "Maison Mouguerre Maison Mouguerre Mouguerre | 64990 1390 € | 123 m² | Réf B297500SO",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 12,
+   "ecart_prix_pct": 13,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -9452,7 +10212,7 @@
    "classement": "exclu",
    "contexte": "Maison Saint-pierre-d'irube Maison Saint-pierre-d'irube Saint-Pierre-d'Irube | 64990 1650 € | 189 m² | Réf 3041000",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -14,
+   "ecart_prix_pct": -13,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -9624,6 +10384,34 @@
    "titre": "https://www.olaizola.immo/annonces/fiches/3-32-35_58561148/saint-pee-sur-nivelle-a-louer-a-l-annee-t2-vide.html",
    "type": null,
    "url": "https://www.olaizola.immo/annonces/fiches/3-32-35_58561148/saint-pee-sur-nivelle-a-louer-a-l-annee-t2-vide.html",
+   "ville_agence": "Biarritz"
+  },
+  "https://www.olaizola.immo/annonces/fiches/4-39_60427470/arbonne-a-louer-a-l-annee-maison-meublee-typique-du-pays-basque.html": {
+   "agence": "Agence Olaizola",
+   "atouts": [],
+   "chambres": null,
+   "classement": "exclu",
+   "contexte": "",
+   "derniere_vue": "2026-12-04",
+   "itineraire_pos": "43.4832,-1.5586",
+   "itineraire_source": "route",
+   "km_hopital": 8.2,
+   "lat": 43.4832,
+   "lon": -1.5586,
+   "min_velo": 33,
+   "min_voiture": 13,
+   "motif_exclusion": "hors zone (arbonne)",
+   "pieces": null,
+   "position": "Biarritz (ville de l'agence)",
+   "premiere_vue": "2026-12-04",
+   "prix": null,
+   "reserves": [],
+   "score": 0,
+   "statut": "active",
+   "surface": null,
+   "titre": "https://www.olaizola.immo/annonces/fiches/4-39_60427470/arbonne-a-louer-a-l-annee-maison-meublee-typique-du-pays-basque.html",
+   "type": null,
+   "url": "https://www.olaizola.immo/annonces/fiches/4-39_60427470/arbonne-a-louer-a-l-annee-maison-meublee-typique-du-pays-basque.html",
    "ville_agence": "Biarritz"
   },
   "https://www.olaizola.immo/annonces/fiches/4-39_61654198/bidart-colocation-etudiante-en-maison-neuve-grande-terrasse-et-piscine-500-cc-chambre.html": {
@@ -9832,7 +10620,7 @@
    "derniere_vue": "2026-12-04",
    "description": "Appartement, m² T-2 à louer à Anglet pour 685 € avec Orpi Appartement à louer 2 pièces • Anglet Déposer un dossier Message Écrire à l'agence Partager Partager via e-mail Partager via facebook Partager via whatsapp Partager via SMS Exclusivité Favoris Vidéo 6 Photos Carte Appartement à louer 2 pièces • Anglet Bon état 685 € par mois Charges comprises Loyer de base : 655 € Dépôt de garantie : 1 310 € Honoraires TTC à la charge du locataire : 546 € dont 126 € d'honoraires d'état des lieux Provisions pour charges : 30 € Location meublée Loyer de référence majoré (loyer de base à ne pas dépasser) : 705 € Réf. Orpi : d535426d-0995-4292-93f9-2d63404b8f32 L'essentiel 2 pièces Surface 42 m² 1 chambre 1 salle de bain/eau Intérieur Chauffage individuel Meublé Extérieur Balcon Place de parking Autre Étage 2 Afficher plus de détails Afficher moins de détails L'avis de l'agent Location Étudiante ou mobilité-Septembre à Juin. Location étudiante ou mobilité de septembre 2026 à juin 2027- ANGLET Plage Lumineux T2 de 42 m² comprenant une pièce de vie donnant sur un balcon et un jardin au calme, une kitchenette, une chambre, une salle de bain et wc. Une place de parking exterieure. Afin de mieux orga",
    "dpe": "A",
-   "ecart_prix_pct": -4,
+   "ecart_prix_pct": -2,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -10106,7 +10894,7 @@
    "derniere_vue": "2026-12-04",
    "description": "Appartement, m² T-3 à louer à Anglet pour 1 210 € avec Orpi Appartement à louer 3 pièces • Anglet Déposer un dossier Message Écrire à l'agence Partager Partager via e-mail Partager via facebook Partager via whatsapp Partager via SMS Favoris 9 Photos Carte Appartement à louer 3 pièces • Anglet Bon état 1 210 € par mois Charges comprises Loyer de base : 990 € Dépôt de garantie : 1 980 € Honoraires TTC à la charge du locataire : 910 € dont 210 € d'honoraires d'état des lieux Provisions pour charges : 220 € Location meublée Réf. Orpi : 4fcaa5e4-2a6d-4bfb-bd72-4eb5c3f735bc L'essentiel 3 pièces Surface 70 m² 2 chambres 1 salle de bain/eau Intérieur Meublé Extérieur Avec jardin privatif Afficher plus de détails Afficher moins de détails L'avis de l'agent Location étudiante de Septembre 2026 à Juin 2027. ANGLET Maharin - Location étudiant ou mobilité À louer, agréable appartement situé en rez-de-chaussée d’une maison, offrant un cadre de vie confortable et un accès à un jardin. Le logement comprend deux chambres, ainsi qu’un troisième coin nuit offrant un espace supplémentaire selon les besoins. Il dispose également d’une salle d’eau et de WC indépendants. Loyer TOUTES CHARGES COMPRISES : ",
    "dpe": null,
-   "ecart_prix_pct": 2,
+   "ecart_prix_pct": 4,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -10224,7 +11012,7 @@
    "derniere_vue": "2026-12-04",
    "description": "Appartement T-3 à louer à Biarritz (64200) pour 1 300 € avec Orpi Appartement à louer 3 pièces • Biarritz Déposer un dossier Message Écrire à l'agence Partager Partager via e-mail Partager via facebook Partager via whatsapp Partager via SMS Favoris 7 Photos Carte Appartement à louer 3 pièces • Biarritz Bon état 1 300 € par mois Charges comprises Loyer de base : 1 244 € Dépôt de garantie : 2 488 € Honoraires TTC à la charge du locataire : 988 € dont 228 € d'honoraires d'état des lieux Provisions pour charges : 56 € Location meublée Réf. Orpi : cc55f8d0-8817-4b6b-8d23-98b98eee8f79 L'essentiel 3 pièces Surface 76,76 m² 2 chambres 1 salle de bain/eau Séjour 28,98 m² Intérieur Chauffage central Gaz Meublé Extérieur Balcon Garage Cave Afficher plus de détails Afficher moins de détails L'avis de l'agent Appartement Biarritz 3 pièce(s). BIARRITZ Location meublée à l'année Proche Aguiléra, au calme, spacieux T 3 comprenant séjour sur balcon au sud, deux belles chambres, une cuisine indépendante, une salle d'eau et un wc indépendant. Un garage et une cave complètent ce bien. *Comment postuler ?* Il vous suffit de répondre directement à l’annonce ou de cliquer sur l'onglet \"déposer un dossier",
    "dpe": "A",
-   "ecart_prix_pct": 0,
+   "ecart_prix_pct": 2,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -10889,7 +11677,7 @@
    "derniere_vue": "2026-12-04",
    "description": "À LOUER – APPARTEMENT T2 BIS MEUBLÉVenez découvrir cet agréable appartement de type T2 bis meublé, situé au sein d'une résidence calme.<br Location appartement 3 pièces - 48.61m² à Biarritz (64200) Location appartement 3 pièces - 48.61m² à Biarritz (64200) À LOUER – APPARTEMENT T2 BIS MEUBLÉ Venez découvrir cet agréable appartement de type T2 bis meublé, situé au sein d'une résidence calme. Cet appartement semi-enterré se compose d'une entrée donnant directement sur une cuisine, d'un coin salon ainsi que d'une salle d'eau avec WC. L'espace nuit comprend une grande chambre et une seconde chambre, plus petite. Le logement est proposé entièrement meublé. Idéalement situé à proximité des transports en commun et proche du centre ville. Honoraires de 637,75 € TTC à la charge du locataire comprenant 147,28 € TTC pour l'état des lieux. Zone soumise à encadrement des loyers. Loyer de référence majoré (loyer de base à ne pas dépasser) 928.45 €/mois. Loyer de base 799.00 €/mois. Provision sur charges 1 €/mois, régularisation annuelle. Dépôt de garantie 1 598 €. Logement à consommation énergétique excessive : Classe énergie F, Classe climat C La loi impose que le niveau de performance énergéti",
    "dpe": "F",
-   "ecart_prix_pct": 117,
+   "ecart_prix_pct": 32,
    "etiquette_prix": "au-dessus du marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -12855,6 +13643,12 @@
    "agences_ok": 18,
    "date": "2026-12-04",
    "nouveautes": 9
+  },
+  {
+   "actives": 161,
+   "agences_ok": 18,
+   "date": "2026-12-04",
+   "nouveautes": 27
   }
  ]
 }
