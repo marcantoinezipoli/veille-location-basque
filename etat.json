@@ -3815,7 +3815,7 @@
    "score": 4,
    "statut": "active",
    "surface": 103.0,
-   "titre": "Maison 750 €/mois SAINT LOUP LAMAIRE (79600) 103 m² • 4 pièces • 3 chambres Surf. terrain : 1227 m²",
+   "titre": "Maison 750 €/mois SAINT LOUP LAMAIRE (79600) 103 m² • 4 pièces • 3 chambres Surf.…",
    "type": "maison",
    "url": "https://www.laforet.com/agence-immobiliere/airvault/louer/saint-loup-lamaire/maison-4-pieces-53042383#section-video",
    "ville_agence": "Bayonne"
@@ -5085,7 +5085,6 @@
    "derniere_vue": "2026-12-04",
    "ecart_prix_pct": 52,
    "etiquette_prix": "au-dessus du marché",
-   "evenement": "baisse",
    "historique_prix": [
     {
      "date": "2026-10-06",
@@ -5386,7 +5385,6 @@
    "derniere_vue": "2026-12-04",
    "ecart_prix_pct": 62,
    "etiquette_prix": "au-dessus du marché",
-   "evenement": "baisse",
    "historique_prix": [
     {
      "date": "2026-11-03",
@@ -13649,6 +13647,12 @@
    "agences_ok": 18,
    "date": "2026-12-04",
    "nouveautes": 27
+  },
+  {
+   "actives": 161,
+   "agences_ok": 18,
+   "date": "2026-12-04",
+   "nouveautes": 10
   }
  ]
 }
