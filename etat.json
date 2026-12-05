@@ -290,7 +290,7 @@
    "derniere_vue": "2026-12-04",
    "description": "Consultez sur cette page toutes les annonces de Location d'appartement à Anglet (64600) publiées par les agences du groupe Nestenn. 7 appartements en location à Anglet Filtres Trier par : Les plus pertinents Les moins chers Les plus chers Créer une alerte 7 appartements en location à Anglet Accédez directement au type de bien recherché : vente appartement Anglet - location maison Anglet - location studio Anglet EXCLU À 19 km de 64600 Anglet Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une impasse, il bénéficie d'un environnement paisible, à l'abri de l'agitation. Entièrement rénové, aménagé et décoré avec... Annonce proposée par Sarah POUILLET EXCLU À 19 km de 64600 Anglet Appartement à louer 50m² 3 pièces 1 chambre 1 250 € CC/Mois À Capbreton, découvrez ce joli appartement T2 bis meublé de plus de 49 m², idéal pour profiter d'un cadre de vie agréable, entre confort et tranquillité. Situé au rez-de-chaussée d'une maison implantée au fond d'une impasse, il bén",
    "dpe": null,
-   "ecart_prix_pct": 51,
+   "ecart_prix_pct": 48,
    "etiquette_prix": "au-dessus du marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -1302,7 +1302,7 @@
    "classement": "exclu",
    "contexte": "ANGLET – QUARTIER LAROCHEFOUCAULD – APPARTEMENT T2 MEUBLÉ AVEC TERRASSE, PARKING ET CAVE 46.10m² 915€",
    "derniere_vue": "2026-12-05",
-   "ecart_prix_pct": 19,
+   "ecart_prix_pct": 17,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -1734,7 +1734,7 @@
    "derniere_vue": "2026-12-04",
    "description": "Tous les renseignements sur cet appartement en location sur Anglet - 4 pièces, 67m² avec 2 chambre(s) à 795€ - Notre conseiller dans l'agence AJP Mateille Immobilier Biarritz est à votre disposition pour vous faire visiter cet appartement en location à Anglet. Location appartement Anglet : 795 € - AJP Mateille Immobilier Biarritz ACHATS VENTES LOCATIONS GESTION LOCATIVE SYNDIC LMNP IMMOBILIER NEUF VACANCES ENTREPRISES DEVENIR FRANCHISÉ ACHATS VENTES LOCATIONS GESTION LOCATIVE SYNDIC LMNP IMMOBILIER NEUF LOCATIONS DE VACANCES ENTREPRISES DEVENIR FRANCHISÉ AJP Recrute AJP Actualités Service Qualité Clients Location appartement Anglet : 795 € - AJP Mateille Immobilier Biarritz <<< Retour à la liste des annonces Précédente Suivante 67 m² 0 m² 4 2 1 67 m² 0 m² 4 2 1 Ref506 présentée par AJP Mateille Immobilier Biarritz Afficher le numéro Contact pour infos et visite 795 € CC Consulter notre barème d'honoraires Description de ce bien CONTACTS UNIQUEMENT VIA LA MESSAGERIE SVPSitué avenue de Maignon à Anglet, au sein d'une résidence sécurisée avec gardien, découvrez cet agréable appartement T4.Il se compose d'un double séjour offrant un bel espace de vie, de deux chambres, d'une cuisine am",
    "dpe": null,
-   "ecart_prix_pct": -28,
+   "ecart_prix_pct": -30,
    "etiquette_prix": "bon prix",
    "fiche_lue": true,
    "historique_prix": [
@@ -3268,7 +3268,7 @@
    "classement": "exclu",
    "contexte": "Appartement 3 pièces - 58 m² BIDACHE (64520) 890 € / mois",
    "derniere_vue": "2026-12-05",
-   "ecart_prix_pct": -11,
+   "ecart_prix_pct": -13,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -3311,7 +3311,7 @@
    "classement": "exclu",
    "contexte": "Appartement 2 pièces - 45 m² CASTETS (40260) 640 € / mois",
    "derniere_vue": "2026-12-05",
-   "ecart_prix_pct": -14,
+   "ecart_prix_pct": -16,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -3355,7 +3355,7 @@
    "classement": "exclu",
    "contexte": "Appartement 3 pièces - 58 m² SAUBUSSE (40180) 900 € / mois",
    "derniere_vue": "2026-12-05",
-   "ecart_prix_pct": -11,
+   "ecart_prix_pct": -13,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -3403,7 +3403,7 @@
    "classement": "exclu",
    "contexte": "Appartement 3 pièces - 57 m² SOUSTONS (40140) 884 € / mois",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": -12,
+   "ecart_prix_pct": -14,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -3735,7 +3735,7 @@
    "score": 4,
    "statut": "active",
    "surface": 103.0,
-   "titre": "Maison 750 €/mois SAINT LOUP LAMAIRE (79600) 103 m² • 4 pièces • 3 chambres Surf. terrain : 1227 m²",
+   "titre": "Maison 750 €/mois SAINT LOUP LAMAIRE (79600) 103 m² • 4 pièces • 3 chambres Surf.…",
    "type": "maison",
    "url": "https://www.laforet.com/agence-immobiliere/airvault/louer/saint-loup-lamaire/maison-4-pieces-53042383#section-video",
    "ville_agence": "Bayonne"
@@ -3756,8 +3756,8 @@
    "derniere_vue": "2026-12-05",
    "description": "16/09/2026 - ✅ À louer, 3 chambres dans une maison entièrement rénovée, située à Chiberta, dans un environnement calme et privilégié. La maison ... ➽ Laforêt immobilier, expert immobilier ★ ★ ★ depuis 34 ans. Appartement T1 ANGLET à louer 580 €/mois Charges comprises 30 m² • 1 pièce • 1 chambre Partager Partager par SMS Enregistrer Caractéristiques Surface et espace de vie 1 pièce Surface : 30 m² 1 chbre Autres Ann. const. : 1976 Description À louer, 3 chambres dans une maison entièrement rénovée, située à Chiberta, dans un environnement calme et privilégié. La maison dispose d'une piscine, d'un garage et de beaux espaces de vie. La location est réservée aux étudiants pour la période du 1er septembre au 31 mai. Les charges comprennent l'eau, l'électricité, le chauffage et l'accès à Internet. Pour tout renseignement complémentaire ou pour organiser une visite, n'hésitez pas à nous contacter. Loyer hors charges 480,00 € par mois, provision charges 100,00 € par mois, loyer charges comprises 580,00 € par mois Dépôt de garantie : 480,00 € Honoraires TTC charge locataire : 390,00 € TTC**, dont 90,00 € au titre de la réalisation de l'état des lieux 580,00 € CC par mois* Mentions légales e",
    "dpe": null,
-   "ecart_prix_pct": 16,
-   "etiquette_prix": "au-dessus du marché",
+   "ecart_prix_pct": 14,
+   "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
     {
@@ -3814,7 +3814,7 @@
    "derniere_vue": "2026-12-05",
    "description": "16/09/2026 - ✅ À louer, 1 chambres restant à l'étage d'une maison entièrement rénovée, située à Chiberta, dans un environnement calme et privil�... ➽ Laforêt immobilier, expert immobilier ★ ★ ★ depuis 34 ans. Appartement T1 ANGLET à louer 500 €/mois Charges comprises 28 m² • 1 pièce • 1 chambre Partager Partager par SMS Enregistrer Caractéristiques Surface et espace de vie 1 pièce Surface : 28 m² 1 chbre Description À louer, 1 chambres restant à l'étage d'une maison entièrement rénovée, située à Chiberta, dans un environnement calme et privilégié. La maison dispose d'une piscine, d'un garage et de beaux espaces de vie. La location est réservée aux étudiants pour la période du 1er septembre au 31 mai. Les charges comprennent l'eau, l'électricité, le chauffage et l'accès à Internet. Pour tout renseignement complémentaire ou pour organiser une visite, n'hésitez pas à nous contacter. Bien proposé par Pascal BOUQUET (RSAC n° 938252459) - Agent Commercial Loyer hors charges 400,00 € par mois, provision charges 100,00 € par mois, loyer charges comprises 500,00 € par mois Dépôt de garantie : 480,00 € Honoraires TTC charge locataire : 364,00 € TTC**, dont 84,00 € au titre de la réalisation ",
    "dpe": null,
-   "ecart_prix_pct": 8,
+   "ecart_prix_pct": 6,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -3937,7 +3937,7 @@
    "derniere_vue": "2026-12-05",
    "description": "30/11/2026 - ✅ À louer à partir du 1er décembre, pour une durée de 6 mois, agréable appartement idéalement situé au centre d'Anglet, dans un envi... ➽ Laforêt immobilier, expert immobilier ★ ★ ★ depuis 35 ans. Appartement T3 ANGLET à louer 1 183 €/mois Charges comprises 67 m² • 3 pièces • 2 chambres Partager Partager par SMS Enregistrer Caractéristiques Surface et espace de vie 3 pièces Surface : 67 m² 2 chbres Description À louer à partir du 1er décembre, pour une durée de 6 mois, agréable appartement idéalement situé au centre d'Anglet, dans un environnement pratique et recherché, à proximité des commerces et commodités. L'appartement dispose de deux chambres, d'un séjour confortable, d'une cuisine indépendante entièrement équipée et d'une terrasse couverte, idéale pour profiter d'un espace extérieur en toute saison. Situé au 2éme étage avec ascenseur, il bénéficie également de places de parking. Les charges sont comprises dans le loyer : électricité, chauffage, eau et Internet. Disponibilité : 1er décembre Location de 6 mois. Loyer hors charges 991,60 € par mois, provision charges 191,80 € par mois, loyer charges comprises 1 183,40 € par mois Dépôt de garantie : 991,60 € 1 183,4",
    "dpe": null,
-   "ecart_prix_pct": 7,
+   "ecart_prix_pct": 5,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -3998,7 +3998,7 @@
    "derniere_vue": "2026-12-05",
    "description": "04/10/2026 - ✅ À louer à Anglet, dans une résidence proche de toutes les commodités, agréable T4 de 85 m² situé au 7e étage avec ascenseur. Loc... ➽ Laforêt immobilier, expert immobilier ★ ★ ★ depuis 34 ans. Appartement T4 ANGLET à louer 1 298 €/mois Charges comprises 85 m² • 4 pièces • 2 chambres Partager Partager par SMS Enregistrer Caractéristiques Surface et espace de vie 4 pièces Surface : 85 m² 2 chbres 1 salle de bain Intérieur Cuisine Indépendante Chauffage Gaz Ascenseur Balcon Terrasse 1 cave Extérieur Aerien Autres Ann. const. : 1975 Soumis à la copropriété Description À louer à Anglet, dans une résidence proche de toutes les commodités, agréable T4 de 85 m² situé au 7e étage avec ascenseur. Location proposée en bail mobilité d'octobre 2026 à juin 2027, sous réserve de remplir les conditions. Il se compose d'un double séjour de plus de 27 m² ouvrant sur une grande terrasse de plus de 15 m² exposée Sud, de 2 chambres avec balcon, d'une cuisine séparée aménagée et équipée, d'une salle de bains et de WC séparés. Places de stationnement dans la résidence. Contactez-nous pour plus d'informations ou organiser une visite. Bien proposé par Pascal BOUQUET (RSAC n° 938252459) - Age",
    "dpe": null,
-   "ecart_prix_pct": -8,
+   "ecart_prix_pct": -9,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -7691,7 +7691,7 @@
    "classement": "exclu",
    "contexte": "Exclusivité Coup de coeur Appartement 1 pièce(s) 29.41 m² Anglet (64600) 720 € CC*",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 68,
+   "ecart_prix_pct": 65,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -7744,7 +7744,7 @@
    "derniere_vue": "2026-12-05",
    "description": "Location Anglet : Beau T4 avec loggia vitrée et stationnement privatif idéalement placé à ANGLET BAB2. Appartement 4 pièce(s) 3 chambre(s) 81 m² Agence immobilière à Anglet Location Anglet Appartement Isabelle LAVIELLE Négociatrice Appeler l'agent Contacter l'agent Contacter l'agent Retour aux résultats Télécharger la fiche Partager ce bien Exclusivité Nouveauté Afficher toutes les photos Appartement 4 pièce(s) 3 chambre(s) 81 m² Anglet (64600) 1 180 € CC* * Charges comprises Référence 2316 A propos de ce bien Administrateurs de biens immobiliers, nous proposons à la location un appartement de 81 m² environ à ANGLET, disponible le 21 décembre 2026. Cet appartement de type 4 est situé au 2 ème étage d’une résidence érigée au calme d'une résidence elle-même située au coeur de l'activité commerciale d'ANGLET, centre commercial BAB2 accessible immédiatement à pied. Il se compose d'une entrée sur dégagement avec rangements desservant un séjour avec cuisine aménagée et entièrement équipée donnant sur loggia entièrement vitrée. Le coin nuit dessert trois belles chambres, une salle d'eau, un wc séparé et un grand dressing. L'appartement bénéficie d'un emplacement de parking privatif dans l",
    "dpe": null,
-   "ecart_prix_pct": -12,
+   "ecart_prix_pct": -14,
    "etiquette_prix": "bon prix",
    "fiche_lue": true,
    "historique_prix": [
@@ -7891,7 +7891,7 @@
    "classement": "exclu",
    "contexte": "Coup de coeur Appartement 2 pièce(s) 1 chambre(s) 49.05 m² Anglet (64600) 890 € CC*",
    "derniere_vue": "2026-12-05",
-   "ecart_prix_pct": 9,
+   "ecart_prix_pct": 7,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -7930,7 +7930,7 @@
    "classement": "exclu",
    "contexte": "Coup de coeur Appartement 2 pièce(s) 1 chambre(s) 49.05 m² Anglet (64600) 890 € CC*",
    "derniere_vue": "2026-12-03",
-   "ecart_prix_pct": 9,
+   "ecart_prix_pct": 7,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -7977,7 +7977,7 @@
    "derniere_vue": "2026-12-05",
    "description": "Location Anglet : Belle maison individuelle entièrement rénovée à ANGLET proche Cantau. Maison 5 pièce(s) 4 chambre(s) 115.63 m² Agence immobilière à Anglet Location Anglet Maison Laurence VISCARRET Négociatrice Appeler l'agent Contacter l'agent Contacter l'agent Retour aux résultats Télécharger la fiche Partager ce bien Exclusivité Nouveauté Afficher toutes les photos Maison 5 pièce(s) 4 chambre(s) 115.63 m² Anglet (64600) 1 715 € CC* * Charges comprises Référence 2206 A propos de ce bien Administrateurs de biens immobiliers, nous proposons à la location une belle maison entièrement rénovée de 115.63 m² à ANGLET, disponible début janvier 2027. Idéale pour une famille, cette maison individuelle sur terrain clos de type 5 est située dans une ruelle à sens unique particulièrement calme tout en étant à proximité des écoles, lycées, commerces et ligne du trambus. Elle se compose d'une entrée sur couloir desservant un séjour donnant sur une terrasse ensoleillée, une cuisine indépendante aménagée, une salle de bains avec baignoire et douche, de quatre chambres avec placards aménagés et d'un wc séparé avec lave-mains. Le garage attenant comprend également un coin sanitaires avec wc et cha",
    "dpe": null,
-   "ecart_prix_pct": -11,
+   "ecart_prix_pct": -12,
    "etiquette_prix": "bon prix",
    "fiche_lue": true,
    "historique_prix": [
@@ -8037,7 +8037,7 @@
    "derniere_vue": "2026-12-05",
    "description": "Location Anglet : Belle maison quartier Chiberta à ANGLET à louer jusqu'au 30 juin 2027. Maison 5 pièce(s) 3 chambre(s) 100.5 m² Agence immobilière à Anglet Location Anglet Maison Karine FERON Négociatrice Appeler l'agent Contacter l'agent Contacter l'agent Retour aux résultats Télécharger la fiche Partager ce bien Exclusivité Nouveauté Afficher toutes les photos Maison 5 pièce(s) 3 chambre(s) 100.5 m² Anglet (64600) 1 600 € CC* * Charges comprises Référence 2393 A propos de ce bien Administrateurs de biens immobiliers, nous proposons à la location une belle maison de 100.50 m² environ à BAYONNE, disponible de suite et jusqu'au 30 juin 2027. Cette belle maison individuelle louée meublée sur terrain plat et clos de type 4 est située au cœur du quartier Chiberta au calme d'une ruelle paisible à quelques minutes seulement des plages. Elle se compose d'une entrée sur couloir desservant un beau séjour, une véranda sur la terrasse à l'arrière et le jardin, une cuisine aménagée, une salle d'eau, un WC séparé et trois chambres. Un grand garage avec coin buanderie et un jardin plat viennent agrémenter ce beau logement. Le chauffage est au gaz, les menuiseries sont en double vitrage et le mo",
    "dpe": null,
-   "ecart_prix_pct": -4,
+   "ecart_prix_pct": -6,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -8127,7 +8127,7 @@
    "classement": "exclu",
    "contexte": "Exclusivité Nouveauté Appartement 2 pièce(s) 1 chambre(s) 40.91 m² Ustaritz (64480) 725 € CC*",
    "derniere_vue": "2026-12-04",
-   "ecart_prix_pct": 7,
+   "ecart_prix_pct": 5,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -9884,7 +9884,7 @@
    "derniere_vue": "2026-12-05",
    "description": "Appartement, m² T-2 à louer à Anglet pour 685 € avec Orpi Appartement à louer 2 pièces • Anglet Déposer un dossier Message Écrire à l'agence Partager Partager via e-mail Partager via facebook Partager via whatsapp Partager via SMS Exclusivité Favoris Vidéo 6 Photos Carte Appartement à louer 2 pièces • Anglet Bon état 685 € par mois Charges comprises Loyer de base : 655 € Dépôt de garantie : 1 310 € Honoraires TTC à la charge du locataire : 546 € dont 126 € d'honoraires d'état des lieux Provisions pour charges : 30 € Location meublée Loyer de référence majoré (loyer de base à ne pas dépasser) : 705 € Réf. Orpi : d535426d-0995-4292-93f9-2d63404b8f32 L'essentiel 2 pièces Surface 42 m² 1 chambre 1 salle de bain/eau Intérieur Chauffage individuel Meublé Extérieur Balcon Place de parking Autre Étage 2 Afficher plus de détails Afficher moins de détails L'avis de l'agent Location Étudiante ou mobilité-Septembre à Juin. Location étudiante ou mobilité de septembre 2026 à juin 2027- ANGLET Plage Lumineux T2 de 42 m² comprenant une pièce de vie donnant sur un balcon et un jardin au calme, une kitchenette, une chambre, une salle de bain et wc. Une place de parking exterieure. Afin de mieux orga",
    "dpe": "A",
-   "ecart_prix_pct": -2,
+   "ecart_prix_pct": -4,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -10158,7 +10158,7 @@
    "derniere_vue": "2026-12-05",
    "description": "Appartement, m² T-3 à louer à Anglet pour 1 210 € avec Orpi Appartement à louer 3 pièces • Anglet Déposer un dossier Message Écrire à l'agence Partager Partager via e-mail Partager via facebook Partager via whatsapp Partager via SMS Favoris 9 Photos Carte Appartement à louer 3 pièces • Anglet Bon état 1 210 € par mois Charges comprises Loyer de base : 990 € Dépôt de garantie : 1 980 € Honoraires TTC à la charge du locataire : 910 € dont 210 € d'honoraires d'état des lieux Provisions pour charges : 220 € Location meublée Réf. Orpi : 4fcaa5e4-2a6d-4bfb-bd72-4eb5c3f735bc L'essentiel 3 pièces Surface 70 m² 2 chambres 1 salle de bain/eau Intérieur Meublé Extérieur Avec jardin privatif Afficher plus de détails Afficher moins de détails L'avis de l'agent Location étudiante de Septembre 2026 à Juin 2027. ANGLET Maharin - Location étudiant ou mobilité À louer, agréable appartement situé en rez-de-chaussée d’une maison, offrant un cadre de vie confortable et un accès à un jardin. Le logement comprend deux chambres, ainsi qu’un troisième coin nuit offrant un espace supplémentaire selon les besoins. Il dispose également d’une salle d’eau et de WC indépendants. Loyer TOUTES CHARGES COMPRISES : ",
    "dpe": null,
-   "ecart_prix_pct": 4,
+   "ecart_prix_pct": 2,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -10276,7 +10276,7 @@
    "derniere_vue": "2026-12-05",
    "description": "Appartement T-3 à louer à Biarritz (64200) pour 1 300 € avec Orpi Appartement à louer 3 pièces • Biarritz Déposer un dossier Message Écrire à l'agence Partager Partager via e-mail Partager via facebook Partager via whatsapp Partager via SMS Favoris 7 Photos Carte Appartement à louer 3 pièces • Biarritz Bon état 1 300 € par mois Charges comprises Loyer de base : 1 244 € Dépôt de garantie : 2 488 € Honoraires TTC à la charge du locataire : 988 € dont 228 € d'honoraires d'état des lieux Provisions pour charges : 56 € Location meublée Réf. Orpi : cc55f8d0-8817-4b6b-8d23-98b98eee8f79 L'essentiel 3 pièces Surface 76,76 m² 2 chambres 1 salle de bain/eau Séjour 28,98 m² Intérieur Chauffage central Gaz Meublé Extérieur Balcon Garage Cave Afficher plus de détails Afficher moins de détails L'avis de l'agent Appartement Biarritz 3 pièce(s). BIARRITZ Location meublée à l'année Proche Aguiléra, au calme, spacieux T 3 comprenant séjour sur balcon au sud, deux belles chambres, une cuisine indépendante, une salle d'eau et un wc indépendant. Un garage et une cave complètent ce bien. *Comment postuler ?* Il vous suffit de répondre directement à l’annonce ou de cliquer sur l'onglet \"déposer un dossier",
    "dpe": "A",
-   "ecart_prix_pct": 2,
+   "ecart_prix_pct": 0,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -12918,6 +12918,12 @@
    "actives": 161,
    "agences_ok": 18,
    "date": "2026-12-04",
+   "nouveautes": 10
+  },
+  {
+   "actives": 160,
+   "agences_ok": 18,
+   "date": "2026-12-05",
    "nouveautes": 10
   },
   {
