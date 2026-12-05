@@ -3,52 +3,39 @@
   "http://www.immobiarritz.fr/fiches/4-40-26_59836763/saint-jean-de-luz-acotz-maison-de-plain-pied-avec-terrasse-vue-mer-a-100m-de-la-plage.html": {
    "agence": "Immobiarritz",
    "atouts": [
-    "rénové",
-    "traversant",
     "terrasse",
-    "vue mer",
-    "saint-jean",
-    "115 m²"
+    "saint-jean"
    ],
-   "chambres": 3,
+   "chambres": null,
    "classement": "exclu",
    "contexte": "",
    "derniere_vue": "2026-12-05",
-   "description": "SAINT JEAN DE LUZ / ACOTZ Maison de plain-pied avec terrasse vue mer à 100m de la plage. - Située à seulement quelques pas des plages emblématiques de Lafitenia, cette... 64500 SAINT JEAN DE LUZ SAINT JEAN DE LUZ / ACOTZ Maison de plain-pied avec terrasse vue mer à 100m de la plage. Vendre Acheter Louer Estimer Faire gérer Vacances Nos agences Bidart Biarritz Saint-Jean-de-Luz Notre équipe Nos vidéos Blog Contact Vendre Acheter Louer Estimer Faire gérer Vacances Nos agences Bidart Biarritz Saint-Jean-de-Luz Notre équipe Nos vidéos Blog Contact Accueil Maisons A vendre Maison Ref. :OLAVJV1462 64500 SAINT JEAN DE LUZ SAINT JEAN DE LUZ / ACOTZ Maison de plain-pied avec terrasse vue mer à 100m de la plage. 1 045 000 € ** Située à seulement quelques pas des plages emblématiques de Lafitenia, cette charmante maison de plain-pied datant de 1840 a été entièrement rénovée en 2024. Implantée dans un environnement préservé à 100 mètres de l'océan et à proximité immédiate des spots de surf, elle offre un cadre de vie privilégié entre mer et nature. D'une surface habitable d'environ 115 m², elle se compose d'un vaste séjour traversant de 52 m² baigné de lumière, agrémenté d'une superbe charpent",
-   "dpe": null,
-   "fiche_lue": true,
+   "fiche_lue": false,
    "itineraire_pos": "43.4832,-1.5586",
    "itineraire_source": "route",
    "km_hopital": 8.2,
    "lat": 43.4832,
    "lon": -1.5586,
-   "mail": "jone.velasco@olaizola.immo",
-   "meuble": false,
    "min_velo": 33,
    "min_voiture": 13,
    "motif_exclusion": "lien de navigation, pas une annonce",
-   "photo": "https://www.olaizola.immo/office8/agenceolaizola/catalog/images/pr_web/5/9/8/3/6/7/6/3/59836763a.jpg.mid.jpg",
    "photo_cherchee": true,
-   "photos": [
-    "https://www.olaizola.immo/office8/agenceolaizola/catalog/images/pr_web/5/9/8/3/6/7/6/3/59836763a.jpg.mid.jpg"
-   ],
    "photos_cherchees": true,
-   "pieces": 4,
+   "pieces": null,
    "position": "Biarritz (ville de l'agence)",
    "premiere_vue": "2026-12-05",
    "prix": null,
    "reserves": [
     "saint-jean-de-luz"
    ],
-   "score": 3,
+   "score": -6,
    "signaux": [
     "Plain-pied"
    ],
    "statut": "active",
-   "surface": 115.0,
-   "tel": "0670137676",
+   "surface": null,
    "titre": "http://www.immobiarritz.fr/fiches/4-40-26_59836763/saint-jean-de-luz-acotz-maison-de-plain-pied-avec-terrasse-vue-mer-a-100m-de-la-plage.html",
-   "type": "maison",
+   "type": null,
    "url": "http://www.immobiarritz.fr/fiches/4-40-26_59836763/saint-jean-de-luz-acotz-maison-de-plain-pied-avec-terrasse-vue-mer-a-100m-de-la-plage.html",
    "ville_agence": "Biarritz"
   },
@@ -12918,6 +12905,12 @@
    "actives": 161,
    "agences_ok": 18,
    "date": "2026-12-04",
+   "nouveautes": 10
+  },
+  {
+   "actives": 160,
+   "agences_ok": 18,
+   "date": "2026-12-05",
    "nouveautes": 10
   },
   {
