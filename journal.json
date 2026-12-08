@@ -12164,6 +12164,28 @@
   "type": "appartement",
   "ville_agence": "Anglet"
  },
+ "https://www.manoirdefrance.fr/location,appartement-appartement-t2-bis-7952m2-bayonne,B5460006": {
+  "agence": "Manoir de France",
+  "chambres": 2,
+  "classement": "match",
+  "derniere_vue": "2026-12-08",
+  "dpe": "C",
+  "historique_prix": [
+   {
+    "date": "2026-12-08",
+    "prix": 862
+   }
+  ],
+  "pieces": 2,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-08",
+  "prix": 862,
+  "statut": "active",
+  "surface": 79.0,
+  "titre": "Appartement Bayonne Appartement Bayonne Bayonne | 64100 862 € | 79 m² | Réf B5460006",
+  "type": "appartement",
+  "ville_agence": "Bayonne"
+ },
  "https://www.manoirdefrance.fr/location,appartement-appartement-t2-meublA-avec-terrasse-tarnos,B3055000": {
   "agence": "Manoir de France",
   "classement": "exclu",
