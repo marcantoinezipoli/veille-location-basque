@@ -5058,7 +5058,7 @@
    "score": 4,
    "statut": "active",
    "surface": 109.0,
-   "titre": "Maison 680 €/mois BEUGNON THIREUIL (79130) 109 m² • 5 pièces • 4 chambres Surf. terrain : 1160 m² • 1 salle de bain",
+   "titre": "Maison 680 €/mois BEUGNON THIREUIL (79130) 109 m² • 5 pièces • 4 chambres Surf. terrain…",
    "type": "maison",
    "url": "https://www.laforet.com/agence-immobiliere/moncoutant-sur-sevre/louer/beugnon-thireuil/maison-5-pieces-52940769#section-video",
    "ville_agence": "Bayonne"
@@ -12282,6 +12282,12 @@
    "agences_ok": 18,
    "date": "2026-12-08",
    "nouveautes": 12
+  },
+  {
+   "actives": 142,
+   "agences_ok": 18,
+   "date": "2026-12-08",
+   "nouveautes": 9
   }
  ]
 }
