@@ -3240,6 +3240,26 @@
   "type": "appartement",
   "ville_agence": "Biarritz"
  },
+ "https://www.century21.fr/trouver_logement/detail/17113883483": {
+  "agence": "Century 21 (Bidart, toutes agences)",
+  "chambres": 3,
+  "classement": "match",
+  "derniere_vue": "2026-12-09",
+  "historique_prix": [
+   {
+    "date": "2026-12-09",
+    "prix": 1167
+   }
+  ],
+  "pieces": 4,
+  "position": "quartier Cinq Cantons",
+  "premiere_vue": "2026-12-09",
+  "prix": 1167,
+  "statut": "active",
+  "titre": "Exclusivité ANGLET 64 1 167 € par mois charges comprises 104 m2 , appartement , 4 pcs",
+  "type": "appartement",
+  "ville_agence": "Bidart"
+ },
  "https://www.century21.fr/trouver_logement/detail/17114045854": {
   "agence": "Century 21 (Biarritz, toutes agences)",
   "classement": "exclu",
@@ -3288,6 +3308,27 @@
   "statut": "disparu",
   "titre": "CAMBO LES BAINS 64 836 € par mois charges comprises 66,2 m2 , appartement , 3 pcs",
   "type": "appartement",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.century21.fr/trouver_logement/detail/17143871974": {
+  "agence": "Century 21 (Bayonne, toutes agences)",
+  "chambres": 4,
+  "classement": "match",
+  "derniere_vue": "2026-12-09",
+  "historique_prix": [
+   {
+    "date": "2026-12-09",
+    "prix": 1809
+   }
+  ],
+  "pieces": 6,
+  "position": "quartier Grand Bayonne",
+  "premiere_vue": "2026-12-09",
+  "prix": 1809,
+  "statut": "active",
+  "surface": 80.0,
+  "titre": "Exclusivité BAYONNE 64 1 809 € par mois charges comprises 167 m2 , maison , 6 pcs",
+  "type": "maison",
   "ville_agence": "Bayonne"
  },
  "https://www.century21.fr/trouver_logement/detail/17147376937": {
@@ -3498,6 +3539,26 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-09-30",
   "statut": "disparu",
+  "titre": "Voir le détail du bien",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.century21agencenivadour-bayonne.com/trouver_logement/detail/17113883483": {
+  "agence": "Century 21 Agence Nivadour",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-09",
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-09",
+  "statut": "active",
+  "titre": "Voir le détail du bien",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.century21agencenivadour-bayonne.com/trouver_logement/detail/17143871974": {
+  "agence": "Century 21 Agence Nivadour",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-09",
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-09",
+  "statut": "active",
   "titre": "Voir le détail du bien",
   "ville_agence": "Bayonne"
  },
@@ -8224,7 +8285,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 4,
   "classement": "exclu",
-  "derniere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-09",
   "historique_prix": [
    {
     "date": "2026-10-27",
@@ -8239,7 +8300,7 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-10-27",
   "prix": 650,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 126.0,
   "titre": "Maison 700 €/mois NUEIL LES AUBIERS (79250) 126 m² • 6 pièces • 4 chambres Cheminée • 1…",
   "type": "maison",
@@ -10555,7 +10616,7 @@
   "prix": 650,
   "statut": "active",
   "surface": 88.0,
-  "titre": "Maison 730 €/mois THOUARS (79100) 88 m² • 4 pièces • 2 chambres Surf. terrain : 109 m²…",
+  "titre": "Maison 650 €/mois THOUARS (79100) 88 m² • 4 pièces • 2 chambres Surf. terrain : 109 m² • 1 salle de bain",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -12260,6 +12321,28 @@
   "type": "appartement",
   "ville_agence": "Biarritz"
  },
+ "https://www.manoirdefrance.fr/location,appartement-appartement-t3-7952m2-bayonne,B5460006": {
+  "agence": "Manoir de France",
+  "chambres": 2,
+  "classement": "match",
+  "derniere_vue": "2026-12-09",
+  "dpe": "C",
+  "historique_prix": [
+   {
+    "date": "2026-12-09",
+    "prix": 862
+   }
+  ],
+  "pieces": 3,
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-09",
+  "prix": 862,
+  "statut": "active",
+  "surface": 79.0,
+  "titre": "Appartement Bayonne Appartement Bayonne Bayonne | 64100 862 € | 79 m² | Réf B5460006",
+  "type": "appartement",
+  "ville_agence": "Bayonne"
+ },
  "https://www.manoirdefrance.fr/location,appartement-appartement-t3-castanet-tolosan-,B2736001": {
   "agence": "Manoir de France",
   "classement": "exclu",
@@ -12420,6 +12503,28 @@
   "statut": "disparu",
   "surface": 36.0,
   "titre": "Appartement Bayonne",
+  "type": "appartement",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.manoirdefrance.fr/location,appartement-t4-biarritz-cAte-des-basques,B5261200": {
+  "agence": "Manoir de France",
+  "chambres": 3,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-09",
+  "dpe": "C",
+  "historique_prix": [
+   {
+    "date": "2026-12-09",
+    "prix": 1550
+   }
+  ],
+  "pieces": 4,
+  "position": "quartier Côte Des Basques",
+  "premiere_vue": "2026-12-09",
+  "prix": 1550,
+  "statut": "active",
+  "surface": 98.0,
+  "titre": "Biarritz",
   "type": "appartement",
   "ville_agence": "Bayonne"
  },
@@ -12844,6 +12949,16 @@
   "statut": "active",
   "titre": "https://www.olaizola.immo/annonces/fiches/4-39_61654198/.html",
   "ville_agence": "Biarritz"
+ },
+ "https://www.olaizola.immo/annonces/fiches/4-39_61654198/bidart-bail-mobilite-ou-etudiant-colocation-en-maison-neuve-grande-terrasse-et-piscine-500-cc-chambre.html": {
+  "agence": "Agence Olaizola",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-09",
+  "position": "Bidart (ville de l'agence)",
+  "premiere_vue": "2026-12-09",
+  "statut": "active",
+  "titre": "https://www.olaizola.immo/annonces/fiches/4-39_61654198/bidart-bail-mobilite-ou-etudiant-colocation-en-maison-neuve-grande-terrasse-et-piscine-500-cc-chambre.html",
+  "ville_agence": "Bidart"
  },
  "https://www.olaizola.immo/annonces/fiches/4-39_61654198/bidart-colocation-etudiante-en-maison-neuve-grande-terrasse-et-piscine-500-cc-chambre.html": {
   "agence": "Agence Olaizola",
