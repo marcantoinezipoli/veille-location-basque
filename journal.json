@@ -70,9 +70,16 @@
   "chambres": 3,
   "classement": "exclu",
   "derniere_vue": "2026-12-10",
+  "historique_prix": [
+   {
+    "date": "2026-12-10",
+    "prix": 2070
+   }
+  ],
   "pieces": 4,
   "position": "Biarritz (ville de l'agence)",
   "premiere_vue": "2026-12-10",
+  "prix": 2070,
   "statut": "active",
   "surface": 115.0,
   "titre": "http://www.immobiarritz.fr/fiches/4-40-26_59836763/saint-jean-de-luz-acotz-maison-de-plain-pied-avec-terrasse-vue-mer-a-100m-de-la-plage.html",
@@ -12230,7 +12237,7 @@
  "https://www.manoirdefrance.fr/location,appartement-appartement-90m2-bayonne-logement-etudiant-uniquement-,2105": {
   "agence": "Manoir de France",
   "classement": "exclu",
-  "derniere_vue": "2026-12-08",
+  "derniere_vue": "2026-12-10",
   "historique_prix": [
    {
     "date": "2026-09-23",
