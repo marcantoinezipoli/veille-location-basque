@@ -2337,10 +2337,10 @@
  "https://www.century21.fr/projet-immobilier?localisation=27921&filtre=rent&type=appartement": {
   "agence": "Century 21 (Anglet, toutes agences)",
   "classement": "exclu",
-  "derniere_vue": "2026-12-06",
+  "derniere_vue": "2026-12-10",
   "position": "Anglet (ville de l'agence)",
   "premiere_vue": "2026-09-15",
-  "statut": "disparu",
+  "statut": "active",
   "titre": "Voir d'autres biens sur la carte",
   "type": "maison",
   "ville_agence": "Anglet"
@@ -2951,7 +2951,7 @@
  "https://www.century21.fr/trouver_logement/detail/16975944963": {
   "agence": "Century 21 (Bidart, toutes agences)",
   "classement": "exclu",
-  "derniere_vue": "2026-12-08",
+  "derniere_vue": "2026-12-10",
   "position": "Bidart (ville de l'agence)",
   "premiere_vue": "2026-10-08",
   "statut": "active",
@@ -3426,6 +3426,24 @@
   "type": "appartement",
   "ville_agence": "Bidart"
  },
+ "https://www.century21.fr/trouver_logement/detail/17187047437": {
+  "agence": "Century 21 (Bidart, toutes agences)",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-10",
+  "historique_prix": [
+   {
+    "date": "2026-12-10",
+    "prix": 1750
+   }
+  ],
+  "position": "Bidart (ville de l'agence)",
+  "premiere_vue": "2026-12-10",
+  "prix": 1750,
+  "statut": "active",
+  "titre": "Exclusivité ST JEAN DE LUZ 64 1 750 € par mois charges comprises 122,4 m2 , maison , 6 pcs",
+  "type": "maison",
+  "ville_agence": "Bidart"
+ },
  "https://www.century21.fr/trouver_logement/detail/17187098442": {
   "agence": "Century 21 (Bayonne, toutes agences)",
   "classement": "exclu",
@@ -3485,6 +3503,24 @@
   "premiere_vue": "2026-12-07",
   "statut": "active",
   "titre": "ST JEAN DE LUZ 64 652 € par mois charges comprises 29,5 m2 , appartement , 1 pc",
+  "type": "appartement",
+  "ville_agence": "Bidart"
+ },
+ "https://www.century21.fr/trouver_logement/detail/17207126674": {
+  "agence": "Century 21 (Bidart, toutes agences)",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-10",
+  "historique_prix": [
+   {
+    "date": "2026-12-10",
+    "prix": 1186
+   }
+  ],
+  "position": "Bidart (ville de l'agence)",
+  "premiere_vue": "2026-12-10",
+  "prix": 1186,
+  "statut": "active",
+  "titre": "Exclusivité ST JEAN DE LUZ 64 1 186 € par mois charges comprises 64,2 m2 , appartement , 3 pcs",
   "type": "appartement",
   "ville_agence": "Bidart"
  },
@@ -11541,6 +11577,27 @@
   "statut": "disparu",
   "surface": 37.08,
   "titre": "Appartement 2 pièce(s) 1 chambre(s) 37.08 m² Hasparren (64240) 570 € CC*",
+  "type": "appartement",
+  "ville_agence": "Anglet"
+ },
+ "https://www.lelogisbasque.fr/location/729-talence/appartement/2399-superbe-t4-traversant-entierement-renove-a-talence": {
+  "agence": "Le Logis Basque",
+  "chambres": 3,
+  "classement": "exclu",
+  "derniere_vue": "2026-12-10",
+  "historique_prix": [
+   {
+    "date": "2026-12-10",
+    "prix": 1745
+   }
+  ],
+  "pieces": 4,
+  "position": "Anglet (ville de l'agence)",
+  "premiere_vue": "2026-12-10",
+  "prix": 1745,
+  "statut": "active",
+  "surface": 71.29,
+  "titre": "Coup de coeur Appartement 4 pièce(s) 3 chambre(s) 71.29 m² Talence (33400) 1 745 € CC*",
   "type": "appartement",
   "ville_agence": "Anglet"
  },
