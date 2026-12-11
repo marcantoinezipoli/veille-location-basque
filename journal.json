@@ -10688,7 +10688,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 4,
   "classement": "exclu",
-  "derniere_vue": "2026-12-03",
+  "derniere_vue": "2026-12-11",
   "historique_prix": [
    {
     "date": "2026-12-02",
@@ -10699,7 +10699,7 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-12-02",
   "prix": 770,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 102.0,
   "titre": "Maison 770 €/mois THOUARS (79100) 102 m² • 5 pièces • 4 chambres Surf. terrain : 500 m²…",
   "type": "maison",
