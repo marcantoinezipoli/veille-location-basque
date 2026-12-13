@@ -14027,21 +14027,42 @@
  "https://www.squarehabitat.fr/square-habitat-pyrenees-gascogne/annonces/biens/location/appartement/biarritz/2c226213-0086-4164-ab59-227ec6b9d0f1": {
   "agence": "Square Habitat Bidart",
   "classement": "exclu",
-  "derniere_vue": "2026-09-21",
+  "derniere_vue": "2026-12-13",
   "dpe": "D",
   "historique_prix": [
    {
-    "date": "2026-09-04",
-    "prix": 502
+    "date": "2026-12-13",
+    "prix": 902
    }
   ],
   "pieces": 2,
   "position": "Biarritz (ville de l'agence)",
-  "premiere_vue": "2026-09-04",
-  "prix": 502,
-  "statut": "disparu",
+  "premiere_vue": "2026-12-13",
+  "prix": 902,
+  "statut": "active",
   "surface": 38.2,
   "titre": "Location appartement 2 pièces - 38.2m² à Biarritz (64200)",
+  "type": "appartement",
+  "ville_agence": "Biarritz"
+ },
+ "https://www.squarehabitat.fr/square-habitat-pyrenees-gascogne/annonces/biens/location/appartement/biarritz/3876fc61-a042-4bd5-83ae-148e2a9b03ee": {
+  "agence": "Square Habitat Bidart",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-13",
+  "dpe": "D",
+  "historique_prix": [
+   {
+    "date": "2026-12-13",
+    "prix": 750
+   }
+  ],
+  "pieces": 2,
+  "position": "Biarritz (ville de l'agence)",
+  "premiere_vue": "2026-12-13",
+  "prix": 750,
+  "statut": "active",
+  "surface": 35.6,
+  "titre": "Location appartement 2 pièces - 35.6m² à Biarritz (64200)",
   "type": "appartement",
   "ville_agence": "Biarritz"
  },

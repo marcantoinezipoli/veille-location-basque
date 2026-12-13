@@ -9796,6 +9796,134 @@
    "url": "https://www.squarehabitat.fr/square-habitat-pyrenees-gascogne/annonces/biens/location/appartement/biarritz/07f7fdc7-a763-4037-a8c3-0b38e5b601da",
    "ville_agence": "Biarritz"
   },
+  "https://www.squarehabitat.fr/square-habitat-pyrenees-gascogne/annonces/biens/location/appartement/biarritz/2c226213-0086-4164-ab59-227ec6b9d0f1": {
+   "agence": "Square Habitat Bidart",
+   "atouts": [
+    "stationnement",
+    "pièce de vie",
+    "loyer 902 €"
+   ],
+   "chambres": null,
+   "classement": "exclu",
+   "contexte": "Appartement à louer - BIARRITZ, 2 pièces",
+   "derniere_vue": "2026-12-13",
+   "description": "LOCATION ÉTUDIANTE – SEPTEMBRE 2027À louer, appartement de type T2 meublé situé au 1? étage d'une charmante résidence sans ascenseur.L Location appartement 2 pièces - 38.2m² à Biarritz (64200) Location appartement 2 pièces - 38.2m² à Biarritz (64200) LOCATION ÉTUDIANTE – SEPTEMBRE 2027 À louer, appartement de type T2 meublé situé au 1? étage d'une charmante résidence sans ascenseur. L'appartement se compose d'une pièce de vie, d'une cuisine aménagé et équipé, ainsi que d'une salle de bain avec WC. L'espace nuit comprend une chambre avec rangements. L'appartement est proposé avec une place de stationnement dans la résidence. Idéalement situé, il se trouve à proximité du centre-ville, des transports en commun et de la plage. Certificat de scolarité exigé (bail étudiant de 9 mois) Honoraires de 501,17 € TTC à la charge du locataire comprenant 115,74 € TTC pour l'état des lieux. Zone soumise à encadrement des loyers. Loyer de référence majoré (loyer de base à ne pas dépasser) 691.42 €/mois. Loyer de base 451.00 €/mois. Provision sur charges 43 €/mois, régularisation annuelle. Dépôt de garantie 902 €. Classe énergie D, Classe climat D Montant moyen estimé des dépenses annuelles d'énergi",
+   "dpe": "D",
+   "ecart_prix_pct": -6,
+   "etiquette_prix": "dans le marché",
+   "fiche_lue": true,
+   "historique_prix": [
+    {
+     "date": "2026-12-13",
+     "prix": 902
+    }
+   ],
+   "itineraire_pos": "43.4832,-1.5586",
+   "itineraire_source": "route",
+   "km_hopital": 8.2,
+   "lat": 43.4832,
+   "lon": -1.5586,
+   "meuble": true,
+   "min_velo": 33,
+   "min_voiture": 13,
+   "motif_exclusion": "étudiant",
+   "photo": "https://www.squarehabitat.fr/medias/biens/m/c5cfda99-042e-4ae9-a5de-9aff9f26c832.webp",
+   "photo_cherchee": true,
+   "photos": [
+    "https://www.squarehabitat.fr/medias/biens/m/c5cfda99-042e-4ae9-a5de-9aff9f26c832.webp",
+    "https://www.squarehabitat.fr/medias/biens/l/c5cfda99-042e-4ae9-a5de-9aff9f26c832.webp",
+    "https://www.squarehabitat.fr/medias/biens/m/944a92fa-5ca5-4675-b4d4-977cb6473cf9.webp",
+    "https://www.squarehabitat.fr/medias/biens/m/6311c082-9238-49ae-b954-84d93f3b1b4d.webp",
+    "https://www.squarehabitat.fr/medias/biens/m/dfb2b0f3-5246-4b50-8155-1b42971529e3.webp",
+    "https://www.squarehabitat.fr/medias/biens/m/476518e3-1b86-4fe4-b2c6-73202329587e.webp",
+    "https://www.squarehabitat.fr/medias/biens/m/db0707e8-4762-4965-83b8-0a59ac259563.webp",
+    "https://www.squarehabitat.fr/medias/biens/m/70484a4e-2fa8-4871-8493-8294822d8a6c.webp",
+    "https://www.squarehabitat.fr/medias/biens/m/51d2c1f4-1559-4e0c-8ca2-fce4a4fa2cbe.webp",
+    "https://www.squarehabitat.fr/medias/biens/m/9266d3ec-e627-451f-b27c-c01d43585e64.webp"
+   ],
+   "photos_cherchees": true,
+   "pieces": 2,
+   "position": "Biarritz (ville de l'agence)",
+   "premiere_vue": "2026-12-13",
+   "prix": 902,
+   "prix_m2": 23.6,
+   "reserves": [
+    "sans ascenseur"
+   ],
+   "score": 2,
+   "signaux": [
+    "2 pièces"
+   ],
+   "statut": "active",
+   "surface": 38.2,
+   "titre": "Location appartement 2 pièces - 38.2m² à Biarritz (64200)",
+   "type": "appartement",
+   "url": "https://www.squarehabitat.fr/square-habitat-pyrenees-gascogne/annonces/biens/location/appartement/biarritz/2c226213-0086-4164-ab59-227ec6b9d0f1",
+   "ville_agence": "Biarritz"
+  },
+  "https://www.squarehabitat.fr/square-habitat-pyrenees-gascogne/annonces/biens/location/appartement/biarritz/3876fc61-a042-4bd5-83ae-148e2a9b03ee": {
+   "agence": "Square Habitat Bidart",
+   "atouts": [
+    "terrasse",
+    "stationnement",
+    "loyer 750 €"
+   ],
+   "chambres": null,
+   "classement": "exclu",
+   "contexte": "Appartement à louer - BIARRITZ, 2 pièces",
+   "derniere_vue": "2026-12-13",
+   "description": "À LOUER – APPARTEMENT T2 MEUBLÉVenez découvrir cet agréable appartement T2 meublé.Il se compose d'une entrée, d'une cuisine ouverte s Location appartement 2 pièces - 35.6m² à Biarritz (64200) Location appartement 2 pièces - 35.6m² à Biarritz (64200) À LOUER – APPARTEMENT T2 MEUBLÉ Venez découvrir cet agréable appartement T2 meublé. Il se compose d'une entrée, d'une cuisine ouverte sur un séjour, entièrement équipée, d'une salle de bains ainsi que d'un WC indépendant. L'espace nuit comprend une chambres meublées avec un lit double. Un deuxième espace nuit est également proposé, avec un lit superposé situé au fond du couloir. Vous bénéficierez également d'une terrasse privative et d'une place de stationnement. La résidence met à votre disposition une piscine commune. Appartement disponible à partie du 22 Décembre 2026. Appartement soumis à une garantie contre les loyers impayés (GLI). Honoraires de 467,06 € TTC à la charge du locataire comprenant 107,86 € TTC pour l'état des lieux. Zone soumise à encadrement des loyers. Loyer de référence majoré (loyer de base à ne pas dépasser) 640.80 €/mois. Loyer de base 640.80 €/mois. Provision sur charges 67 €/mois, régularisation annuelle. Dépô",
+   "dpe": "D",
+   "ecart_prix_pct": -16,
+   "etiquette_prix": "bon prix",
+   "fiche_lue": true,
+   "historique_prix": [
+    {
+     "date": "2026-12-13",
+     "prix": 750
+    }
+   ],
+   "itineraire_pos": "43.4832,-1.5586",
+   "itineraire_source": "route",
+   "km_hopital": 8.2,
+   "lat": 43.4832,
+   "lon": -1.5586,
+   "meuble": true,
+   "min_velo": 33,
+   "min_voiture": 13,
+   "motif_exclusion": "T2 de 35 m², sous le seuil de 55 m²",
+   "photo": "https://www.squarehabitat.fr/medias/biens/m/51d2c1f4-1559-4e0c-8ca2-fce4a4fa2cbe.webp",
+   "photo_cherchee": true,
+   "photos": [
+    "https://www.squarehabitat.fr/medias/biens/m/51d2c1f4-1559-4e0c-8ca2-fce4a4fa2cbe.webp",
+    "https://www.squarehabitat.fr/medias/biens/l/51d2c1f4-1559-4e0c-8ca2-fce4a4fa2cbe.webp",
+    "https://www.squarehabitat.fr/medias/biens/m/c5cfda99-042e-4ae9-a5de-9aff9f26c832.webp",
+    "https://www.squarehabitat.fr/medias/biens/m/db330822-7e8d-4792-a072-7b1509161076.webp",
+    "https://www.squarehabitat.fr/medias/biens/m/af907a6c-8e76-47bf-b804-0388e3c59fe8.webp",
+    "https://www.squarehabitat.fr/medias/biens/m/a88aa6bc-3e44-42b5-8ca3-032158015517.webp",
+    "https://www.squarehabitat.fr/medias/biens/m/dbec1a64-8e26-42bf-93b5-d10e42512646.webp",
+    "https://www.squarehabitat.fr/medias/biens/m/4a9f1b76-2443-4ad3-a123-58bd1677f725.webp",
+    "https://www.squarehabitat.fr/medias/biens/m/3fdb57e4-066b-4723-8aa4-6d140a2f9b6f.webp",
+    "https://www.squarehabitat.fr/medias/biens/m/944a92fa-5ca5-4675-b4d4-977cb6473cf9.webp"
+   ],
+   "photos_cherchees": true,
+   "pieces": 2,
+   "position": "Biarritz (ville de l'agence)",
+   "premiere_vue": "2026-12-13",
+   "prix": 750,
+   "prix_m2": 21.1,
+   "reserves": [],
+   "score": 6,
+   "signaux": [
+    "2 pièces"
+   ],
+   "statut": "active",
+   "surface": 35.6,
+   "titre": "Location appartement 2 pièces - 35.6m² à Biarritz (64200)",
+   "type": "appartement",
+   "url": "https://www.squarehabitat.fr/square-habitat-pyrenees-gascogne/annonces/biens/location/appartement/biarritz/3876fc61-a042-4bd5-83ae-148e2a9b03ee",
+   "ville_agence": "Biarritz"
+  },
   "https://www.squarehabitat.fr/square-habitat-pyrenees-gascogne/annonces/biens/location/appartement/biarritz/ca8c8019-709d-48f8-adbc-434d4da5d0ad": {
    "agence": "Square Habitat Bidart",
    "atouts": [
@@ -11868,6 +11996,12 @@
    "agences_ok": 19,
    "date": "2026-12-13",
    "nouveautes": 13
+  },
+  {
+   "actives": 146,
+   "agences_ok": 19,
+   "date": "2026-12-13",
+   "nouveautes": 15
   }
  ]
 }
