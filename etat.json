@@ -6817,7 +6817,7 @@
    "chambres": 4,
    "classement": "exclu",
    "contexte": "1 / 13 Maison 770 €/mois THOUARS (79100) 102 m² • 5 pièces • 4 chambres Surf. terrain : 500 m² • 1 salle d'eau En savoir plus Appeler",
-   "derniere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-13",
    "ecart_prix_pct": -26,
    "etiquette_prix": "bon prix",
    "historique_prix": [
@@ -11855,6 +11855,12 @@
    "actives": 146,
    "agences_ok": 19,
    "date": "2026-12-12",
+   "nouveautes": 13
+  },
+  {
+   "actives": 144,
+   "agences_ok": 19,
+   "date": "2026-12-13",
    "nouveautes": 13
   },
   {
