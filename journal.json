@@ -3477,6 +3477,17 @@
   "type": "appartement",
   "ville_agence": "Bidart"
  },
+ "https://www.century21.fr/trouver_logement/detail/17173055269": {
+  "agence": "Century 21 (Bayonne, toutes agences)",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-15",
+  "position": "quartier St Martin",
+  "premiere_vue": "2026-12-15",
+  "statut": "active",
+  "titre": "Exclusivité ST MARTIN DE SEIGNANX 40 680 € par mois charges comprises 45,9 m2 , appartement , 2 pcs",
+  "type": "appartement",
+  "ville_agence": "Bayonne"
+ },
  "https://www.century21.fr/trouver_logement/detail/17176087151": {
   "agence": "Century 21 (Bidart, toutes agences)",
   "classement": "exclu",
@@ -3543,6 +3554,17 @@
   "statut": "disparu",
   "surface": 50.0,
   "titre": "BAYONNE 64 700 € par mois charges comprises 50,1 m2 , appartement , 2 pcs",
+  "type": "appartement",
+  "ville_agence": "Bayonne"
+ },
+ "https://www.century21.fr/trouver_logement/detail/17190786796": {
+  "agence": "Century 21 (Bayonne, toutes agences)",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-15",
+  "position": "Bayonne (ville de l'agence)",
+  "premiere_vue": "2026-12-15",
+  "statut": "active",
+  "titre": "Exclusivité MOUGUERRE 64 771 € par mois charges comprises 60,1 m2 , appartement , 3 pcs",
   "type": "appartement",
   "ville_agence": "Bayonne"
  },
