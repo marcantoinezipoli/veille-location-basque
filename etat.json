@@ -1175,6 +1175,49 @@
    "url": "https://www.agence-benquet.com/appartement-maison/217134/",
    "ville_agence": "Anglet"
   },
+  "https://www.agence-benquet.com/appartement-maison/217297": {
+   "agence": "Agence Benquet",
+   "atouts": [
+    "terrasse",
+    "balcon",
+    "parking",
+    "cave",
+    "loyer 1295 €"
+   ],
+   "chambres": null,
+   "classement": "exclu",
+   "contexte": "ARCANGUES – DEMEURES DU GOLF – APPARTEMENT T3 AVEC TERRASSE, BALCON, 2 PARKINGS ET CAVE 65.03m² 1 295€",
+   "derniere_vue": "2026-12-16",
+   "ecart_prix_pct": -20,
+   "etiquette_prix": "bon prix",
+   "historique_prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 1295
+    }
+   ],
+   "itineraire_pos": "43.4832,-1.5586",
+   "itineraire_source": "route",
+   "km_hopital": 8.2,
+   "lat": 43.4832,
+   "lon": -1.5586,
+   "min_velo": 33,
+   "min_voiture": 13,
+   "motif_exclusion": "hors zone (arcangues)",
+   "pieces": 3,
+   "position": "Biarritz (ville de l'agence)",
+   "premiere_vue": "2026-12-16",
+   "prix": 1295,
+   "prix_m2": 19.9,
+   "reserves": [],
+   "score": 11,
+   "statut": "active",
+   "surface": 65.03,
+   "titre": "ARCANGUES – DEMEURES DU GOLF – APPARTEMENT T3 AVEC TERRASSE, BALCON, 2 PARKINGS ET CAVE",
+   "type": "appartement",
+   "url": "https://www.agence-benquet.com/appartement-maison/217297/",
+   "ville_agence": "Biarritz"
+  },
   "https://www.agence-benquet.com/appartement-maison/anglet-quartier-larochefoucauld-t2": {
    "agence": "Agence Benquet",
    "atouts": [
@@ -1895,7 +1938,7 @@
    "chambres": null,
    "classement": "exclu",
    "contexte": "Exclusivité CIBOURE 64 1 257 € par mois charges comprises 62,1 m 2 , appartement , 3 pcs",
-   "derniere_vue": "2026-12-15",
+   "derniere_vue": "2026-12-16",
    "historique_prix": [
     {
      "date": "2026-10-29",
@@ -1964,17 +2007,18 @@
   "https://www.century21.fr/trouver_logement/detail/16937861793": {
    "agence": "Century 21 (Bayonne, toutes agences)",
    "atouts": [
-    "loyer 1797 €"
+    "loyer 1600 €"
    ],
    "baisse": {
-    "ancien": 1897,
-    "date": "2026-11-25",
-    "nouveau": 1797
+    "ancien": 1797,
+    "date": "2026-12-16",
+    "nouveau": 1600
    },
    "chambres": null,
    "classement": "exclu",
    "contexte": "Exclusivité USTARITZ 64 1 967 € par mois charges comprises 148,3 m 2 , maison , 6 pcs",
    "derniere_vue": "2026-12-16",
+   "evenement": "baisse",
    "historique_prix": [
     {
      "date": "2026-09-15",
@@ -1987,6 +2031,10 @@
     {
      "date": "2026-11-25",
      "prix": 1797
+    },
+    {
+     "date": "2026-12-16",
+     "prix": 1600
     }
    ],
    "itineraire_pos": "43.4929,-1.4748",
@@ -2000,9 +2048,9 @@
    "pieces": null,
    "position": "Bayonne (ville de l'agence)",
    "premiere_vue": "2026-09-15",
-   "prix": 1797,
+   "prix": 1600,
    "reserves": [],
-   "score": 1,
+   "score": 2,
    "statut": "active",
    "surface": null,
    "titre": "USTARITZ 64 1 967 € par mois charges comprises 148,3 m2 , maison , 6 pcs",
@@ -3596,7 +3644,7 @@
    "chambres": null,
    "classement": "exclu",
    "contexte": "Maison 4 pièces - 88 m² PEYREHORADE (40300) 980 € / mois",
-   "derniere_vue": "2026-12-15",
+   "derniere_vue": "2026-12-16",
    "ecart_prix_pct": -33,
    "etiquette_prix": "bon prix",
    "historique_prix": [
@@ -4532,6 +4580,46 @@
    "url": "https://www.laforet.com/agence-immobiliere/bressuire/louer/bressuire/maison-3-pieces-22611800",
    "ville_agence": "Bayonne"
   },
+  "https://www.laforet.com/agence-immobiliere/bressuire/louer/bressuire/maison-4-pieces-53059298": {
+   "agence": "Laforêt (64, maisons)",
+   "atouts": [
+    "92 m²",
+    "loyer 680 €"
+   ],
+   "chambres": 2,
+   "classement": "exclu",
+   "contexte": "Nouveauté 1 / 21 Maison 680 €/mois BRESSUIRE (79300) 92 m² • 4 pièces • 2 chambres Surf. terrain : 200 m² En savoir plus Appeler",
+   "derniere_vue": "2026-12-16",
+   "ecart_prix_pct": -27,
+   "etiquette_prix": "bon prix",
+   "historique_prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 680
+    }
+   ],
+   "itineraire_pos": "43.4929,-1.4748",
+   "itineraire_source": "route",
+   "km_hopital": 3.0,
+   "lat": 43.4929,
+   "lon": -1.4748,
+   "min_velo": 12,
+   "min_voiture": 5,
+   "motif_exclusion": "hors zone (79300)",
+   "pieces": 4,
+   "position": "Bayonne (ville de l'agence)",
+   "premiere_vue": "2026-12-16",
+   "prix": 680,
+   "prix_m2": 7.4,
+   "reserves": [],
+   "score": 4,
+   "statut": "active",
+   "surface": 92.0,
+   "titre": "Maison 680 €/mois BRESSUIRE (79300) 92 m² • 4 pièces • 2 chambres Surf. terrain : 200 m²",
+   "type": "maison",
+   "url": "https://www.laforet.com/agence-immobiliere/bressuire/louer/bressuire/maison-4-pieces-53059298#section-video",
+   "ville_agence": "Bayonne"
+  },
   "https://www.laforet.com/agence-immobiliere/cholet/louer/nueil-les-aubiers/maison-3-pieces-22551306": {
    "agence": "Laforêt (64, maisons)",
    "atouts": [
@@ -4632,7 +4720,7 @@
    ],
    "chambres": 3,
    "classement": "exclu",
-   "contexte": "0 / 0 Maison 1 400 €/mois MIOS (33380) 90 m² • 4 pièces • 3 chambres Surf. terrain : 764 m² • Terrasse • 1 salle d'eau • Meublé En savoir plus Appeler",
+   "contexte": "1 / 12 Maison 1 400 €/mois MIOS (33380) 90 m² • 4 pièces • 3 chambres Surf. terrain : 764 m² • Terrasse • 1 salle d'eau • Meublé En savoir plus Appeler",
    "derniere_vue": "2026-12-16",
    "ecart_prix_pct": 53,
    "etiquette_prix": "au-dessus du marché",
@@ -4659,7 +4747,7 @@
    "score": 7,
    "statut": "active",
    "surface": 90.0,
-   "titre": "Maison 1 400 €/mois MIOS (33380) 90 m² • 4 pièces • 3 chambres Surf. terrain : 764 m² •…",
+   "titre": "Maison 1 400 €/mois MIOS (33380) 90 m² • 4 pièces • 3 chambres Surf. terrain : 764 m² • Terrasse • 1 salle d'eau • Meublé",
    "type": "maison",
    "url": "https://www.laforet.com/agence-immobiliere/gujan/louer/mios/maison-4-pieces-52666369",
    "ville_agence": "Bayonne"
@@ -12195,6 +12283,12 @@
    "agences_ok": 19,
    "date": "2026-12-16",
    "nouveautes": 9
+  },
+  {
+   "actives": 151,
+   "agences_ok": 18,
+   "date": "2026-12-16",
+   "nouveautes": 12
   }
  ]
 }
