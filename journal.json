@@ -4120,6 +4120,26 @@
   "type": "maison",
   "ville_agence": "Anglet"
  },
+ "https://www.human-immobilier.fr/annonce-location-maison-vielle-st-girons_20-652": {
+  "agence": "Human Immobilier Anglet",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-17",
+  "historique_prix": [
+   {
+    "date": "2026-12-17",
+    "prix": 1350
+   }
+  ],
+  "pieces": 4,
+  "position": "Anglet (ville de l'agence)",
+  "premiere_vue": "2026-12-17",
+  "prix": 1350,
+  "statut": "active",
+  "surface": 113.0,
+  "titre": "Maison 4 pièces - 113 m² VIELLE ST GIRONS (40560) 1 350 € / mois",
+  "type": "maison",
+  "ville_agence": "Anglet"
+ },
  "https://www.human-immobilier.fr/jeu-concours-noel-2026": {
   "agence": "Human Immobilier Anglet",
   "classement": "exclu",
@@ -11496,7 +11516,7 @@
   "agence": "Le Logis Basque",
   "chambres": 3,
   "classement": "match",
-  "derniere_vue": "2026-12-16",
+  "derniere_vue": "2026-12-17",
   "historique_prix": [
    {
     "date": "2026-11-24",
