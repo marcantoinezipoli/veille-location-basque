@@ -3109,6 +3109,34 @@
    "url": "https://www.century21.fr/trouver_logement/detail/17215707498/",
    "ville_agence": "Bayonne"
   },
+  "https://www.century21.fr/trouver_logement/detail/17220313788": {
+   "agence": "Century 21 (Bayonne, toutes agences)",
+   "atouts": [],
+   "chambres": null,
+   "classement": "exclu",
+   "contexte": "Exclusivité USTARITZ 64 837 € par mois charges comprises 86,4 m 2 , appartement , 4 pcs",
+   "derniere_vue": "2026-12-19",
+   "itineraire_pos": "43.4929,-1.4748",
+   "itineraire_source": "route",
+   "km_hopital": 3.0,
+   "lat": 43.4929,
+   "lon": -1.4748,
+   "min_velo": 12,
+   "min_voiture": 6,
+   "motif_exclusion": "hors zone (ustaritz)",
+   "pieces": null,
+   "position": "Bayonne (ville de l'agence)",
+   "premiere_vue": "2026-12-19",
+   "prix": null,
+   "reserves": [],
+   "score": 0,
+   "statut": "active",
+   "surface": null,
+   "titre": "Exclusivité USTARITZ 64 837 € par mois charges comprises 86,4 m2 , appartement , 4 pcs",
+   "type": "appartement",
+   "url": "https://www.century21.fr/trouver_logement/detail/17220313788/",
+   "ville_agence": "Bayonne"
+  },
   "https://www.century21agencenivadour-bayonne.com/trouver_logement/detail/17113883483": {
    "agence": "Century 21 Agence Nivadour",
    "atouts": [],
@@ -12270,6 +12298,12 @@
    "agences_ok": 18,
    "date": "2026-12-19",
    "nouveautes": 9
+  },
+  {
+   "actives": 156,
+   "agences_ok": 17,
+   "date": "2026-12-19",
+   "nouveautes": 10
   }
  ]
 }
