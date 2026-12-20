@@ -1890,7 +1890,7 @@
    "chambres": null,
    "classement": "exclu",
    "contexte": "Exclusivité ST JEAN DE LUZ 64 1 300 € par mois charges comprises 69,6 m 2 , appartement , 3 pcs",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-20",
    "historique_prix": [
     {
      "date": "2026-09-14",
@@ -12263,6 +12263,12 @@
    "agences_ok": 18,
    "date": "2026-12-20",
    "nouveautes": 10
+  },
+  {
+   "actives": 149,
+   "agences_ok": 18,
+   "date": "2026-12-20",
+   "nouveautes": 9
   },
   {
    "actives": 149,
