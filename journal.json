@@ -6704,7 +6704,7 @@
   "agence": "Laforêt (64, maisons)",
   "chambres": 4,
   "classement": "exclu",
-  "derniere_vue": "2026-12-17",
+  "derniere_vue": "2026-12-21",
   "historique_prix": [
    {
     "date": "2026-10-06",
@@ -6719,7 +6719,7 @@
   "position": "Bayonne (ville de l'agence)",
   "premiere_vue": "2026-10-06",
   "prix": 1600,
-  "statut": "disparu",
+  "statut": "active",
   "surface": 130.0,
   "titre": "Maison 1 744 €/mois LE TEICH (33470) 130 m² • 5 pièces • 4 chambres Surf. terrain : 425…",
   "type": "maison",
