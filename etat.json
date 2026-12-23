@@ -3205,7 +3205,7 @@
    "statut": "active",
    "surface": 47.32,
    "tel": "0559246520",
-   "titre": "Exclusivité BIARRITZ 64 775 € par mois charges comprises 47,3 m2 , appartement , 2 pcs",
+   "titre": "BIARRITZ 64 775 € par mois charges comprises 47,3 m2 , appartement , 2 pcs",
    "type": "appartement",
    "url": "https://www.century21.fr/trouver_logement/detail/17231173339/",
    "ville_agence": "Biarritz"
@@ -3289,7 +3289,7 @@
    "statut": "active",
    "surface": 32.0,
    "tel": "0559155785",
-   "titre": "Exclusivité ANGLET 64 605 € par mois charges comprises 32,1 m2 , appartement , 2 pcs",
+   "titre": "ANGLET 64 605 € par mois charges comprises 32,1 m2 , appartement , 2 pcs",
    "type": "appartement",
    "url": "https://www.century21.fr/trouver_logement/detail/17235982471/",
    "ville_agence": "Anglet"
@@ -3323,7 +3323,7 @@
    "signaux": [],
    "statut": "active",
    "surface": null,
-   "titre": "Exclusivité BIARRITZ 64 3 404 € par mois charges comprises 255 m2 , maison , 8 pcs",
+   "titre": "BIARRITZ 64 3 404 € par mois charges comprises 255 m2 , maison , 8 pcs",
    "type": "maison",
    "url": "https://www.century21.fr/trouver_logement/detail/17236362610/",
    "ville_agence": "Biarritz"
@@ -3371,7 +3371,7 @@
    "statut": "active",
    "surface": null,
    "tel": "0559246520",
-   "titre": "Exclusivité BIARRITZ 64 665 € par mois charges comprises 25,2 m2 , appartement , 1 pc",
+   "titre": "BIARRITZ 64 665 € par mois charges comprises 25,2 m2 , appartement , 1 pc",
    "type": "appartement",
    "url": "https://www.century21.fr/trouver_logement/detail/17236961389/",
    "ville_agence": "Biarritz"
@@ -12425,6 +12425,12 @@
    "agences_ok": 18,
    "date": "2026-12-23",
    "nouveautes": 11
+  },
+  {
+   "actives": 150,
+   "agences_ok": 18,
+   "date": "2026-12-23",
+   "nouveautes": 7
   }
  ]
 }
