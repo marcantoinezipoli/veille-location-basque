@@ -3755,6 +3755,26 @@
   "type": "appartement",
   "ville_agence": "Bayonne"
  },
+ "https://www.century21.fr/trouver_logement/detail/17231173339": {
+  "agence": "Century 21 (Bidart, toutes agences)",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-23",
+  "historique_prix": [
+   {
+    "date": "2026-12-23",
+    "prix": 760
+   }
+  ],
+  "pieces": 2,
+  "position": "Biarritz (ville de l'agence)",
+  "premiere_vue": "2026-12-23",
+  "prix": 760,
+  "statut": "active",
+  "surface": 47.32,
+  "titre": "Exclusivité BIARRITZ 64 775 € par mois charges comprises 47,3 m2 , appartement , 2 pcs",
+  "type": "appartement",
+  "ville_agence": "Biarritz"
+ },
  "https://www.century21.fr/trouver_logement/detail/17233248776": {
   "agence": "Century 21 (Bayonne, toutes agences)",
   "classement": "exclu",
@@ -3764,6 +3784,63 @@
   "statut": "active",
   "titre": "Voir le détail du bien",
   "ville_agence": "Bayonne"
+ },
+ "https://www.century21.fr/trouver_logement/detail/17235982471": {
+  "agence": "Century 21 (Bidart, toutes agences)",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-23",
+  "historique_prix": [
+   {
+    "date": "2026-12-23",
+    "prix": 555
+   }
+  ],
+  "pieces": 2,
+  "position": "Anglet (ville de l'agence)",
+  "premiere_vue": "2026-12-23",
+  "prix": 555,
+  "statut": "active",
+  "surface": 32.0,
+  "titre": "Exclusivité ANGLET 64 605 € par mois charges comprises 32,1 m2 , appartement , 2 pcs",
+  "type": "appartement",
+  "ville_agence": "Anglet"
+ },
+ "https://www.century21.fr/trouver_logement/detail/17236362610": {
+  "agence": "Century 21 (Bidart, toutes agences)",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-23",
+  "historique_prix": [
+   {
+    "date": "2026-12-23",
+    "prix": 3404
+   }
+  ],
+  "position": "Biarritz (ville de l'agence)",
+  "premiere_vue": "2026-12-23",
+  "prix": 3404,
+  "statut": "active",
+  "titre": "Exclusivité BIARRITZ 64 3 404 € par mois charges comprises 255 m2 , maison , 8 pcs",
+  "type": "maison",
+  "ville_agence": "Biarritz"
+ },
+ "https://www.century21.fr/trouver_logement/detail/17236961389": {
+  "agence": "Century 21 (Bidart, toutes agences)",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-23",
+  "historique_prix": [
+   {
+    "date": "2026-12-23",
+    "prix": 550
+   }
+  ],
+  "pieces": 1,
+  "position": "Biarritz (ville de l'agence)",
+  "premiere_vue": "2026-12-23",
+  "prix": 550,
+  "statut": "active",
+  "titre": "Exclusivité BIARRITZ 64 665 € par mois charges comprises 25,2 m2 , appartement , 1 pc",
+  "type": "appartement",
+  "ville_agence": "Biarritz"
  },
  "https://www.century21agencenivadour-bayonne.com/trouver_logement/detail/15635506173": {
   "agence": "Century 21 Agence Nivadour",
