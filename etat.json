@@ -5554,7 +5554,7 @@
    "score": 6,
    "statut": "active",
    "surface": 87.0,
-   "titre": "Maison 550 €/mois MONCOUTANT SUR SEVRE (79320) 87 m² • 3 pièces • 2 chambres 1 cave • 1 salle d'eau",
+   "titre": "Maison 550 €/mois MONCOUTANT SUR SEVRE (79320) 87 m² • 3 pièces • 2 chambres 1 cave • 1…",
    "type": "maison",
    "url": "https://www.laforet.com/agence-immobiliere/moncoutant-sur-sevre/louer/moncoutant-sur-sevre/maison-3-pieces-52367283",
    "ville_agence": "Bayonne"
@@ -8880,7 +8880,7 @@
    "statut": "active",
    "surface": 48.0,
    "tel": "0559596633",
-   "titre": "Appartement Bayonne Appartement Bayonne Bayonne | 64100 498 € | 48 m² | Réf 277_00",
+   "titre": "Appartement Bayonne",
    "type": "appartement",
    "url": "https://www.manoirdefrance.fr/location,appartement-bel-appartement-t2-rue-argenterie,277_00",
    "ville_agence": "Bayonne"
@@ -12547,6 +12547,12 @@
    "agences_ok": 18,
    "date": "2026-12-24",
    "nouveautes": 10
+  },
+  {
+   "actives": 153,
+   "agences_ok": 18,
+   "date": "2026-12-24",
+   "nouveautes": 6
   }
  ]
 }
