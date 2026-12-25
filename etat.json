@@ -8971,7 +8971,7 @@
    "statut": "active",
    "surface": 43.0,
    "tel": "0559596633",
-   "titre": "Appartement Anglet Appartement Anglet Anglet | 64600 846 € | 43 m² | Réf B2505000",
+   "titre": "Appartement Anglet",
    "type": "appartement",
    "url": "https://www.manoirdefrance.fr/location,appartement-t2-anglet-quatre-cantons-,B2505000",
    "ville_agence": "Bayonne"
@@ -12593,6 +12593,12 @@
    "agences_ok": 18,
    "date": "2026-12-25",
    "nouveautes": 7
+  },
+  {
+   "actives": 146,
+   "agences_ok": 18,
+   "date": "2026-12-25",
+   "nouveautes": 6
   }
  ]
 }
