@@ -7716,7 +7716,7 @@
    "chambres": 3,
    "classement": "exclu",
    "contexte": "1 / 14 Maison 790 €/mois VAL EN VIGNES (79290) 110 m² • 4 pièces • 3 chambres Surf. terrain : 700 m² En savoir plus Appeler",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-29",
    "ecart_prix_pct": -43,
    "etiquette_prix": "bon prix",
    "historique_prix": [
@@ -12603,6 +12603,12 @@
    "agences_ok": 16,
    "date": "2026-12-29",
    "nouveautes": 8
+  },
+  {
+   "actives": 144,
+   "agences_ok": 18,
+   "date": "2026-12-29",
+   "nouveautes": 7
   }
  ]
 }
