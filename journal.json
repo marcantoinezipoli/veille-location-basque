@@ -1178,7 +1178,7 @@
   "agence": "Nestenn (Bidart)",
   "chambres": 1,
   "classement": "exclu",
-  "derniere_vue": "2026-12-27",
+  "derniere_vue": "2026-12-29",
   "historique_prix": [
    {
     "date": "2026-10-15",
@@ -1816,6 +1816,17 @@
   "surface": 55.0,
   "titre": "Ref. 432 : APPARTEMENT",
   "type": "appartement",
+  "ville_agence": "Bidart"
+ },
+ "https://www.acotztarra.com/products/agreable-t1-avec-terrasse": {
+  "agence": "Acotztarra",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-29",
+  "pieces": 1,
+  "position": "Bidart (ville de l'agence)",
+  "premiere_vue": "2026-12-29",
+  "statut": "active",
+  "titre": "Agréable T1 avec terrasse",
   "ville_agence": "Bidart"
  },
  "https://www.agence-benquet.com/appartement-maison/216968": {
@@ -3877,7 +3888,7 @@
   "premiere_vue": "2026-12-29",
   "prix": 1556,
   "statut": "active",
-  "titre": "Exclusivité TARNOS 40 1 556 € par mois charges comprises 88,6 m2 , maison , 4 pcs",
+  "titre": "TARNOS 40 1 556 € par mois charges comprises 88,6 m2 , maison , 4 pcs",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -10173,7 +10184,7 @@
   "prix": 1058,
   "statut": "active",
   "surface": 97.0,
-  "titre": "Maison 1 058 €/mois PERIGUEUX (24000) 97 m² • 6 pièces • 3 chambres Surf. terrain : 330 m² • Terrasse • Sous-sol • Garage",
+  "titre": "Maison 1 058 €/mois PERIGUEUX (24000) 97 m² • 6 pièces • 3 chambres Surf. terrain : 330…",
   "type": "maison",
   "ville_agence": "Bayonne"
  },

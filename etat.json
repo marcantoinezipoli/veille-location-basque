@@ -39,10 +39,10 @@
    "min_velo": 36,
    "min_voiture": 13,
    "motif_exclusion": "lien de navigation, pas une annonce",
-   "photo": "http://www.olaizola.immo/office8/agenceolaizola/catalog/images/pr_web/6/1/8/5/2/7/7/3/61852773a.jpg.mid.jpg",
+   "photo": "https://www.olaizola.immo/office8/agenceolaizola/catalog/images/pr_web/6/1/8/5/2/7/7/3/61852773a.jpg.mid.jpg",
    "photo_cherchee": true,
    "photos": [
-    "http://www.olaizola.immo/office8/agenceolaizola/catalog/images/pr_web/6/1/8/5/2/7/7/3/61852773a.jpg.mid.jpg"
+    "https://www.olaizola.immo/office8/agenceolaizola/catalog/images/pr_web/6/1/8/5/2/7/7/3/61852773a.jpg.mid.jpg"
    ],
    "photos_cherchees": true,
    "pieces": 5,
@@ -90,10 +90,10 @@
    "min_velo": 36,
    "min_voiture": 13,
    "motif_exclusion": "lien de navigation, pas une annonce",
-   "photo": "http://www.olaizola.immo/office8/agenceolaizola/catalog/images/pr_web/6/0/7/8/2/4/4/5/60782445a.jpg.mid.jpg",
+   "photo": "https://www.olaizola.immo/office8/agenceolaizola/catalog/images/pr_web/6/0/7/8/2/4/4/5/60782445a.jpg.mid.jpg",
    "photo_cherchee": true,
    "photos": [
-    "http://www.olaizola.immo/office8/agenceolaizola/catalog/images/pr_web/6/0/7/8/2/4/4/5/60782445a.jpg.mid.jpg"
+    "https://www.olaizola.immo/office8/agenceolaizola/catalog/images/pr_web/6/0/7/8/2/4/4/5/60782445a.jpg.mid.jpg"
    ],
    "photos_cherchees": true,
    "pieces": 3,
@@ -148,10 +148,10 @@
    "min_velo": 36,
    "min_voiture": 13,
    "motif_exclusion": "lien de navigation, pas une annonce",
-   "photo": "http://www.olaizola.immo/office8/agenceolaizola/catalog/images/pr_web/6/1/8/1/7/9/6/9/61817969a.jpg.mid.jpg",
+   "photo": "https://www.olaizola.immo/office8/agenceolaizola/catalog/images/pr_web/6/1/8/1/7/9/6/9/61817969a.jpg.mid.jpg",
    "photo_cherchee": true,
    "photos": [
-    "http://www.olaizola.immo/office8/agenceolaizola/catalog/images/pr_web/6/1/8/1/7/9/6/9/61817969a.jpg.mid.jpg"
+    "https://www.olaizola.immo/office8/agenceolaizola/catalog/images/pr_web/6/1/8/1/7/9/6/9/61817969a.jpg.mid.jpg"
    ],
    "photos_cherchees": true,
    "pieces": 4,
@@ -463,7 +463,7 @@
    "chambres": 1,
    "classement": "exclu",
    "contexte": "EXCLU À 52 km de 64210 Bidart Appartement à louer 46m² 2 pièces 1 chambre 720 € CC/Mois",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-29",
    "ecart_prix_pct": -2,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
@@ -1222,6 +1222,36 @@
    "titre": "Ref. 432 : APPARTEMENT",
    "type": "appartement",
    "url": "https://www.acotztarra.com/location-à-l-année-au-pays-basque/342-appartement.html",
+   "ville_agence": "Bidart"
+  },
+  "https://www.acotztarra.com/products/agreable-t1-avec-terrasse": {
+   "agence": "Acotztarra",
+   "atouts": [
+    "terrasse"
+   ],
+   "chambres": null,
+   "classement": "exclu",
+   "contexte": "Agréable T1 avec terrasse Agréable T1 avec terrasse €0,00",
+   "derniere_vue": "2026-12-29",
+   "itineraire_pos": "43.437,-1.5915",
+   "itineraire_source": "route",
+   "km_hopital": 12.6,
+   "lat": 43.437,
+   "lon": -1.5915,
+   "min_velo": 50,
+   "min_voiture": 14,
+   "motif_exclusion": "commune hors secteur",
+   "pieces": 1,
+   "position": "Bidart (ville de l'agence)",
+   "premiere_vue": "2026-12-29",
+   "prix": null,
+   "reserves": [],
+   "score": 3,
+   "statut": "active",
+   "surface": null,
+   "titre": "Agréable T1 avec terrasse",
+   "type": null,
+   "url": "https://www.acotztarra.com/products/agreable-t1-avec-terrasse",
    "ville_agence": "Bidart"
   },
   "https://www.agence-benquet.com/appartement-maison/217297": {
@@ -3402,7 +3432,7 @@
    "score": 2,
    "statut": "active",
    "surface": null,
-   "titre": "Exclusivité TARNOS 40 1 556 € par mois charges comprises 88,6 m2 , maison , 4 pcs",
+   "titre": "TARNOS 40 1 556 € par mois charges comprises 88,6 m2 , maison , 4 pcs",
    "type": "maison",
    "url": "https://www.century21.fr/trouver_logement/detail/17241654231/",
    "ville_agence": "Bayonne"
@@ -6887,7 +6917,7 @@
    "score": 12,
    "statut": "active",
    "surface": 97.0,
-   "titre": "Maison 1 058 €/mois PERIGUEUX (24000) 97 m² • 6 pièces • 3 chambres Surf. terrain : 330 m² • Terrasse • Sous-sol • Garage",
+   "titre": "Maison 1 058 €/mois PERIGUEUX (24000) 97 m² • 6 pièces • 3 chambres Surf. terrain : 330…",
    "type": "maison",
    "url": "https://www.laforet.com/agence-immobiliere/perigueux/louer/perigueux/maison-6-pieces-22526693",
    "ville_agence": "Bayonne"
@@ -12567,6 +12597,12 @@
    "agences_ok": 17,
    "date": "2026-12-29",
    "nouveautes": 9
+  },
+  {
+   "actives": 144,
+   "agences_ok": 16,
+   "date": "2026-12-29",
+   "nouveautes": 8
   }
  ]
 }

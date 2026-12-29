@@ -19,9 +19,33 @@
   "liens_distincts": 15,
   "liens_internes": 37,
   "liens_probables": [],
-  "taille_html": 93565,
+  "taille_html": 93566,
   "taille_texte": 959,
   "titre": "Nos biens en location - Adour Gestion Locative",
   "url": "https://adour-gestion.fr/a-louer/"
+ },
+ "Laforêt (64, appartements)": {
+  "exemples_liens": [],
+  "extrait_texte": "Oops ! Requête bloquée par le pare-feu applicatif Claranet WebFence La requête que vous venez d'exécuter a été bloquée par mesure de sécurité. IP: 100.62.139.158 Date: 29/12/2026 18:37:57",
+  "liens": 0,
+  "liens_distincts": 0,
+  "liens_internes": 0,
+  "liens_probables": [],
+  "taille_html": 7845,
+  "taille_texte": 187,
+  "titre": "Oops !",
+  "url": "https://www.laforet.com/departement/location-appartement-pyrenees-atlantiques"
+ },
+ "Laforêt (64, maisons)": {
+  "exemples_liens": [],
+  "extrait_texte": "Oops ! Requête bloquée par le pare-feu applicatif Claranet WebFence La requête que vous venez d'exécuter a été bloquée par mesure de sécurité. IP: 100.62.139.158 Date: 29/12/2026 18:38:05",
+  "liens": 0,
+  "liens_distincts": 0,
+  "liens_internes": 0,
+  "liens_probables": [],
+  "taille_html": 7845,
+  "taille_texte": 187,
+  "titre": "Oops !",
+  "url": "https://www.laforet.com/departement/location-maison-pyrenees-atlantiques"
  }
 }
