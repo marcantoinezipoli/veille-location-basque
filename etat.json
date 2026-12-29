@@ -2568,7 +2568,7 @@
    "derniere_vue": "2026-12-29",
    "description": "RARE ! Ne passez pas à côté de ce bien unique dans le centre ville de BAYONNE. MAISON située en plein coeur du quartier historique de grand Bayonne, disposant d'une incroyable terrasse, d'un séjour cuisine lumineux de presque 80m², de 4 chambres, un bureau... Le tout au calme et en parfait état. Disponible. Bail vide 3/6/9. Maison à louer 6 pièces - 167 m 2 BAYONNE - 64 Retour aux résultats Créer une alerte Modifier la recherche Accueil Location Location Maison Location Maison Pyrenees-Atlantiques (64) Location Maison BAYONNE (64100) Maison à louer 6 pièces - 167 m 2 BAYONNE - 64 Ref : 90348 1 809 € par mois charges comprises Voir sur la carte 1/25 2/25 3/25 4/25 5/25 6/25 + 19 7/25 8/25 9/25 10/25 11/25 12/25 13/25 14/25 15/25 16/25 17/25 18/25 19/25 20/25 21/25 22/25 23/25 24/25 25/25 Exclusivité Envoyer un message Message Téléphoner à l'agence Téléphoner Planifier une visite et déposer un dossier Envoyer ce bien à un ami Description RARE ! Ne passez pas à côté de ce bien unique dans le centre ville de BAYONNE. MAISON située en plein coeur du quartier historique de grand Bayonne, disposant d'une incroyable terrasse, d'un séjour cuisine lumineux de presque 80m², de 4 chambres, un ",
    "dpe": null,
-   "ecart_prix_pct": 107,
+   "ecart_prix_pct": 109,
    "etiquette_prix": "au-dessus du marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -3371,6 +3371,42 @@
    "url": "https://www.century21.fr/trouver_logement/detail/17236961389/",
    "ville_agence": "Biarritz"
   },
+  "https://www.century21.fr/trouver_logement/detail/17241654231": {
+   "agence": "Century 21 (Bayonne, toutes agences)",
+   "atouts": [
+    "loyer 1556 €"
+   ],
+   "chambres": null,
+   "classement": "exclu",
+   "contexte": "Exclusivité TARNOS 40 1 556 € par mois charges comprises 88,6 m 2 , maison , 4 pcs",
+   "derniere_vue": "2026-12-29",
+   "historique_prix": [
+    {
+     "date": "2026-12-29",
+     "prix": 1556
+    }
+   ],
+   "itineraire_pos": "43.4929,-1.4748",
+   "itineraire_source": "route",
+   "km_hopital": 3.0,
+   "lat": 43.4929,
+   "lon": -1.4748,
+   "min_velo": 12,
+   "min_voiture": 6,
+   "motif_exclusion": "hors zone (tarnos)",
+   "pieces": null,
+   "position": "Bayonne (ville de l'agence)",
+   "premiere_vue": "2026-12-29",
+   "prix": 1556,
+   "reserves": [],
+   "score": 2,
+   "statut": "active",
+   "surface": null,
+   "titre": "Exclusivité TARNOS 40 1 556 € par mois charges comprises 88,6 m2 , maison , 4 pcs",
+   "type": "maison",
+   "url": "https://www.century21.fr/trouver_logement/detail/17241654231/",
+   "ville_agence": "Bayonne"
+  },
   "https://www.century21agencenivadour-bayonne.com/trouver_logement/detail/17113883483": {
    "agence": "Century 21 Agence Nivadour",
    "atouts": [],
@@ -3951,8 +3987,8 @@
    "classement": "exclu",
    "contexte": "1 / 11 Maison 800 €/mois Agen (47000) 64 m² • 3 pièces • 2 chambres Surf. terrain : 1400 m² • Sous-sol • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 15,
-   "etiquette_prix": "dans le marché",
+   "ecart_prix_pct": 16,
+   "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
      "date": "2026-10-27",
@@ -3991,7 +4027,7 @@
    "classement": "exclu",
    "contexte": "1 / 20 Maison 550 €/mois AVAILLES THOUARSAIS (79600) 81 m² • 3 pièces • 2 chambres Surf. terrain : 2000 m² En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -38,
+   "ecart_prix_pct": -37,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -4031,7 +4067,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 19 Maison 750 €/mois SAINT LOUP LAMAIRE (79600) 103 m² • 4 pièces • 3 chambres Surf. terrain : 1227 m² En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -33,
+   "ecart_prix_pct": -32,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -4307,7 +4343,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 12 Appartement 2 405 €/mois BAYONNE (64100) 183 m² • 7 pièces • 4 chambres Ascenseur • Garage • 1 salle de bain • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 20,
+   "ecart_prix_pct": 21,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -4492,7 +4528,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 826 €/mois SAINT CIERS SUR GIRONDE (33820) 83 m² • 4 pièces • 3 chambres Surf. terrain : 227 m² • Terrasse • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -8,
+   "ecart_prix_pct": -7,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -4571,7 +4607,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 7 Maison 545 €/mois BRESSUIRE (79300) 38 m² • 2 pièces • 1 chambre Surface : 38.3 m² • 2 pièces • 1 chbre En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 31,
+   "ecart_prix_pct": 32,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -4610,7 +4646,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 350 €/mois BRESSUIRE (79300) 30 m² • 2 pièces • 1 chambre Surf. terrain : 57 m² En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 7,
+   "ecart_prix_pct": 8,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -4649,7 +4685,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 0 / 0 Maison 750 €/mois BRESSUIRE (79300) 63 m² • 2 pièces • 2 chambres Surface : 62.91 m² • 2 pièces • 2 chbres En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 9,
+   "ecart_prix_pct": 10,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -4693,7 +4729,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 600 €/mois BRESSUIRE (79300) 23 m² • 2 pièces • 1 chambre Surface : 22.86 m² • 2 pièces • 1 chbre En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 131,
+   "ecart_prix_pct": 133,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -4737,7 +4773,7 @@
    "classement": "exclu",
    "contexte": "1 / 7 Maison 710 €/mois BRESSUIRE (79300) 75 m² • 3 pièces • 2 chambres Surf. terrain : 300 m² En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -13,
+   "ecart_prix_pct": -12,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -4777,7 +4813,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 21 Maison 680 €/mois BRESSUIRE (79300) 92 m² • 4 pièces • 2 chambres Surf. terrain : 200 m² En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -32,
+   "ecart_prix_pct": -31,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -4857,7 +4893,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 13 Maison 1 855 €/mois EYSINES (33320) 111 m² • 5 pièces • 4 chambres Surf. terrain : 150 m² • 1 salle de bain • 3 salles d'eau • Meublé En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 53,
+   "ecart_prix_pct": 55,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -4898,7 +4934,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 24 Maison 940 €/mois SAINTES (17100) 84 m² • 3 pièces • 2 chambres Surf. terrain : 270 m² • Terrasse • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 3,
+   "ecart_prix_pct": 4,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -4990,7 +5026,7 @@
    "classement": "exclu",
    "contexte": "1 / 12 Maison 1 400 €/mois MIOS (33380) 90 m² • 4 pièces • 3 chambres Surf. terrain : 764 m² • Terrasse • 1 salle d'eau • Meublé En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 43,
+   "ecart_prix_pct": 44,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -5037,7 +5073,7 @@
    "classement": "exclu",
    "contexte": "1 / 13 Maison 1 600 €/mois MIOS (33380) 105 m² • 4 pièces • 3 chambres Surf. terrain : 1324 m² • Terrasse • Piscine • Garage En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 39,
+   "ecart_prix_pct": 41,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -5120,7 +5156,7 @@
    "classement": "exclu",
    "contexte": "1 / 8 Maison 1 550 €/mois CHICHE (79350) 215 m² • 7 pièces • 5 chambres Surf. terrain : 2000 m² En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -34,
+   "ecart_prix_pct": -33,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -5160,7 +5196,7 @@
    "classement": "exclu",
    "contexte": "1 / 14 Maison 1 500 €/mois LA ROCHELLE (17000) 78 m² • 4 pièces • 3 chambres Surf. terrain : 139 m² En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 76,
+   "ecart_prix_pct": 78,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -5205,7 +5241,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 0 / 0 Maison 1 350 €/mois MARTIGNAS SUR JALLE (33127) 77 m² • 4 pièces • 3 chambres Surf. terrain : 57 m² • 1 salle de bain • Meublé En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 49,
+   "ecart_prix_pct": 50,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -5249,7 +5285,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 1 350 €/mois MARTIGNAS SUR JALLE (33127) 84 m² • 4 pièces • 3 chambres Surf. terrain : 650 m² • 1 salle de bain En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 48,
+   "ecart_prix_pct": 49,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -5289,7 +5325,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 17 Maison 670 €/mois CERIZAY (79140) 73 m² • 3 pièces • 2 chambres Surf. terrain : 140 m² • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -16,
+   "ecart_prix_pct": -15,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -5329,7 +5365,7 @@
    "classement": "exclu",
    "contexte": "1 / 12 Maison 700 €/mois LA PETITE BOISSIERE (79700) 95 m² • 4 pièces • 3 chambres Surf. terrain : 1186 m² • 1 salle de bain En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -32,
+   "ecart_prix_pct": -31,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -5413,7 +5449,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 460 €/mois SAINT AMAND SUR SEVRE (79700) 39 m² • 2 pièces • 1 chambre Surface : 39.33 m² • 2 pièces • 1 chbre En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -4,
+   "ecart_prix_pct": -3,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -5457,7 +5493,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 0 / 0 Maison 1 200 €/mois PONTENX LES FORGES (40200) 112 m² • 4 pièces • 3 chambres Surf. terrain : 100 m² • 1 salle de bain En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -2,
+   "ecart_prix_pct": -1,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -5536,7 +5572,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Maison 510 €/mois MONCOUTANT SUR SEVRE (79320) 40 m² • 2 pièces • 1 chambre 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-27",
-   "ecart_prix_pct": 17,
+   "ecart_prix_pct": 19,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -5816,6 +5852,46 @@
    "url": "https://www.laforet.com/agence-immobiliere/montendre/louer/montendre/maison-4-pieces-53050693",
    "ville_agence": "Bayonne"
   },
+  "https://www.laforet.com/agence-immobiliere/montendre/louer/montendre/maison-4-pieces-53078998": {
+   "agence": "Laforêt (64, maisons)",
+   "atouts": [
+    "85 m²",
+    "loyer 795 €"
+   ],
+   "chambres": 2,
+   "classement": "exclu",
+   "contexte": "1 / 10 Maison 795 €/mois MONTENDRE (17130) 85 m² • 4 pièces • 2 chambres Surf. terrain : 751 m² En savoir plus Appeler",
+   "derniere_vue": "2026-12-29",
+   "ecart_prix_pct": -13,
+   "etiquette_prix": "bon prix",
+   "historique_prix": [
+    {
+     "date": "2026-12-29",
+     "prix": 795
+    }
+   ],
+   "itineraire_pos": "43.4929,-1.4748",
+   "itineraire_source": "route",
+   "km_hopital": 3.0,
+   "lat": 43.4929,
+   "lon": -1.4748,
+   "min_velo": 12,
+   "min_voiture": 6,
+   "motif_exclusion": "hors zone (17130)",
+   "pieces": 4,
+   "position": "Bayonne (ville de l'agence)",
+   "premiere_vue": "2026-12-29",
+   "prix": 795,
+   "prix_m2": 9.4,
+   "reserves": [],
+   "score": 4,
+   "statut": "active",
+   "surface": 85.0,
+   "titre": "Maison 795 €/mois MONTENDRE (17130) 85 m² • 4 pièces • 2 chambres Surf. terrain : 751 m²",
+   "type": "maison",
+   "url": "https://www.laforet.com/agence-immobiliere/montendre/louer/montendre/maison-4-pieces-53078998",
+   "ville_agence": "Bayonne"
+  },
   "https://www.laforet.com/agence-immobiliere/montendre/louer/val-de-livenne/maison-4-pieces-53050693": {
    "agence": "Laforêt (64, maisons)",
    "atouts": [
@@ -5867,7 +5943,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 14 Maison 550 €/mois ARGENTONNAY (79150) 122 m² • 3 pièces • 2 chambres Cheminée • Garage En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -59,
+   "ecart_prix_pct": -58,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -5907,7 +5983,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 18 Maison 770 €/mois ARGENTONNAY (79150) 77 m² • 3 pièces • 2 chambres Surface : 76.62 m² • 3 pièces • 2 chbres En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -8,
+   "ecart_prix_pct": -7,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -5996,7 +6072,7 @@
    "classement": "exclu",
    "contexte": "1 / 10 Maison 2 080 €/mois PARIS (75013) 57 m² • 4 pièces • 2 chambres 1 cave • 1 salle de bain • Meublé En savoir plus Appeler",
    "derniere_vue": "2026-12-26",
-   "ecart_prix_pct": 235,
+   "ecart_prix_pct": 238,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -6164,7 +6240,7 @@
    "classement": "exclu",
    "contexte": "1 / 8 Maison 700 €/mois SAINT LIN (79420) 143 m² • 3 pièces • 2 chambres Surf. terrain : 300 m² En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -57,
+   "ecart_prix_pct": -56,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -6207,7 +6283,7 @@
    "classement": "exclu",
    "contexte": "1 / 12 Appartement 445 €/mois BILLERE (64140) 21 m² • 1 pièce • 1 chambre 1 salle d'eau • Meublé En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 94,
+   "ecart_prix_pct": 96,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -6341,7 +6417,7 @@
    "classement": "exclu",
    "contexte": "0 / 0 Appartement 590 €/mois PAU (64000) 25 m² • 1 pièce Ascenseur • 1 salle d'eau • Balcon • Meublé En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 91,
+   "ecart_prix_pct": 93,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -6479,7 +6555,7 @@
    "classement": "exclu",
    "contexte": "1 / 8 Appartement 798 €/mois PAU (64000) 45 m² • 2 pièces • 1 chambre Terrasse • Ascenseur • 1 salle d'eau • Meublé En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 52,
+   "ecart_prix_pct": 54,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -6529,7 +6605,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 15 Appartement 650 €/mois PAU (64000) 51 m² • 2 pièces • 1 chambre Terrasse • 1 salle d'eau • Balcon En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 8,
+   "ecart_prix_pct": 9,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -6784,9 +6860,9 @@
    ],
    "chambres": 3,
    "classement": "exclu",
-   "contexte": "0 / 0 Maison 1 058 €/mois PERIGUEUX (24000) 97 m² • 6 pièces • 3 chambres Surf. terrain : 330 m² • Terrasse • Sous-sol • Garage En savoir plus Appeler",
+   "contexte": "1 / 11 Maison 1 058 €/mois PERIGUEUX (24000) 97 m² • 6 pièces • 3 chambres Surf. terrain : 330 m² • Terrasse • Sous-sol • Garage En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 0,
+   "ecart_prix_pct": 1,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -6811,7 +6887,7 @@
    "score": 12,
    "statut": "active",
    "surface": 97.0,
-   "titre": "Maison 1 058 €/mois PERIGUEUX (24000) 97 m² • 6 pièces • 3 chambres Surf. terrain : 330…",
+   "titre": "Maison 1 058 €/mois PERIGUEUX (24000) 97 m² • 6 pièces • 3 chambres Surf. terrain : 330 m² • Terrasse • Sous-sol • Garage",
    "type": "maison",
    "url": "https://www.laforet.com/agence-immobiliere/perigueux/louer/perigueux/maison-6-pieces-22526693",
    "ville_agence": "Bayonne"
@@ -6833,7 +6909,7 @@
    "classement": "exclu",
    "contexte": "1 / 10 Maison 922 €/mois BORDS (17430) 126 m² • 5 pièces • 3 chambres Surf. terrain : 30 m² • Terrasse • 1 salle d'eau • Parking En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -33,
+   "ecart_prix_pct": -32,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -6882,7 +6958,7 @@
    "classement": "exclu",
    "contexte": "1 / 15 Maison 1 195 €/mois CHANIERS (17610) 105 m² • 4 pièces • 3 chambres Cheminée • Surf. terrain : 1300 m² • 1 salle de bain • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 5,
+   "ecart_prix_pct": 6,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -6966,7 +7042,7 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 6 Maison 613 €/mois JARNAC (16200) 61 m² • 2 pièces • 1 chambre Surf. terrain : 400 m² • Terrasse • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -8,
+   "ecart_prix_pct": -7,
    "etiquette_prix": "dans le marché",
    "historique_prix": [
     {
@@ -7006,7 +7082,7 @@
    "classement": "exclu",
    "contexte": "1 / 14 Maison 730 €/mois LES GONDS (17100) 90 m² • 4 pièces • 3 chambres 1 salle de bain • 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -26,
+   "ecart_prix_pct": -25,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -7099,8 +7175,8 @@
    "classement": "exclu",
    "contexte": "Nouveauté 1 / 8 Maison 850 €/mois SAINTES (17100) 68 m² • 3 pièces • 2 chambres 1 salle d'eau En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 15,
-   "etiquette_prix": "dans le marché",
+   "ecart_prix_pct": 16,
+   "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
      "date": "2026-12-02",
@@ -7435,7 +7511,7 @@
    "classement": "exclu",
    "contexte": "1 / 12 Maison 650 €/mois THOUARS (79100) 88 m² • 4 pièces • 2 chambres Surf. terrain : 109 m² • 1 salle de bain En savoir plus Appeler",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": -32,
+   "ecart_prix_pct": -31,
    "etiquette_prix": "bon prix",
    "historique_prix": [
     {
@@ -8377,7 +8453,7 @@
    "derniere_vue": "2026-12-29",
    "description": "Ã? LOUER T3 de 72 m2 au coeur du Petit Bayonne Bayonne Bonjour Accueil Achat Location Gestion locative Estimation Nos services Notre Agence Extranet gestion Ma sélection Contact Bayonne 878 € Ã? LOUER T3 de 72 m2 au coeur du Petit Bayonne à louer de 3 pièce(s) sur 72 m² Retour au listing Points clés... 3 pièce(s) , 72 m² 1 salle(s) de bains Ref. B8531800 Descriptif du bien • Ã? LOUER T3 de 72 m2 au coeur du Petit Bayonne À louer, au coeur du Petit Bayonne, à proximité immédiate de la faculté, découvrez ce bel appartement T3 de 72 m2, situé rue des Cordeliers au 3ème étage d\\'un immeuble sans ascenseur. L\\'appartement se compose d\\'une entrée avec placard desservant deux chambres, une salle d\\'eau, des WC séparés ainsi qu\\'un spacieux séjour avec coin cuisine de 30 m2. Cette pièce de vie lumineuse dispose de deux fenêtres donnant sur la place Pelletier. L\\'eau est comprise dans les charges. Le chauffage et la production d\\'eau chaude sont individuels et électriques. DISPONIBLE IMMEDIATEMENT Manoir de France : 05.59.59.66.33 No B8531800 BAYONNE Appartement nombre de pièces : 3 Surface habitable : 72.00m2 DPE : C ZONE SOUMISE A ENCADREMENT DES LOYERS LOYER CC / mois : 878.95EUR charge",
    "dpe": "C",
-   "ecart_prix_pct": 12,
+   "ecart_prix_pct": 13,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -8645,7 +8721,7 @@
    "derniere_vue": "2026-12-29",
    "description": "Appartement T3 79.52m2 BAYONNE Bayonne Bonjour Accueil Achat Location Gestion locative Estimation Nos services Notre Agence Extranet gestion Ma sélection Contact Bayonne 862 € Appartement T3 79.52m2 BAYONNE à louer de 3 pièce(s) sur 79 m² Retour au listing Points clés... 3 pièce(s) , 79 m² 2 chambre(s) 1 salle(s) de bains Ref. B5460006 Descriptif du bien • Appartement T3 79.52m2 BAYONNE À découvrir au coeur de l\\'hypercentre de Bayonne, rue d\\'Espagne ! Bel appartement T3 de 79,52 m2, situé au 3ème étage d\\'un immeuble sans ascenseur. Occupant l\\'intégralité du palier, il bénéficie d\\'un agencement fonctionnel et de beaux volumes. Il se compose d\\'une cuisine semi-équipée (plaque de cuisson et hotte), séparée de la lumineuse pièce de vie par une verrière. L\\'espace nuit comprend une salle d\\'eau avec lavabo, baignoire sabot et WC, une première chambre de 8,73 m2 pouvant également servir de bureau ou de chambre d\\'enfant, ainsi qu\\'une seconde chambre de 15 m2. Eau comprise. Chauffage individuel au gaz de ville. DISPONIBILITE IMMEDIATEMENT Manoir de France: 05.59.59.66.33 NoB5460006 BAYONNE Appartement Nombre de pièces : 3 Surface habitable : 79.52 m2 DPE : C ZONE SOUMISE A ENCADREM",
    "dpe": "C",
-   "ecart_prix_pct": 0,
+   "ecart_prix_pct": 1,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -8828,7 +8904,7 @@
    "derniere_vue": "2026-12-29",
    "description": "Bel appartement T3 - Bayonne marÃ©chal soult Bayonne Bonjour Accueil Achat Location Gestion locative Estimation Nos services Notre Agence Extranet gestion Ma sélection Contact Bayonne 916 € Bel appartement T3 - Bayonne marÃ©chal soult à louer de 3 pièce(s) sur 68 m² Retour au listing Points clés... 3 pièce(s) , 68 m² 1 salle(s) de bains Ref. 290 Descriptif du bien • Bel appartement T3 - Bayonne marÃ©chal soult A découvrir rapidement ! Bel appartement de type 3, idéalement situé avenue maréchal Soult à Bayonne. Vous découvrirez une belle pièce de vie lumineuse avec une cuisine équipée d\\'une plaque de cuisson, d\\'une hotte aspirante et de nombreux rangements. Deux belles chambres de 12m2 et 14m2, une salle d\\'eau, et les WC séparés. Possibilité de place de parking à 60 euros / mois en sus ! Vous trouverez les commerces et les transports au pied de l\\'appartement. DISPONIBLE LE 25 NOVEMBRE 2026 Manoir de France: 05.59.59.66.33 NoB2900500 BAYONNE Appartement Nombre de pièces : 3 Surface habitable : 68.51 m2 DPE : F ZONE SOUMISE A ENCADREMENT DES LOYERS LOYER CC / mois : 916.82EUR par mois charges comprises Loyer de base : 835.82EUR Loyer de référence majoré (loyer de base a ne pas dép",
    "dpe": "F",
-   "ecart_prix_pct": 24,
+   "ecart_prix_pct": 25,
    "etiquette_prix": "au-dessus du marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -8893,7 +8969,7 @@
    "derniere_vue": "2026-12-29",
    "description": "T2 ANGLET QUATRE CANTONS Anglet Bonjour Accueil Achat Location Gestion locative Estimation Nos services Notre Agence Extranet gestion Ma sélection Contact Anglet 846 € T2 ANGLET QUATRE CANTONS à louer de 2 pièce(s) sur 43 m² Retour au listing Points clés... 2 pièce(s) , 43 m² 1 chambre(s) 1 salle(s) de bains Ref. B2505000 Descriptif du bien • T2 ANGLET QUATRE CANTONS Dossier no B2505000 Situé dans le quartier recherché des Cinq Cantons à Anglet, au rez-de-chaussée d\\'une résidence récente, découvrez cet appartement de type T2 de 43,10 m2. Il se compose d\\'une entrée, d\\'un séjour avec cuisine intégrée, d\\'une chambre ainsi que d\\'une salle d\\'eau avec WC. Vous bénéficierez également d\\'une grande terrasse, idéale pour profiter des beaux jours et aménager un agréable espace extérieur. Une place de parking privative complète ce bien. DISPONIBLE IMMEDIATEMENT Manoir de France: 05.59.59.66.33 NoB8300700 BIARRITZ Appartement Nombre de pièces : 2 Surface habitable : 43.10 m2 DPE : C LOYER CC / mois : 846.00 EUR par mois charges comprises 46.00EUR de charges locatives (provision) Complément : 101.78EUR Dépôt de garantie : 800 EUR Honoraires de location : 517.20 EUR dont 86.20EUR d\\'honora",
    "dpe": "C",
-   "ecart_prix_pct": 81,
+   "ecart_prix_pct": 82,
    "etiquette_prix": "au-dessus du marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -9002,7 +9078,7 @@
    "classement": "exclu",
    "contexte": "Maison Mouguerre Maison Mouguerre Mouguerre | 64990 1712 € | 114 m² | Réf B2979000",
    "derniere_vue": "2026-12-29",
-   "ecart_prix_pct": 38,
+   "ecart_prix_pct": 39,
    "etiquette_prix": "au-dessus du marché",
    "historique_prix": [
     {
@@ -9991,7 +10067,7 @@
    "derniere_vue": "2026-12-29",
    "description": "Situé en plein coeur du centre-ville de Bayonne, découvrez cet appartement de type T3 au 1er étage (sans ascenseur) d'une copropriété. Il se compo Location appartement 3 pièces - 70.02m² à Bayonne (64100) Location appartement 3 pièces - 70.02m² à Bayonne (64100) Situé en plein coeur du centre-ville de Bayonne, découvrez cet appartement de type T3 au 1er étage (sans ascenseur) d'une copropriété. Il se compose d'une entrée, d'une cuisine avec espace salle à manger, d'une pièce à vivre, de deux chambres, de deux salles d'eau avec WC, d'un cellier Honoraires de 918,66 € TTC à la charge du locataire comprenant 212,16 € TTC pour l'état des lieux. Zone soumise à encadrement des loyers. Loyer de référence majoré (loyer de base à ne pas dépasser) 798.57 €/mois. Loyer de base 798.00 €/mois. Provision sur charges 15 €/mois, régularisation annuelle. Dépôt de garantie 798 €. Classe énergie D, Classe climat B Montant estimé des dépenses annuelles d'énergie pour un usage standard : entre 1463.00 € et 1979.00 € sur les années 2021, 2022 et 2023 (abonnements compris). Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr. cliquer p",
    "dpe": "D",
-   "ecart_prix_pct": 5,
+   "ecart_prix_pct": 6,
    "etiquette_prix": "dans le marché",
    "fiche_lue": true,
    "historique_prix": [
@@ -12485,6 +12561,12 @@
    "agences_ok": 18,
    "date": "2026-12-29",
    "nouveautes": 8
+  },
+  {
+   "actives": 143,
+   "agences_ok": 17,
+   "date": "2026-12-29",
+   "nouveautes": 9
   }
  ]
 }
