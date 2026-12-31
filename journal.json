@@ -4185,6 +4185,26 @@
   "type": "appartement",
   "ville_agence": "Anglet"
  },
+ "https://www.human-immobilier.fr/annonce-location-appartement-st-paul-les-dax_20-659": {
+  "agence": "Human Immobilier Anglet",
+  "classement": "exclu",
+  "derniere_vue": "2026-12-31",
+  "historique_prix": [
+   {
+    "date": "2026-12-31",
+    "prix": 630
+   }
+  ],
+  "pieces": 2,
+  "position": "Anglet (ville de l'agence)",
+  "premiere_vue": "2026-12-31",
+  "prix": 630,
+  "statut": "active",
+  "surface": 45.0,
+  "titre": "Appartement 2 pièces - 45 m² ST PAUL LES DAX (40990) 630 € / mois",
+  "type": "appartement",
+  "ville_agence": "Anglet"
+ },
  "https://www.human-immobilier.fr/annonce-location-appartement-st-vincent-de-tyrosse_20-553": {
   "agence": "Human Immobilier Anglet",
   "classement": "exclu",
@@ -9613,7 +9633,7 @@
   "prix": 830,
   "statut": "active",
   "surface": 107.0,
-  "titre": "Maison 830 €/mois PARTHENAY (79200) 107 m² • 5 pièces • 4 chambres Surf. terrain : 271 m² • 1 salle de bain • Parking",
+  "titre": "Maison 830 €/mois PARTHENAY (79200) 107 m² • 5 pièces • 4 chambres Surf. terrain : 271…",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
@@ -10925,7 +10945,7 @@
   "prix": 780,
   "statut": "active",
   "surface": 72.0,
-  "titre": "Maison 780 €/mois NIEUL LES SAINTES (17810) 72 m² • 4 pièces • 2 chambres Surface : 72.15 m² • 4 pièces • 2 chbres",
+  "titre": "Maison 780 €/mois NIEUL LES SAINTES (17810) 72 m² • 4 pièces • 2 chambres Surface :…",
   "type": "maison",
   "ville_agence": "Bayonne"
  },
